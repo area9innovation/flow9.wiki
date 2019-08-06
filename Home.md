@@ -63,7 +63,7 @@ See `demos/demos.flow` to read the code for this example.
 Documentation
 -------------
 
-See [doc/readme.markdown](doc/readme.markdown) for further documentation about the language 
+See [doc/readme.markdown](https://github.com/area9innovation/flow9/tree/master/doc/readme.markdown) for further documentation about the language 
 and platform, including more details on how to get started.
 
 See [Material Wiki](Material) for material documentation which is currently under development.
@@ -88,14 +88,14 @@ Your first message requires moderation approval to avoid spam.
 Tooling
 -------
 
-- `flowc` is the current compiler, written in flow itself. See [tools/flowc](tools/flowc). Can work as a compile server.
-- `flow` is the original compiler, written in haxe. See [tools/flow](tools/flow)
-- Single-step debugger using gdb protocol (see [platforms/qt](platforms/qt))
+- `flowc` is the current compiler, written in flow itself. See [tools/flowc](https://github.com/area9innovation/flow9/tree/master/tools/flowc). Can work as a compile server.
+- `flow` is the original compiler, written in haxe. See [tools/flow](https://github.com/area9innovation/flow9/tree/master/tools/flow)
+- Single-step debugger using gdb protocol (see [platforms/qt](https://github.com/area9innovation/flow9/tree/master/platforms/qt))
 - Profiler for time, instructions, memory, garbage collection
 - JIT (just-in-time) compiler for x64, interpreter for ARM and others
 - Compiles to C++ and Java for performance-critical code, typically server side
 - IDE/Code editor support for [VSCode](https://github.com/area9innovation/flow9/tree/master/resources/vscode/flow), [Sublime Text](https://github.com/area9innovation/flow9/tree/master/resources/sublimetext), [Kate](https://github.com/area9innovation/flow9/tree/master/resources/kate) & [others](https://github.com/area9innovation/flow9/tree/master/resources)
-- Mature PEG parser generator. See [doc/lingo.markdown](doc/lingo.markdown)
+- Mature PEG parser generator. See [doc/lingo.markdown](https://github.com/area9innovation/flow9/tree/master/doc/lingo.markdown)
 
 Folders
 -------
