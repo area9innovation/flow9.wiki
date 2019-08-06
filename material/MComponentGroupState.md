@@ -1,0 +1,127 @@
+## Material Wiki<br />
+
+### **MComponentGroupState**<br />
+
+
+* **MEnabled**<br />
+	Disables inner clickable materials in most of the components<br />
+
+	* **enabled** - Transform\<bool\> <br />
+
+
+* **MFocusEnabled**<br />
+	Enable or disable shortcuts and keys for focus, theme changer and feedback snapshots.<br />
+
+	* **enabled** - Transform\<bool\> <br />
+
+
+* **MClickEnabled**<br />
+	Disable any mouse interaction without making component disabled<br />
+
+	* **enabled** - Transform\<bool\> <br />
+
+
+* **IScriptBehaviour**<br />
+
+	* **name** - string <br />
+	* **beh** - DynamicBehaviour\<flow\> <br />
+	* **type** - [IScriptRecordType](IScriptRecordType) <br />
+
+
+* **MFocusName**<br />
+
+	* **name** - string <br />
+
+
+* **MActive**<br />
+
+	* **active** - DynamicBehaviour\<bool\> <br />
+
+
+* **MChildActive**<br />
+	Is there any child being focused, hovered or pressed (i.e. interacted by user)<br />
+
+	* **active** - DynamicBehaviour\<bool\> <br />
+
+
+* **MFocusId**<br />
+	Set MFocus id which acts also as taborder inside parent MFocusGroup<br />
+	Components with same MFocusId inside same parent can cause problems<br />
+
+	* **id** - Transform\<int\> <br />
+
+
+* **MFocused**<br />
+	Shows is this component focused<br />
+	Also allows to set focus<br />
+
+	* **focused** - DynamicBehaviour\<bool\> <br />
+
+
+* **AccessRole**<br />
+
+* **FAccessAttribute**<br />
+
+* **IScriptId**<br />
+
+	* **id** - string <br />
+
+
+* **IScriptRecordingEnabled**<br />
+
+	* **enabled** - Transform\<bool\> <br />
+
+
+* **MFocusVertical**<br />
+	Switch focus using up and down arrows<br />
+
+	* **vertical** - bool <br />
+
+
+* **MFocusHorizontal**<br />
+	Switch focus using left and right arrows<br />
+
+	* **horizontal** - bool <br />
+
+
+* **MZorder**<br />
+
+	* **zorder** - Transform\<int\> <br />
+
+
+* **MAccessOneWayConnection**<br />
+
+	* **focusedPopup** - bool <br />
+
+
+* **MaterialTheme**<br />
+
+	* **palette** - MaterialPalette <br />
+	* **shape** - MaterialShapeManager <br />
+	* **type** - MaterialTypeManager <br />
+	* **enableAnimations** - bool <br />
+	* **enableRipple** - bool <br />
+
+
+* **MLightBackground**<br />
+	Change material dark/light theme<br />
+
+	* **light** - bool <br />
+
+
+* **MGetParent**<br />
+
+	* **parent** - DynamicBehaviour\<Maybe\<MFocusGroup\>\> <br />
+
+
+* **MSetParent**<br />
+
+	* **parent** - Transform\<Maybe\<MFocusGroup\>\> <br />
+
+
+* **UpdateMaterialTheme**<br />
+	Create new MaterialTheme from the parent's one<br />
+
+	* **fn** - (MaterialTheme) -> MaterialTheme <br />
+
+

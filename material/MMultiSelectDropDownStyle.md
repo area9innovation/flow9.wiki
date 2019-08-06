@@ -1,0 +1,69 @@
+## Material Wiki<br />
+
+### **MMultiSelectDropDownStyle**<br />
+
+
+* **MNonSpecifiedString**<br />
+
+	* **item** - string <br />
+
+
+* **MMaxHeight**<br />
+
+	* **height** - double <br />
+
+
+* **MWidth**<br />
+
+	* **width** - double <br />
+
+
+* **MCustomLineHeight**<br />
+	MNoFocus();<br />
+
+	* **height** - double <br />
+
+
+* **MCustomTextStyle**<br />
+	Custom size and color, use MCustomFont for custom fontfamilies and opacities.<br />
+
+	* **style** - \[[MTextStyle](MTextStyle)\] <br />
+
+
+* **MSelectedItemStyle**<br />
+
+	* **textColor** - [MColor](MColor) <br />
+	* **bgColor** - [MColor](MColor) <br />
+
+
+* **MOnItemClick**<br />
+	"Pick" by default<br />
+
+	* **fn** - (**index** - int, **selected** - bool) -> void <br />
+
+
+* **MAddDoneButton**<br />
+
+
+
+* **MEnabled**<br />
+	Disables inner clickable materials in most of the components<br />
+
+	* **enabled** - Transform\<bool\> <br />
+
+
+* **MAddClearButton**<br />
+	Adds an icon button, which sets current selection to non-specified (-1 for MDropDownMenu or [] for MMultiSelectDropDown).<br />
+
+
+
+* **MShowTooltip**<br />
+
+	* **show** - Transform\<bool\> <br />
+
+
+* **MDropDownIconNearTitle**<br />
+	Intended for MDropDownMenu. Get rid ogf filler between title and icon.<br />
+
+
+

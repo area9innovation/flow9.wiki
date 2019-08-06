@@ -1,0 +1,9 @@
+## Material Wiki<br />
+
+### **MLetterIcon**<br />
+
+Best with single-letter text<br />
+
+* **text** - string<br />
+* **iconStyle** - \[[MIconStyle](MIconStyle)\]<br />
+* **textStyle** - \[[MTextStyle](MTextStyle)\]<br />

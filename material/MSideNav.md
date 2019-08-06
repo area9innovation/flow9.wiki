@@ -1,0 +1,10 @@
+## Material Wiki<br />
+
+### **MSideNav**<br />
+
+Helper for a common kind of left-hand side nav bar<br />
+
+* **head** - [MSNHead](MSNHead)<br />
+* **list** - [Material](Home)<br />
+* **expander** - Transform\<bool\><br />
+* **style** - \[[MSideNavStyle](MSideNavStyle)\]<br />
