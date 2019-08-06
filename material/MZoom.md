@@ -3,6 +3,6 @@
 ### **MZoom**<br />
 
 
-* **content** - [Material](Home)<br />
-* **container** - [Material](Home)<br />
+* **content** - [Material](Material)<br />
+* **container** - [Material](Material)<br />
 * **keepAspect** - bool<br />

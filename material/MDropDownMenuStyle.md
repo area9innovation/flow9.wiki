@@ -7,7 +7,7 @@
 
 * **MCustomButton**<br />
 
-	* **button** - [Material](Home) <br />
+	* **button** - [Material](Material) <br />
 
 
 * **MNonSpecified**<br />

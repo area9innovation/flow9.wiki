@@ -74,7 +74,7 @@
 	Draws a white or dark background for the content with a margin, with a shadow according to the depth<br />
 
 	* **depth** - int <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MList](MList)**<br />
@@ -171,12 +171,12 @@
 * **[MRipple](MRipple)**<br />
 	TODO: Describe what this is<br />
 
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MRippleCircle](MRippleCircle)**<br />
 
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MSeparator](MSeparator)**<br />
@@ -193,80 +193,80 @@
 
 * **[MBaselineCols](MBaselineCols)**<br />
 
-	* **m** - \[[Material](Home)\] <br />
+	* **m** - \[[Material](Material)\] <br />
 
 
 * **[MBaselineLines](MBaselineLines)**<br />
 
-	* **m** - \[[Material](Home)\] <br />
+	* **m** - \[[Material](Material)\] <br />
 
 
 * **[MGrid](MGrid)**<br />
 
-	* **m** - \[\[[Material](Home)\]\] <br />
+	* **m** - \[\[[Material](Material)\]\] <br />
 
 
 * **[MLines](MLines)**<br />
 
-	* **m** - \[[Material](Home)\] <br />
+	* **m** - \[[Material](Material)\] <br />
 
 
 * **[MCols](MCols)**<br />
 
-	* **m** - \[[Material](Home)\] <br />
+	* **m** - \[[Material](Material)\] <br />
 
 
 * **[MGroup](MGroup)**<br />
 
-	* **m** - \[[Material](Home)\] <br />
+	* **m** - \[[Material](Material)\] <br />
 
 
 * **[MLines2](MLines2)**<br />
 
-	* **m1** - [Material](Home) <br />
-	* **m2** - [Material](Home) <br />
+	* **m1** - [Material](Material) <br />
+	* **m2** - [Material](Material) <br />
 
 
 * **[MCols2](MCols2)**<br />
 
-	* **m1** - [Material](Home) <br />
-	* **m2** - [Material](Home) <br />
+	* **m1** - [Material](Material) <br />
+	* **m2** - [Material](Material) <br />
 
 
 * **[MGroup2](MGroup2)**<br />
 
-	* **m1** - [Material](Home) <br />
-	* **m2** - [Material](Home) <br />
+	* **m1** - [Material](Material) <br />
+	* **m2** - [Material](Material) <br />
 
 
 * **[MBaselineCols2](MBaselineCols2)**<br />
 
-	* **m1** - [Material](Home) <br />
-	* **m2** - [Material](Home) <br />
+	* **m1** - [Material](Material) <br />
+	* **m2** - [Material](Material) <br />
 
 
 * **[MBaselineLines2](MBaselineLines2)**<br />
 
-	* **m1** - [Material](Home) <br />
-	* **m2** - [Material](Home) <br />
+	* **m1** - [Material](Material) <br />
+	* **m2** - [Material](Material) <br />
 
 
 * **[MMinimumGroup2](MMinimumGroup2)**<br />
 
-	* **m1** - [Material](Home) <br />
-	* **m2** - [Material](Home) <br />
+	* **m1** - [Material](Material) <br />
+	* **m2** - [Material](Material) <br />
 
 
 * **[MSubtractGroup2](MSubtractGroup2)**<br />
 
-	* **m1** - [Material](Home) <br />
-	* **m2** - [Material](Home) <br />
+	* **m1** - [Material](Material) <br />
+	* **m2** - [Material](Material) <br />
 
 
 * **[MBaselineOffset](MBaselineOffset)**<br />
 
 	* **offset** - Transform\<double\> <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MBorder](MBorder)**<br />
@@ -275,190 +275,190 @@
 	* **top** - double <br />
 	* **right** - double <br />
 	* **bottom** - double <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MLet](MLet)**<br />
 
 	* **name** - string <br />
-	* **value** - [Material](Home) <br />
-	* **scope** - [Material](Home) <br />
+	* **value** - [Material](Material) <br />
+	* **scope** - [Material](Material) <br />
 
 
 * **[MLetMany](MLetMany)**<br />
 
-	* **items** - \[Pair\<string, [Material](Home)\>\] <br />
-	* **scope** - [Material](Home) <br />
+	* **items** - \[Pair\<string, [Material](Material)\>\] <br />
+	* **scope** - [Material](Material) <br />
 
 
 * **[MLetAvailable](MLetAvailable)**<br />
 
 	* **name** - string <br />
-	* **scope** - [Material](Home) <br />
+	* **scope** - [Material](Material) <br />
 
 
 * **[MAvailable](MAvailable)**<br />
 
-	* **box** - [Material](Home) <br />
-	* **avail** - [Material](Home) <br />
+	* **box** - [Material](Material) <br />
+	* **avail** - [Material](Material) <br />
 
 
 * **[MAlpha](MAlpha)**<br />
 	See also MAvailable* helpers into material_gui.flow<br />
 
 	* **alpha** - Transform\<double\> <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MCrop](MCrop)**<br />
 
 	* **topleft** - Transform\<Point\> <br />
 	* **widthHeight** - Transform\<WidthHeight\> <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MCropSize](MCropSize)**<br />
 
-	* **s** - [Material](Home) <br />
-	* **m** - [Material](Home) <br />
+	* **s** - [Material](Material) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MVisible](MVisible)**<br />
 	Preserves the size when invisible<br />
 
 	* **value** - Transform\<bool\> <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MShow](MShow)**<br />
 	Destroys and reconstructs, and is 0 size when invisible<br />
 
 	* **show** - Transform\<bool\> <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MIf](MIf)**<br />
 
 	* **condition** - Transform\<bool\> <br />
-	* **then** - [Material](Home) <br />
-	* **elset** - [Material](Home) <br />
+	* **then** - [Material](Material) <br />
+	* **elset** - [Material](Material) <br />
 
 
 * **[MIfPreRender](MIfPreRender)**<br />
 	Workaround for MIf to prerender inner stuff, use only in special cases<br />
 
 	* **condition** - Transform\<bool\> <br />
-	* **then** - [Material](Home) <br />
-	* **elset** - [Material](Home) <br />
+	* **then** - [Material](Material) <br />
+	* **elset** - [Material](Material) <br />
 	* **sameSize** - bool <br />
 
 
 * **[MIfLazy](MIfLazy)**<br />
 
 	* **condition** - Transform\<bool\> <br />
-	* **f** - (bool) -> [Material](Home) <br />
+	* **f** - (bool) -> [Material](Material) <br />
 
 
 * **[MInteractive](MInteractive)**<br />
 
 	* **interactivity** - \[TInteractivity\] <br />
-	* **form** - [Material](Home) <br />
+	* **form** - [Material](Material) <br />
 
 
 * **[MCursor](MCursor)**<br />
 
 	* **kind** - CursorShape2 <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MConstruct](MConstruct)**<br />
 
 	* **constructors** - \[() -> () -> void\] <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MCreate2](MCreate2)**<br />
 
-	* **current** - ref [Material](Home) <br />
-	* **fn** - () -> [Material](Home) <br />
+	* **current** - ref [Material](Material) <br />
+	* **fn** - () -> [Material](Material) <br />
 
 
 * **[MDispose](MDispose)**<br />
 
 	* **disposers** - \[() -> void\] <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MTranslate](MTranslate)**<br />
 
 	* **point** - Transform\<Point\> <br />
-	* **form** - [Material](Home) <br />
+	* **form** - [Material](Material) <br />
 
 
 * **[MRotate](MRotate)**<br />
 
 	* **degree** - Transform\<double\> <br />
-	* **mat** - [Material](Home) <br />
+	* **mat** - [Material](Material) <br />
 
 
 * **[MAttach](MAttach)**<br />
 
-	* **ghost** - [Material](Home) <br />
-	* **fn** - (TFormMetrics) -> [Material](Home) <br />
+	* **ghost** - [Material](Material) <br />
+	* **fn** - (TFormMetrics) -> [Material](Material) <br />
 
 
 * **[MFixSize](MFixSize)**<br />
 	Overrides logical size (doesn't effect display!). Use only in specific cases<br />
 
-	* **m** - [Material](Home) <br />
-	* **size** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
+	* **size** - [Material](Material) <br />
 
 
 * **[MCenter](MCenter)**<br />
 
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MCenterIn](MCenterIn)**<br />
 
-	* **m** - [Material](Home) <br />
-	* **box** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
+	* **box** - [Material](Material) <br />
 
 
 * **[MCenterX](MCenterX)**<br />
 
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MCenterY](MCenterY)**<br />
 
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MCenterXIn](MCenterXIn)**<br />
 
-	* **m** - [Material](Home) <br />
-	* **box** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
+	* **box** - [Material](Material) <br />
 
 
 * **[MCenterYIn](MCenterYIn)**<br />
 
-	* **m** - [Material](Home) <br />
-	* **box** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
+	* **box** - [Material](Material) <br />
 
 
 * **[MCase](MCase)**<br />
 	Render content which depends on available area.<br />
 	Not very convenient in this signature, only use if you know what you're doing.<br />
 
-	* **sizes** - \[[Material](Home)\] <br />
-	* **m** - \[[Material](Home)\] <br />
+	* **sizes** - \[[Material](Material)\] <br />
+	* **m** - \[[Material](Material)\] <br />
 
 
 * **[MScroll](MScroll)**<br />
 
-	* **content** - [Material](Home) <br />
-	* **box** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
+	* **box** - [Material](Material) <br />
 	* **style** - \[[MScrollStyle](MScrollStyle)\] <br />
 
 
@@ -481,7 +481,7 @@
 	Use MText with MBody style for normal text<br />
 	[Material Guidelines | Checkbox](https://www.google.com/design/spec/components/selection-controls.html#selection-controls-checkbox)<br />
 
-	* **caption** - [Material](Home) <br />
+	* **caption** - [Material](Material) <br />
 	* **value** - DynamicBehaviour\<bool\> <br />
 	* **style** - \[[MCheckableStyle](MCheckableStyle)\] <br />
 
@@ -490,7 +490,7 @@
 	[Material Guidelines | Radio Button](https://www.google.com/design/spec/components/selection-controls.html#selection-controls-radio-button)<br />
 	use MRadios to create a group of MRadio at once<br />
 
-	* **caption** - [Material](Home) <br />
+	* **caption** - [Material](Material) <br />
 	* **thisValue** - int <br />
 	* **activeValue** - DynamicBehaviour\<int\> <br />
 	* **style** - \[[MCheckableStyle](MCheckableStyle)\] <br />
@@ -522,7 +522,7 @@
 
 * **[MMutable](MMutable)**<br />
 
-	* **m** - Transform\<[Material](Home)\> <br />
+	* **m** - Transform\<[Material](Material)\> <br />
 
 
 * **[MTooltip](MTooltip)**<br />
@@ -531,8 +531,8 @@
 	<br />
 	[Material Guidelines | Tooltips](https://www.google.com/design/spec/components/tooltips.html)<br />
 
-	* **box** - [Material](Home) <br />
-	* **tooltip** - [Material](Home) <br />
+	* **box** - [Material](Material) <br />
+	* **tooltip** - [Material](Material) <br />
 		Content of the popup<br />
 	* **style** - \[[MTooltipStyle](MTooltipStyle)\] <br />
 
@@ -543,8 +543,8 @@
 	You can extend size of the toolbar or change its content by passing your Material to MToolbarContent.<br />
 
 	* **expander** - DynamicBehaviour\<bool\> <br />
-	* **title** - [Material](Home) <br />
-	* **right** - \[[Material](Home)\] <br />
+	* **title** - [Material](Material) <br />
+	* **right** - \[[Material](Material)\] <br />
 	* **style** - \[[MToolbarStyle](MToolbarStyle)\] <br />
 
 
@@ -563,7 +563,7 @@
 	Helper for a common kind of left-hand side nav bar<br />
 
 	* **head** - [MSNHead](MSNHead) <br />
-	* **list** - [Material](Home) <br />
+	* **list** - [Material](Material) <br />
 	* **expander** - Transform\<bool\> <br />
 	* **style** - \[[MSideNavStyle](MSideNavStyle)\] <br />
 
@@ -583,15 +583,15 @@
 	Displays the header. When expanded, displays the details<br />
 	[Material Guidelines | Expansion Panels](https://www.google.com/design/spec/components/expansion-panels.html#)<br />
 
-	* **header** - [Material](Home) <br />
-	* **details** - () -> [Material](Home) <br />
+	* **header** - [Material](Material) <br />
+	* **details** - () -> [Material](Material) <br />
 	* **expander** - DynamicBehaviour\<bool\> <br />
 	* **style** - \[[MExpanderStyle](MExpanderStyle)\] <br />
 
 
 * **[MAnimatedExpander](MAnimatedExpander)**<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 	* **expanded** - Transform\<bool\> <br />
 	* **style** - \[[MAnimatedExpanderStyle](MAnimatedExpanderStyle)\] <br />
 
@@ -607,14 +607,14 @@
 	You can handle onClick actions from whole menu with item id as parameter using MOnListClick or<br />
 	separately for each menu item using MOnClick. Same goes for MSubMenu.<br />
 
-	* **button** - [Material](Home) <br />
+	* **button** - [Material](Material) <br />
 	* **items** - \[[MMenuLine](MMenuLine)\] <br />
 	* **style** - \[[MMenuStyle](MMenuStyle)\] <br />
 
 
 * **[MDynamicMenu](MDynamicMenu)**<br />
 
-	* **button** - [Material](Home) <br />
+	* **button** - [Material](Material) <br />
 	* **items** - Transform\<\[[MMenuLine](MMenuLine)\]\> <br />
 	* **style** - \[[MMenuStyle](MMenuStyle)\] <br />
 
@@ -630,7 +630,7 @@
 * **[MMenuPanel](MMenuPanel)**<br />
 	Menu panel that takes full width.<br />
 
-	* **items** - \[[Material](Home)\] <br />
+	* **items** - \[[Material](Material)\] <br />
 	* **style** - \[[MMenuPanelStyle](MMenuPanelStyle)\] <br />
 
 
@@ -648,13 +648,13 @@
 
 * **[MFlexibleGrid](MFlexibleGrid)**<br />
 
-	* **items** - Transform\<\[[Material](Home)\]\> <br />
+	* **items** - Transform\<\[[Material](Material)\]\> <br />
 	* **style** - \[[MFlexibleGridStyle](MFlexibleGridStyle)\] <br />
 
 
 * **[MDynamicGrid](MDynamicGrid)**<br />
 
-	* **items** - Transform\<\[[Material](Home)\]\> <br />
+	* **items** - Transform\<\[[Material](Material)\]\> <br />
 	* **style** - \[[MDynamicGridStyle](MDynamicGridStyle)\] <br />
 
 
@@ -666,8 +666,8 @@
 
 * **[MEllipsis](MEllipsis)**<br />
 
-	* **full** - [Material](Home) <br />
-	* **size** - [Material](Home) <br />
+	* **full** - [Material](Material) <br />
+	* **size** - [Material](Material) <br />
 	* **style** - \[[MEllipsisStyle](MEllipsisStyle)\] <br />
 
 
@@ -684,9 +684,9 @@
 	<br />
 	[Material Guidelines | Split Screen](https://www.google.com/design/spec/layout/split-screen.html)<br />
 
-	* **m1** - [Material](Home) <br />
-	* **m2** - [Material](Home) <br />
-	* **size** - [Material](Home) <br />
+	* **m1** - [Material](Material) <br />
+	* **m2** - [Material](Material) <br />
+	* **size** - [Material](Material) <br />
 	* **style** - \[[MSplitterStyle](MSplitterStyle)\] <br />
 
 
@@ -696,34 +696,34 @@
 	z is between 0.0 (no shade) to 24.0<br />
 
 	* **z** - Transform\<double\> <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MShadowShape](MShadowShape)**<br />
 
 	* **z** - Transform\<double\> <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 	* **shape** - [ShadowShape](ShadowShape) <br />
 
 
 * **[MZoom](MZoom)**<br />
 
-	* **content** - [Material](Home) <br />
-	* **container** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
+	* **container** - [Material](Material) <br />
 	* **keepAspect** - bool <br />
 
 
 * **[MZoomToFill](MZoomToFill)**<br />
 
-	* **content** - [Material](Home) <br />
-	* **container** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
+	* **container** - [Material](Material) <br />
 	* **crop** - bool <br />
 
 
 * **[MScale](MScale)**<br />
 
 	* **factor** - Transform\<Factor\> <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MDebug](MDebug)**<br />
@@ -731,32 +731,32 @@
 	For special cases see MDebug* into material_gui.flow<br />
 
 	* **c** - int <br />
-	* **box** - [Material](Home) <br />
+	* **box** - [Material](Material) <br />
 
 
 * **[MSize](MSize)**<br />
 	Deprecated. Use MFixSize instead of MSize.<br />
 
-	* **size** - [Material](Home) <br />
-	* **m** - [Material](Home) <br />
+	* **size** - [Material](Material) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MSizeOf](MSizeOf)**<br />
 
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MMovable](MMovable)**<br />
 
-	* **target** - [Material](Home) <br />
-	* **movableArea** - [Material](Home) <br />
+	* **target** - [Material](Material) <br />
+	* **movableArea** - [Material](Material) <br />
 	* **style** - \[[MMovableStyle](MMovableStyle)\] <br />
 
 
 * **[MResizable](MResizable)**<br />
 	Scales to available area for WidthHeight(-1., -1.)<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 	* **style** - \[[MResizableStyle](MResizableStyle)\] <br />
 
 
@@ -765,7 +765,7 @@
 	MDraggable and MDropSpot are left here for backward compatibility<br />
 
 	* **id** - int <br />
-	* **stationary** - [Material](Home) <br />
+	* **stationary** - [Material](Material) <br />
 	* **style** - \[[MDragStyle](MDragStyle)\] <br />
 
 
@@ -773,14 +773,14 @@
 
 	* **onHover** - DynamicBehaviour\<int\> <br />
 	* **onDrop** - DynamicBehaviour\<int\> <br />
-	* **dropTropic** - [Material](Home) <br />
+	* **dropTropic** - [Material](Material) <br />
 
 
 * **[MDropSpot2](MDropSpot2)**<br />
 
 	* **onHover** - DynamicBehaviour\<int\> <br />
 	* **onDrop** - DynamicBehaviour\<int\> <br />
-	* **dropTropic** - [Material](Home) <br />
+	* **dropTropic** - [Material](Material) <br />
 	* **handle** - bool <br />
 
 
@@ -801,8 +801,8 @@
 
 * **[MMask](MMask)**<br />
 
-	* **content** - [Material](Home) <br />
-	* **mask** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
+	* **mask** - [Material](Material) <br />
 
 
 * **[MPicture](MPicture)**<br />
@@ -814,7 +814,7 @@
 * **[MExplicitTheme](MExplicitTheme)**<br />
 	Set a specific theme for the target<br />
 
-	* **target** - [Material](Home) <br />
+	* **target** - [Material](Material) <br />
 	* **light** - Transform\<bool\> <br />
 	* **state** - \[[MComponentGroupState](MComponentGroupState)\] <br />
 
@@ -834,24 +834,24 @@
 	Scales available space<br />
 
 	* **factor** - Transform\<Factor\> <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MShift](MShift)**<br />
 
-	* **m** - [Material](Home) <br />
-	* **distance** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
+	* **distance** - [Material](Material) <br />
 
 
 * **[MComponentGroup](MComponentGroup)**<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 	* **state** - \[[MComponentGroupState](MComponentGroupState)\] <br />
 
 
 * **[MComponentGroupMutable](MComponentGroupMutable)**<br />
 
-	* **content** - Transform\<[Material](Home)\> <br />
+	* **content** - Transform\<[Material](Material)\> <br />
 	* **state** - \[[MComponentGroupState](MComponentGroupState)\] <br />
 
 
@@ -873,46 +873,46 @@
 * **[MFullWindow](MFullWindow)**<br />
 
 	* **fw** - DynamicBehaviour\<bool\> <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MFullScreen](MFullScreen)**<br />
 
 	* **fs** - DynamicBehaviour\<bool\> <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MSwipe](MSwipe)**<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 	* **state** - \[[MSwipeState](MSwipeState)\] <br />
 
 
 * **[MGetManager](MGetManager)**<br />
 
-	* **fn** - (MaterialManager) -> [Material](Home) <br />
+	* **fn** - (MaterialManager) -> [Material](Material) <br />
 
 
 * **[MGetFocusGroup](MGetFocusGroup)**<br />
 
-	* **fn** - (MFocusGroup) -> [Material](Home) <br />
+	* **fn** - (MFocusGroup) -> [Material](Material) <br />
 
 
 * **[MGetMaterial2Tropic](MGetMaterial2Tropic)**<br />
 
-	* **fn** - (([Material](Home), MFocusGroup) -> [Tropic](Tropic)) -> [Material](Home) <br />
+	* **fn** - (([Material](Material), MFocusGroup) -> [Tropic](Tropic)) -> [Material](Material) <br />
 
 
 * **[MAccess](MAccess)**<br />
 
 	* **prop** - \[FAccessProperty\] <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MPositionScale](MPositionScale)**<br />
 
 	* **positionScale** - DynamicBehaviour\<PositionScale\> <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MRealHTML](MRealHTML)**<br />
@@ -933,7 +933,7 @@
 * **[MFilter](MFilter)**<br />
 
 	* **filters** - \[Filters\] <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MBottomNav](MBottomNav)**<br />
@@ -953,7 +953,7 @@
 	Draggable and DropSpot in one<br />
 
 	* **id** - Transform\<int\> <br />
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 	* **style** - \[[MDragDropStyle](MDragDropStyle)\] <br />
 
 
@@ -962,7 +962,7 @@
 	Helpers for implementing custom elements<br />
 	<br />
 
-	* **fn** - (**tropic2acc** - (**mat** - [Material](Home), **parentInfo** - TParentInfo, **sheet** - Stylesheet, **metricsOnly** - bool) -> TAcc, **parentInfo** - TParentInfo, **sheet** - Stylesheet, **metricsOnly** - bool) -> TAcc <br />
+	* **fn** - (**tropic2acc** - (**mat** - [Material](Material), **parentInfo** - TParentInfo, **sheet** - Stylesheet, **metricsOnly** - bool) -> TAcc, **parentInfo** - TParentInfo, **sheet** - Stylesheet, **metricsOnly** - bool) -> TAcc <br />
 
 
 * **[MStepper](MStepper)**<br />
@@ -992,17 +992,17 @@
 	* **margin** - double <br />
 	* **radius** - double <br />
 	* **style** - \[TGraphicsStyle\] <br />
-	* **box** - [Material](Home) <br />
+	* **box** - [Material](Material) <br />
 
 
 * **[MRawButton](MRawButton)**<br />
 	Use MComponent instead of MRawButton<br />
 	MRawButton is left here for backward compatibility<br />
 
-	* **normal** - [Material](Home) <br />
-	* **hover** - [Material](Home) <br />
-	* **pressed** - [Material](Home) <br />
-	* **disabled** - [Material](Home) <br />
+	* **normal** - [Material](Material) <br />
+	* **hover** - [Material](Material) <br />
+	* **pressed** - [Material](Material) <br />
+	* **disabled** - [Material](Material) <br />
 	* **shortcut** - string <br />
 	* **style** - \[TButtonStyle\] <br />
 	* **state** - \[[MRawButtonState](MRawButtonState)\] <br />
@@ -1036,7 +1036,7 @@
 * **[MDynamicDataTable](MDynamicDataTable)**<br />
 
 	* **columns** - \[MColumnDynamic\] <br />
-	* **rows** - Transform\<\[\[[Material](Home)\]\]\> <br />
+	* **rows** - Transform\<\[\[[Material](Material)\]\]\> <br />
 	* **style** - \[[MDataTableStyle](MDataTableStyle)\] <br />
 
 
@@ -1052,8 +1052,8 @@
 * **[MTweak](MTweak)**<br />
 
 	* **style** - \[TTweakStyle\] <br />
-	* **content** - [Material](Home) <br />
-	* **size** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
+	* **size** - [Material](Material) <br />
 
 
 * **[MMouseDownAround](MMouseDownAround)**<br />
@@ -1062,7 +1062,7 @@
 	* **down** - DynamicBehaviour\<bool\> <br />
 	* **hover** - DynamicBehaviour\<bool\> <br />
 	* **onClick** - () -> void <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MClickable](MClickable)**<br />
@@ -1071,14 +1071,14 @@
 	<br />
 	Sends down events to lower z-order elements.<br />
 
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 	* **onClick** - () -> void <br />
 
 
 * **[MComponent](MComponent)**<br />
 
 	* **state** - \[[MButtonState](MButtonState)\] <br />
-	* **fn** - (**focus** - MFocus) -> [Material](Home) <br />
+	* **fn** - (**focus** - MFocus) -> [Material](Material) <br />
 
 
 * **[MReorderGrids](MReorderGrids)**<br />
@@ -1086,7 +1086,7 @@
 	* **items** - \[\[MReorderItem\]\] <br />
 	* **order** - DynamicBehaviour\<\[\[int\]\]\> <br />
 	* **style** - \[\[[MReorderGridStyle](MReorderGridStyle)\]\] <br />
-	* **fn** - (\[[Material](Home)\]) -> [Material](Home) <br />
+	* **fn** - (\[[Material](Material)\]) -> [Material](Material) <br />
 
 
 * **[MReorderGrid](MReorderGrid)**<br />
@@ -1100,7 +1100,7 @@
 * **[MDynamicGroup2](MDynamicGroup2)**<br />
 
 	* **stackChanges** - DynamicBehaviour\<\[[MGroupChange](MGroupChange)\]\> <br />
-	* **currentStack** - ref \[[Material](Home)\] <br />
+	* **currentStack** - ref \[[Material](Material)\] <br />
 	* **combiner** - TCombiner <br />
 
 
@@ -1108,13 +1108,13 @@
 	Inspects metrics of m. See MAttach* helpers into material_gui also.<br />
 
 	* **inspectors** - \[TInspector\] <br />
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 
 
 * **[MBackdrop](MBackdrop)**<br />
 
-	* **header** - [Material](Home) <br />
-	* **content** - [Material](Home) <br />
+	* **header** - [Material](Material) <br />
+	* **content** - [Material](Material) <br />
 	* **style** - \[[MBackdropStyle](MBackdropStyle)\] <br />
 
 

@@ -6,4 +6,4 @@
 * **margin** - double<br />
 * **radius** - double<br />
 * **style** - \[TGraphicsStyle\]<br />
-* **box** - [Material](Home)<br />
+* **box** - [Material](Material)<br />

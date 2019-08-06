@@ -7,7 +7,7 @@
 
 * **MPrimaryAction**<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 
 
 * **MDisableHover**<br />

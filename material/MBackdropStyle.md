@@ -20,7 +20,7 @@
 
 * **MBackdropItems**<br />
 
-	* **items** - \[[Material](Home)\] <br />
+	* **items** - \[[Material](Material)\] <br />
 
 
 * **MBackdropLeftIcon**<br />

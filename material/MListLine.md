@@ -33,7 +33,7 @@
 
 * **MCustomLine**<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 	* **state** - \[[MListLineState](MListLineState)\] <br />
 
 

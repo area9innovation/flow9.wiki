@@ -42,6 +42,6 @@
 * **MPointMarker**<br />
 	custom markers. only for lines<br />
 
-	* **getMarker** - (**index** - int, **y** - double) -> [Material](Home) <br />
+	* **getMarker** - (**index** - int, **y** - double) -> [Material](Material) <br />
 
 

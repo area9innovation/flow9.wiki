@@ -42,7 +42,7 @@
 * **MToolbarContent**<br />
 	Can be bigger than toolbar size. Displayed below content of the toolbar (menu icon, title etc.).<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 	* **addBorders** - bool <br />
 
 
@@ -56,7 +56,7 @@
 
 * **MCustomExpander**<br />
 
-	* **expander** - [Material](Home) <br />
+	* **expander** - [Material](Material) <br />
 
 
 * **MShowExpander**<br />
@@ -66,7 +66,7 @@
 
 * **MToolbarBackButton**<br />
 
-	* **button** - [Material](Home) <br />
+	* **button** - [Material](Material) <br />
 
 
 * **MExtendedToolbar**<br />

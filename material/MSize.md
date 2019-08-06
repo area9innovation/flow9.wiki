@@ -4,5 +4,5 @@
 
 Deprecated. Use MFixSize instead of MSize.<br />
 
-* **size** - [Material](Home)<br />
-* **m** - [Material](Home)<br />
+* **size** - [Material](Material)<br />
+* **m** - [Material](Material)<br />

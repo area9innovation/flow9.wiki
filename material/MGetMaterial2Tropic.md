@@ -3,4 +3,4 @@
 ### **MGetMaterial2Tropic**<br />
 
 
-* **fn** - (([Material](Home), MFocusGroup) -> [Tropic](Tropic)) -> [Material](Home)<br />
+* **fn** - (([Material](Material), MFocusGroup) -> [Tropic](Tropic)) -> [Material](Material)<br />

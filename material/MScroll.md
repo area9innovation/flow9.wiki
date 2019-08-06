@@ -3,6 +3,6 @@
 ### **MScroll**<br />
 
 
-* **content** - [Material](Home)<br />
-* **box** - [Material](Home)<br />
+* **content** - [Material](Material)<br />
+* **box** - [Material](Material)<br />
 * **style** - \[[MScrollStyle](MScrollStyle)\]<br />

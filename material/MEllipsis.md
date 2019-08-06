@@ -3,6 +3,6 @@
 ### **MEllipsis**<br />
 
 
-* **full** - [Material](Home)<br />
-* **size** - [Material](Home)<br />
+* **full** - [Material](Material)<br />
+* **size** - [Material](Material)<br />
 * **style** - \[[MEllipsisStyle](MEllipsisStyle)\]<br />

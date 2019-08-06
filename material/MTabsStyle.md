@@ -83,12 +83,12 @@
 
 * **MTabsPanelButton**<br />
 
-	* **button** - [Material](Home) <br />
+	* **button** - [Material](Material) <br />
 
 
 * **MTabsAddAction**<br />
 
-	* **action** - (int) -> [Material](Home) <br />
+	* **action** - (int) -> [Material](Material) <br />
 
 
 * **MMaxHeight**<br />

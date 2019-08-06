@@ -12,6 +12,6 @@ you should handle menu opening yourself.<br />
 You can handle onClick actions from whole menu with item id as parameter using MOnListClick or<br />
 separately for each menu item using MOnClick. Same goes for MSubMenu.<br />
 
-* **button** - [Material](Home)<br />
+* **button** - [Material](Material)<br />
 * **items** - \[[MMenuLine](MMenuLine)\]<br />
 * **style** - \[[MMenuStyle](MMenuStyle)\]<br />

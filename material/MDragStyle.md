@@ -5,7 +5,7 @@
 
 * **MDragShape**<br />
 
-	* **shape** - [Material](Home) <br />
+	* **shape** - [Material](Material) <br />
 
 
 * **TDragStyle**<br />

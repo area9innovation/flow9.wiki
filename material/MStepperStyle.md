@@ -115,7 +115,7 @@
 * **MStepperCustomFooter**<br />
 	Allows to change the footer layout for hstepper<br />
 
-	* **layout** - (**previous** - [Material](Home), **cancel** - [Material](Home), **next** - [Material](Home), **borders** - ([Material](Home)) -> [Material](Home)) -> [Material](Home) <br />
+	* **layout** - (**previous** - [Material](Material), **cancel** - [Material](Material), **next** - [Material](Material), **borders** - ([Material](Material)) -> [Material](Material)) -> [Material](Material) <br />
 
 
 * **MStepperTestSupport**<br />

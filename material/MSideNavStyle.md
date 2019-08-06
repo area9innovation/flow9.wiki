@@ -21,7 +21,7 @@
 
 * **MSubList**<br />
 
-	* **list** - [Material](Home) <br />
+	* **list** - [Material](Material) <br />
 
 
 * **MSideNavMini**<br />

@@ -4,4 +4,4 @@
 
 
 * **name** - string<br />
-* **scope** - [Material](Home)<br />
+* **scope** - [Material](Material)<br />

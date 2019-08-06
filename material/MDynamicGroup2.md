@@ -4,5 +4,5 @@
 
 
 * **stackChanges** - DynamicBehaviour\<\[[MGroupChange](MGroupChange)\]\><br />
-* **currentStack** - ref \[[Material](Home)\]<br />
+* **currentStack** - ref \[[Material](Material)\]<br />
 * **combiner** - TCombiner<br />

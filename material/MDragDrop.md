@@ -6,5 +6,5 @@
 Draggable and DropSpot in one<br />
 
 * **id** - Transform\<int\><br />
-* **content** - [Material](Home)<br />
+* **content** - [Material](Material)<br />
 * **style** - \[[MDragDropStyle](MDragDropStyle)\]<br />

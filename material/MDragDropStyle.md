@@ -73,12 +73,12 @@
 
 * **MDraggingContent**<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 
 
 * **MDraggingPlaceholder**<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 
 
 * **MContentVisibleOnDrag**<br />

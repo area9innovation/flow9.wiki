@@ -7,12 +7,12 @@
 
 * **MPrimaryAction**<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 
 
 * **MSecondaryAction**<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 
 
 * **[MLeaveBehind](MLeaveBehind)**<br />

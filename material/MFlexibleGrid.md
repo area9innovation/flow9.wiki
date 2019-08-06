@@ -3,5 +3,5 @@
 ### **MFlexibleGrid**<br />
 
 
-* **items** - Transform\<\[[Material](Home)\]\><br />
+* **items** - Transform\<\[[Material](Material)\]\><br />
 * **style** - \[[MFlexibleGridStyle](MFlexibleGridStyle)\]<br />

@@ -11,7 +11,7 @@
 
 * **MNavigationMenuCustom**<br />
 
-	* **m** - [Material](Home) <br />
+	* **m** - [Material](Material) <br />
 	* **action** - \[[MNavigationMenuAction](MNavigationMenuAction)\] <br />
 
 

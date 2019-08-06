@@ -5,12 +5,12 @@
 
 * **MResizableMinMax**<br />
 
-	* **min** - [Material](Home) <br />
-	* **max** - [Material](Home) <br />
+	* **min** - [Material](Material) <br />
+	* **max** - [Material](Material) <br />
 
 
 * **MResizableOnCreate**<br />
 
-	* **size** - [Material](Home) <br />
+	* **size** - [Material](Material) <br />
 
 

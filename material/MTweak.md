@@ -4,5 +4,5 @@
 
 
 * **style** - \[TTweakStyle\]<br />
-* **content** - [Material](Home)<br />
-* **size** - [Material](Home)<br />
+* **content** - [Material](Material)<br />
+* **size** - [Material](Material)<br />

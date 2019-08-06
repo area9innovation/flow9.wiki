@@ -5,7 +5,7 @@
 
 * **MStepperFeedback**<br />
 
-	* **content** - () -> [Material](Home) <br />
+	* **content** - () -> [Material](Material) <br />
 
 
 * **MultilineErrorState**<br />

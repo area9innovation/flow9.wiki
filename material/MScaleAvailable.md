@@ -5,4 +5,4 @@
 Scales available space<br />
 
 * **factor** - Transform\<Factor\><br />
-* **m** - [Material](Home)<br />
+* **m** - [Material](Material)<br />

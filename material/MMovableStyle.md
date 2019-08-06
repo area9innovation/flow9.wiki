@@ -16,7 +16,7 @@
 * **MMovableGrabArea**<br />
 	Area with which you can grab target, padding is the distance from top-left corner.<br />
 
-	* **padding** - [Material](Home) <br />
-	* **area** - [Material](Home) <br />
+	* **padding** - [Material](Material) <br />
+	* **area** - [Material](Material) <br />
 
 

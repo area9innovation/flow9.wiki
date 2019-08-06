@@ -4,5 +4,5 @@
 
 Scales to available area for WidthHeight(-1., -1.)<br />
 
-* **content** - [Material](Home)<br />
+* **content** - [Material](Material)<br />
 * **style** - \[[MResizableStyle](MResizableStyle)\]<br />

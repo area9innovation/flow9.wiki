@@ -35,7 +35,7 @@
 
 * **MMenuCustomLine**<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 	* **style** - \[[MListLineState](MListLineState)\] <br />
 
 

@@ -86,8 +86,8 @@
 * **MLeftCustomButton**<br />
 	Left button<br />
 
-	* **closed** - [Material](Home) <br />
-	* **open** - [Material](Home) <br />
+	* **closed** - [Material](Material) <br />
+	* **open** - [Material](Material) <br />
 	* **inputIndent** - double <br />
 
 

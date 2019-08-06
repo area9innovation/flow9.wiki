@@ -3,5 +3,5 @@
 ### **MCols2**<br />
 
 
-* **m1** - [Material](Home)<br />
-* **m2** - [Material](Home)<br />
+* **m1** - [Material](Material)<br />
+* **m2** - [Material](Material)<br />

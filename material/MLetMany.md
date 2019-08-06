@@ -3,5 +3,5 @@
 ### **MLetMany**<br />
 
 
-* **items** - \[Pair\<string, [Material](Home)\>\]<br />
-* **scope** - [Material](Home)<br />
+* **items** - \[Pair\<string, [Material](Material)\>\]<br />
+* **scope** - [Material](Material)<br />

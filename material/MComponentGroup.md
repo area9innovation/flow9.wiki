@@ -3,5 +3,5 @@
 ### **MComponentGroup**<br />
 
 
-* **content** - [Material](Home)<br />
+* **content** - [Material](Material)<br />
 * **state** - \[[MComponentGroupState](MComponentGroupState)\]<br />

@@ -4,5 +4,5 @@
 
 
 * **columns** - \[MColumnDynamic\]<br />
-* **rows** - Transform\<\[\[[Material](Home)\]\]\><br />
+* **rows** - Transform\<\[\[[Material](Material)\]\]\><br />
 * **style** - \[[MDataTableStyle](MDataTableStyle)\]<br />

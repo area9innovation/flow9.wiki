@@ -7,4 +7,4 @@
 * **down** - DynamicBehaviour\<bool\><br />
 * **hover** - DynamicBehaviour\<bool\><br />
 * **onClick** - () -> void<br />
-* **m** - [Material](Home)<br />
+* **m** - [Material](Material)<br />

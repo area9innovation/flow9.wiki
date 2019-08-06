@@ -5,7 +5,7 @@
 
 * **MSNSmallHead**<br />
 
-	* **content** - \[[Material](Home)\] <br />
+	* **content** - \[[Material](Material)\] <br />
 
 
 * **MSNCardHead**<br />
@@ -19,6 +19,6 @@
 
 * **MSNCustomHead**<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 
 

@@ -3,6 +3,6 @@
 ### **MMovable**<br />
 
 
-* **target** - [Material](Home)<br />
-* **movableArea** - [Material](Home)<br />
+* **target** - [Material](Material)<br />
+* **movableArea** - [Material](Material)<br />
 * **style** - \[[MMovableStyle](MMovableStyle)\]<br />

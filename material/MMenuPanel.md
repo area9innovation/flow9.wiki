@@ -4,5 +4,5 @@
 
 Menu panel that takes full width.<br />
 
-* **items** - \[[Material](Home)\]<br />
+* **items** - \[[Material](Material)\]<br />
 * **style** - \[[MMenuPanelStyle](MMenuPanelStyle)\]<br />

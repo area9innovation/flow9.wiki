@@ -3,4 +3,4 @@
 ### **MGetFocusGroup**<br />
 
 
-* **fn** - (MFocusGroup) -> [Material](Home)<br />
+* **fn** - (MFocusGroup) -> [Material](Material)<br />

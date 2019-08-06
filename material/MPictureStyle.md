@@ -12,7 +12,7 @@
 
 * **MPictureCustomLoading**<br />
 
-	* **loading** - [Material](Home) <br />
+	* **loading** - [Material](Material) <br />
 
 
 * **MPictureSize**<br />

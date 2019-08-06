@@ -14,12 +14,12 @@
 * **MLeftDecorations**<br />
 	Place next to item corresponding Material, length of extraItems should be equal length of items.<br />
 
-	* **extraItems** - \[[Material](Home)\] <br />
+	* **extraItems** - \[[Material](Material)\] <br />
 
 
 * **MRightDecorations**<br />
 
-	* **extraItems** - \[[Material](Home)\] <br />
+	* **extraItems** - \[[Material](Material)\] <br />
 
 
 * **MDropDownBorder**<br />

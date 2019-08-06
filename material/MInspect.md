@@ -5,4 +5,4 @@
 Inspects metrics of m. See MAttach* helpers into material_gui also.<br />
 
 * **inspectors** - \[TInspector\]<br />
-* **m** - [Material](Home)<br />
+* **m** - [Material](Material)<br />

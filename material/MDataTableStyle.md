@@ -100,7 +100,7 @@
 * **MHeaderActions**<br />
 	Adds an additional header to table. Avoid using height fillers in actions when MPaginationAutoScaling is present.<br />
 
-	* **actions** - [Material](Home) <br />
+	* **actions** - [Material](Material) <br />
 	* **style** - \[[MDataTableHeaderActionsStyle](MDataTableHeaderActionsStyle)\] <br />
 
 
@@ -174,7 +174,7 @@
 	Add this cols as a first fixed row<br />
 
 	* **show** - Transform\<bool\> <br />
-	* **cols** - \[[Material](Home)\] <br />
+	* **cols** - \[[Material](Material)\] <br />
 	* **style** - \[[MFixedRowStyle](MFixedRowStyle)\] <br />
 
 

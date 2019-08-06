@@ -8,7 +8,7 @@
 * **MTabIcon**<br />
 	Icon placed in the middle of the tab above the text<br />
 
-	* **icon** - [Material](Home) <br />
+	* **icon** - [Material](Material) <br />
 
 
 * **MCustomWidth**<br />

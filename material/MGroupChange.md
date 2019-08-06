@@ -5,7 +5,7 @@
 
 * **MGroupAdd**<br />
 
-	* **mat** - [Material](Home) <br />
+	* **mat** - [Material](Material) <br />
 	* **z** - int <br />
 
 
@@ -22,7 +22,7 @@
 
 * **MGroupReplace**<br />
 
-	* **mat** - [Material](Home) <br />
+	* **mat** - [Material](Material) <br />
 	* **z** - int <br />
 
 

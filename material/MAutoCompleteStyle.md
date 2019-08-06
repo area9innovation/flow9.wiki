@@ -9,7 +9,7 @@
 	Material copy of TCompletionFn<br />
 	Use fixed sizes for scroll to work properly<br />
 
-	* **fn** - (**match** - SentenceMatch, **selected** - bool, **setWord** - (SentenceMatch) -> void) -> [Material](Home) <br />
+	* **fn** - (**match** - SentenceMatch, **selected** - bool, **setWord** - (SentenceMatch) -> void) -> [Material](Material) <br />
 
 
 * **TCompletionFn**<br />

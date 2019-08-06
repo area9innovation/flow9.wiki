@@ -3,4 +3,4 @@
 ### **MGetManager**<br />
 
 
-* **fn** - (MaterialManager) -> [Material](Home)<br />
+* **fn** - (MaterialManager) -> [Material](Material)<br />

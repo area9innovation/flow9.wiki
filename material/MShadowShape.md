@@ -4,5 +4,5 @@
 
 
 * **z** - Transform\<double\><br />
-* **m** - [Material](Home)<br />
+* **m** - [Material](Material)<br />
 * **shape** - [ShadowShape](ShadowShape)<br />

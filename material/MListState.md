@@ -57,7 +57,7 @@
 
 * **MReorderDropSpot**<br />
 
-	* **spot** - [Material](Home) <br />
+	* **spot** - [Material](Material) <br />
 
 
 * **MReorderCustomDraggingOrder**<br />

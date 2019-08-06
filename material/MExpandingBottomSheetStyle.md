@@ -10,7 +10,7 @@
 
 * **MExpandingBottomSheetAdditional**<br />
 
-	* **items** - \[[Material](Home)\] <br />
+	* **items** - \[[Material](Material)\] <br />
 
 
 * **[MColor](MColor)**<br />

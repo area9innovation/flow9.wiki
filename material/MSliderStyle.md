@@ -90,7 +90,7 @@
 	  since thumb is likely to be animated. So use your own MBorder to set upper border<br />
 	  if you're not satisfied with material spec one<br />
 
-	* **mkThumb** - (**down** - Transform\<bool\>, **focused** - Transform\<bool\>) -> [Material](Home) <br />
+	* **mkThumb** - (**down** - Transform\<bool\>, **focused** - Transform\<bool\>) -> [Material](Material) <br />
 
 
 * **MSliderShowDiscreteValues**<br />

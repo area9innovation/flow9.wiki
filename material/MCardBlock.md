@@ -6,15 +6,15 @@
 * **MRichMediaBlock**<br />
 	Block for custom material<br />
 
-	* **content** - [Material](Home) <br />
+	* **content** - [Material](Material) <br />
 	* **style** - \[[MCardStyle](MCardStyle)\] <br />
 
 
 * **MActionBlock**<br />
 	Block for actions (icon buttons, buttons etc.). left, right - items aligned to the left or right<br />
 
-	* **left** - \[[Material](Home)\] <br />
-	* **right** - \[[Material](Home)\] <br />
+	* **left** - \[[Material](Material)\] <br />
+	* **right** - \[[Material](Material)\] <br />
 	* **style** - \[[MCardStyle](MCardStyle)\] <br />
 
 
@@ -52,8 +52,8 @@
 * **MExpanderBlock**<br />
 	Expander<br />
 
-	* **header** - [Material](Home) <br />
-	* **details** - () -> [Material](Home) <br />
+	* **header** - [Material](Material) <br />
+	* **details** - () -> [Material](Material) <br />
 	* **expander** - DynamicBehaviour\<bool\> <br />
 	* **expanderStyle** - \[[MExpanderStyle](MExpanderStyle)\] <br />
 

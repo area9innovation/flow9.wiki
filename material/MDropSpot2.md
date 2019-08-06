@@ -5,5 +5,5 @@
 
 * **onHover** - DynamicBehaviour\<int\><br />
 * **onDrop** - DynamicBehaviour\<int\><br />
-* **dropTropic** - [Material](Home)<br />
+* **dropTropic** - [Material](Material)<br />
 * **handle** - bool<br />

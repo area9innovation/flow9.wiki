@@ -5,6 +5,6 @@
 Workaround for MIf to prerender inner stuff, use only in special cases<br />
 
 * **condition** - Transform\<bool\><br />
-* **then** - [Material](Home)<br />
-* **elset** - [Material](Home)<br />
+* **then** - [Material](Material)<br />
+* **elset** - [Material](Material)<br />
 * **sameSize** - bool<br />

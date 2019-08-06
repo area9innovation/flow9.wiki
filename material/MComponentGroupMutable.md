@@ -3,5 +3,5 @@
 ### **MComponentGroupMutable**<br />
 
 
-* **content** - Transform\<[Material](Home)\><br />
+* **content** - Transform\<[Material](Material)\><br />
 * **state** - \[[MComponentGroupState](MComponentGroupState)\]<br />

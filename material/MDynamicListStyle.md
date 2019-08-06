@@ -15,7 +15,7 @@
 * **MEmptyMessage**<br />
 	When the list is empty, display this in the center<br />
 
-	* **message** - [Material](Home) <br />
+	* **message** - [Material](Material) <br />
 
 
 * **MListWidth**<br />

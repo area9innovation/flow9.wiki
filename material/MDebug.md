@@ -6,4 +6,4 @@ Draws rectangles : actual size - given color, minimum size - blue, maximum size 
 For special cases see MDebug* into material_gui.flow<br />
 
 * **c** - int<br />
-* **box** - [Material](Home)<br />
+* **box** - [Material](Material)<br />

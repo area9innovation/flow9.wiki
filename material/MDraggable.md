@@ -6,5 +6,5 @@ Use MDragDrop instead of MDraggable and MDropSpot<br />
 MDraggable and MDropSpot are left here for backward compatibility<br />
 
 * **id** - int<br />
-* **stationary** - [Material](Home)<br />
+* **stationary** - [Material](Material)<br />
 * **style** - \[[MDragStyle](MDragStyle)\]<br />
