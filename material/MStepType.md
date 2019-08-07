@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MStepType**<br />
 
@@ -10,11 +10,11 @@
 
 * **MClickableStep**<br />
 
-	* **clickable** - Transform\<bool\> <br />
+	* **clickable** - [Transform](Transform)\<bool\> <br />
 
 
 * **MOptionalStep**<br />
 
-	* **text** - Transform\<string\> <br />
+	* **text** - [Transform](Transform)\<string\> <br />
 
 

@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MFabStyle**<br />
 
@@ -56,6 +56,6 @@
 * **MElevation**<br />
 	Elevation on focus (8. by default)<br />
 
-	* **elevation** - Transform\<double\> <br />
+	* **elevation** - [Transform](Transform)\<double\> <br />
 
 

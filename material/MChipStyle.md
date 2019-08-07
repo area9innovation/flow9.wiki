@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MChipStyle**<br />
 
@@ -14,15 +14,15 @@
 
 * **MChipSelectable**<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 	* **selected** - DynamicBehaviour\<bool\> <br />
 
 
 * **MChipHoverActive**<br />
 	MChipHoverActive - translates behaviours to control MChip's appearance<br />
 
-	* **hover** - Transform\<int\> <br />
-	* **active** - Transform\<bool\> <br />
+	* **hover** - [Transform](Transform)\<int\> <br />
+	* **active** - [Transform](Transform)\<bool\> <br />
 
 
 * **[MButtonState](MButtonState)**<br />

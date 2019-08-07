@@ -1,9 +1,9 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MRenderStyle**<br />
 
 
-* **TRenderStyle**<br />
+* **[TRenderStyle](TRenderStyle)**<br />
 
 * **MFeedbackOptions**<br />
 
@@ -47,16 +47,16 @@
 * **MFocusEnabled**<br />
 	Enable or disable shortcuts and keys for focus, theme changer and feedback snapshots.<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MThemeChangerEnabled**<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MFeedbackSnapshotEnabled**<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 

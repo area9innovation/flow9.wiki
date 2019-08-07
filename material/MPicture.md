@@ -1,7 +1,8 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MPicture**<br />
+### **MPicture** <br />
 
 
-* **picURL** - string<br />
-* **style** - \[[MPictureStyle](MPictureStyle)\]<br />
+* **picURL** : string<br />
+* **style** : \[[MPictureStyle](MPictureStyle)\]<br />
+

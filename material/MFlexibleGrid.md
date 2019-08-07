@@ -1,7 +1,8 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MFlexibleGrid**<br />
+### **MFlexibleGrid** <br />
 
 
-* **items** - Transform\<\[[Material](Material)\]\><br />
-* **style** - \[[MFlexibleGridStyle](MFlexibleGridStyle)\]<br />
+* **items** : [Transform](Transform)\<\[[Material](Material)\]\><br />
+* **style** : \[[MFlexibleGridStyle](MFlexibleGridStyle)\]<br />
+

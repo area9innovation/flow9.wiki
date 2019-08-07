@@ -1,8 +1,9 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MAlpha**<br />
+### **MAlpha** <br />
 
 See also MAvailable* helpers into material_gui.flow<br />
 
-* **alpha** - Transform\<double\><br />
-* **m** - [Material](Material)<br />
+* **alpha** : [Transform](Transform)\<double\><br />
+* **m** : [Material](Material)<br />
+

@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MScrollStyle**<br />
 
@@ -7,7 +7,7 @@
 
 * **MScrollToFocusEnabled**<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **[MComponentGroupState](MComponentGroupState)**<br />

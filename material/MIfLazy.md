@@ -1,7 +1,8 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MIfLazy**<br />
+### **MIfLazy** <br />
 
 
-* **condition** - Transform\<bool\><br />
-* **f** - (bool) -> [Material](Material)<br />
+* **condition** : [Transform](Transform)\<bool\><br />
+* **f** : (bool) -> [Material](Material)<br />
+

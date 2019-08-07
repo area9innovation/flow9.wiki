@@ -1,7 +1,8 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MLetMany**<br />
+### **MLetMany** <br />
 
 
-* **items** - \[Pair\<string, [Material](Material)\>\]<br />
-* **scope** - [Material](Material)<br />
+* **items** : \[Pair\<string, [Material](Material)\>\]<br />
+* **scope** : [Material](Material)<br />
+

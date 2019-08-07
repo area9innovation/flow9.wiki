@@ -1,7 +1,8 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MColorPicker**<br />
+### **MColorPicker** <br />
 
 
-* **color** - DynamicBehaviour\<[MColor](MColor)\><br />
-* **style** - \[[MColorPickerStyle](MColorPickerStyle)\]<br />
+* **color** : DynamicBehaviour\<[MColor](MColor)\><br />
+* **style** : \[[MColorPickerStyle](MColorPickerStyle)\]<br />
+

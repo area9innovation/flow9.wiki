@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MExpanderStyle**<br />
 
@@ -26,14 +26,14 @@
 
 * **MExpanderBackgroundStyle**<br />
 
-	* **header** - \[TGraphicsStyle\] <br />
-	* **details** - \[TGraphicsStyle\] <br />
+	* **header** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
+	* **details** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MNoDispose**<br />

@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MTabsStyle**<br />
 
@@ -13,19 +13,19 @@
 * **MBackgroundStyle**<br />
 	Background style of the popup<br />
 
-	* **style** - \[TGraphicsStyle\] <br />
+	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MTabsBackgroundStyle**<br />
 	Background style of the tabs<br />
 
-	* **style** - \[TGraphicsStyle\] <br />
+	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MTabsContentBackgroundStyle**<br />
 	Background style of the tabs content<br />
 
-	* **style** - \[TGraphicsStyle\] <br />
+	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MTabsIndicatorColor**<br />
@@ -58,7 +58,7 @@
 * **MElevation**<br />
 	Elevation on focus (8. by default)<br />
 
-	* **elevation** - Transform\<double\> <br />
+	* **elevation** - [Transform](Transform)\<double\> <br />
 
 
 * **MNoDispose**<br />
@@ -78,7 +78,7 @@
 
 * **MShowTooltip**<br />
 
-	* **show** - Transform\<bool\> <br />
+	* **show** - [Transform](Transform)\<bool\> <br />
 
 
 * **MTabsPanelButton**<br />
@@ -99,7 +99,7 @@
 * **MListReorder**<br />
 
 	* **order** - DynamicBehaviour\<\[int\]\> <br />
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MGrabDelay**<br />

@@ -1,8 +1,9 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MDynamicMenu**<br />
+### **MDynamicMenu** <br />
 
 
-* **button** - [Material](Material)<br />
-* **items** - Transform\<\[[MMenuLine](MMenuLine)\]\><br />
-* **style** - \[[MMenuStyle](MMenuStyle)\]<br />
+* **button** : [Material](Material)<br />
+* **items** : [Transform](Transform)\<\[[MMenuLine](MMenuLine)\]\><br />
+* **style** : \[[MMenuStyle](MMenuStyle)\]<br />
+

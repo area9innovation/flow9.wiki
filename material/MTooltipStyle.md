@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MTooltipStyle**<br />
 
@@ -6,7 +6,7 @@
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MDisableOnDragging**<br />
@@ -17,7 +17,7 @@
 * **MBackgroundStyle**<br />
 	Background style of the popup<br />
 
-	* **style** - \[TGraphicsStyle\] <br />
+	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MLeft**<br />
@@ -45,6 +45,6 @@
 * **MTranslatePosition**<br />
 	Translate tooltip position<br />
 
-	* **point** - Transform\<Point\> <br />
+	* **point** - [Transform](Transform)\<Point\> <br />
 
 

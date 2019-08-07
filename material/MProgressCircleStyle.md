@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MProgressCircleStyle**<br />
 
@@ -23,6 +23,6 @@
 * **MAddArrow**<br />
 	Add arrow to the tip of the progress circle<br />
 
-	* **arrowScale** - Transform\<double\> <br />
+	* **arrowScale** - [Transform](Transform)\<double\> <br />
 
 

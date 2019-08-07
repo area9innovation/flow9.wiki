@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MSNHead**<br />
 
@@ -13,8 +13,8 @@
 	* **background** - string <br />
 	* **photo** - MSNHeadPhoto <br />
 	* **additionalPhotos** - \[MSNHeadPhoto\] <br />
-	* **name** - Transform\<string\> <br />
-	* **additionalInfo** - Transform\<string\> <br />
+	* **name** - [Transform](Transform)\<string\> <br />
+	* **additionalInfo** - [Transform](Transform)\<string\> <br />
 
 
 * **MSNCustomHead**<br />

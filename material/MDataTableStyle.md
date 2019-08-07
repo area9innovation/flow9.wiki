@@ -1,11 +1,11 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MDataTableStyle**<br />
 
 
 * **MListSelection**<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 	* **multiple** - bool <br />
 	* **toggle** - bool <br />
 	* **selected** - DynamicBehaviour\<\[int\]\> <br />
@@ -13,7 +13,7 @@
 
 * **MListSelectionEnabled**<br />
 
-	* **enabled** - Transform\<\[Transform\<bool\>\]\> <br />
+	* **enabled** - [Transform](Transform)\<\[[Transform](Transform)\<bool\>\]\> <br />
 
 
 * **MPagination**<br />
@@ -58,7 +58,7 @@
 
 * **MOnListClick**<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 	* **onClick** - (int) -> void <br />
 
 
@@ -82,7 +82,7 @@
 * **MSelectedBackgroundStyle**<br />
 	MSelectedX styles works only with MListSelection() state<br />
 
-	* **style** - \[TGraphicsStyle\] <br />
+	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MCurrentPage**<br />
@@ -123,13 +123,13 @@
 * **MHoverEnabled**<br />
 	Disable hover<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MClickEnabled**<br />
 	Disable any mouse interaction without making component disabled<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MNoSeparators**<br />
@@ -144,7 +144,7 @@
 * **MExpandRow**<br />
 	Enabled or disable row expansion<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **TScrollEnabled**<br />
@@ -154,7 +154,7 @@
 * **MListReorder**<br />
 
 	* **order** - DynamicBehaviour\<\[int\]\> <br />
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MListReorderHideIcon**<br />
@@ -165,7 +165,7 @@
 * **MHeaderStyle**<br />
 	Style to define DataTable columns background and text style<br />
 
-	* **background** - \[TGraphicsStyle\] <br />
+	* **background** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 	* **textStyle** - \[[MTextStyle](MTextStyle)\] <br />
 	* **textStyleSelected** - \[[MTextStyle](MTextStyle)\] <br />
 
@@ -173,7 +173,7 @@
 * **MFixedRow**<br />
 	Add this cols as a first fixed row<br />
 
-	* **show** - Transform\<bool\> <br />
+	* **show** - [Transform](Transform)\<bool\> <br />
 	* **cols** - \[[Material](Material)\] <br />
 	* **style** - \[[MFixedRowStyle](MFixedRowStyle)\] <br />
 
@@ -187,7 +187,7 @@
 * **MRowBackgroundStyle**<br />
 	Add background for each row by row number (zero based)<br />
 
-	* **fn** - (**rowIndex** - int) -> \[TGraphicsStyle\] <br />
+	* **fn** - (**rowIndex** - int) -> \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MExternalSort**<br />

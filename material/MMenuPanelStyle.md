@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MMenuPanelStyle**<br />
 
@@ -12,13 +12,13 @@ MMenuPanelItems ::= MDropDownMenu, MMenu, MDropDown, MTextButton, MIconButton, M
 * **MElevation**<br />
 	Elevation on focus (8. by default)<br />
 
-	* **elevation** - Transform\<double\> <br />
+	* **elevation** - [Transform](Transform)\<double\> <br />
 
 
 * **MBackgroundStyle**<br />
 	Background style of the popup<br />
 
-	* **style** - \[TGraphicsStyle\] <br />
+	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MHeight**<br />
@@ -38,7 +38,7 @@ MMenuPanelItems ::= MDropDownMenu, MMenu, MDropDown, MTextButton, MIconButton, M
 * **MFocusEnabled**<br />
 	Enable or disable shortcuts and keys for focus, theme changer and feedback snapshots.<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MFocused**<br />

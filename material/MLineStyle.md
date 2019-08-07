@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MLineStyle**<br />
 
@@ -36,7 +36,7 @@
 
 * **MPointLabelStyle**<br />
 
-	* **style** - \[TParagraphStyle\] <br />
+	* **style** - \[[TParagraphStyle](TParagraphStyle)\] <br />
 
 
 * **MPointMarker**<br />

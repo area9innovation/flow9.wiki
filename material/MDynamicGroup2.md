@@ -1,8 +1,13 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MDynamicGroup2**<br />
+### **MDynamicGroup2** <br />
 
 
-* **stackChanges** - DynamicBehaviour\<\[[MGroupChange](MGroupChange)\]\><br />
-* **currentStack** - ref \[[Material](Material)\]<br />
-* **combiner** - TCombiner<br />
+* **stackChanges** : DynamicBehaviour\<\[[MGroupChange](MGroupChange)\]\><br />
+* **currentStack** : ref \[[Material](Material)\]<br />
+* **combiner** : [TCombiner](TCombiner)<br />
+
+**MDynamicGroup -> MDynamicGroup2**<br />
+
+* **stackChanges** : DynamicBehaviour\<\[[MGroupChange](MGroupChange)\]\> <br />
+

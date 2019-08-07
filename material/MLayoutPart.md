@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MLayoutPart**<br />
 
@@ -19,7 +19,7 @@
 
 * **MBottomSheet**<br />
 
-	* **content** - (**expanded** - Transform\<bool\>) -> [Material](Material) <br />
+	* **content** - (**expanded** - [Transform](Transform)\<bool\>) -> [Material](Material) <br />
 	* **style** - \[[MBottomSheetStyle](MBottomSheetStyle)\] <br />
 
 
@@ -32,6 +32,6 @@
 * **MBanner**<br />
 	For showing medium-priority messages. Appears on top of the content.<br />
 
-	* **banner** - Transform\<MBannerContent\> <br />
+	* **banner** - [Transform](Transform)\<MBannerContent\> <br />
 
 

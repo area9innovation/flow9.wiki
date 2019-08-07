@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MSwipeState**<br />
 
@@ -30,7 +30,7 @@
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MSwipeGap**<br />

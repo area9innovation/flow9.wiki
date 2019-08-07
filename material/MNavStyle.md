@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MNavStyle**<br />
 
@@ -12,7 +12,7 @@
 	Sidebar that constricts MContent.<br />
 	If you dont want it to react on expander pass dummy one instead of real.<br />
 
-	* **persistent** - Transform\<bool\> <br />
+	* **persistent** - [Transform](Transform)\<bool\> <br />
 
 
 * **MSideNavMini**<br />

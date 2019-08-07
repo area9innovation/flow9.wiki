@@ -1,10 +1,11 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MBorder**<br />
+### **MBorder** <br />
 
 
-* **left** - double<br />
-* **top** - double<br />
-* **right** - double<br />
-* **bottom** - double<br />
-* **m** - [Material](Material)<br />
+* **left** : double<br />
+* **top** : double<br />
+* **right** : double<br />
+* **bottom** : double<br />
+* **m** : [Material](Material)<br />
+

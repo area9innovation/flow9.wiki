@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MToolbarStyle**<br />
 
@@ -8,7 +8,7 @@
 * **MBackgroundStyle**<br />
 	Background style of the popup<br />
 
-	* **style** - \[TGraphicsStyle\] <br />
+	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MItemsColor**<br />
@@ -19,7 +19,7 @@
 * **MElevation**<br />
 	Elevation on focus (8. by default)<br />
 
-	* **elevation** - Transform\<double\> <br />
+	* **elevation** - [Transform](Transform)\<double\> <br />
 
 
 * **MWidth**<br />
@@ -61,7 +61,7 @@
 
 * **MShowExpander**<br />
 
-	* **show** - Transform\<bool\> <br />
+	* **show** - [Transform](Transform)\<bool\> <br />
 
 
 * **MToolbarBackButton**<br />
@@ -72,7 +72,7 @@
 * **MExtendedToolbar**<br />
 	Gives an ability to increase toolbar`s height from current to max (128. by default) and backwards.<br />
 
-	* **expand** - Transform\<bool\> <br />
+	* **expand** - [Transform](Transform)\<bool\> <br />
 	* **style** - \[[MExtendedToolbarStyle](MExtendedToolbarStyle)\] <br />
 
 

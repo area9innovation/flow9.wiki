@@ -1,9 +1,9 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MFixedRowStyle**<br />
 
 
-* **TGraphicsStyle**<br />
+* **[TGraphicsStyle](TGraphicsStyle)**<br />
 
 * **MOnClick**<br />
 	Only one type of MOnClick* is called when several conflicting styles are used.<br />

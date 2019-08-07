@@ -1,7 +1,8 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MComponentGroup**<br />
+### **MComponentGroup** <br />
 
 
-* **content** - [Material](Material)<br />
-* **state** - \[[MComponentGroupState](MComponentGroupState)\]<br />
+* **content** : [Material](Material)<br />
+* **state** : \[[MComponentGroupState](MComponentGroupState)\]<br />
+

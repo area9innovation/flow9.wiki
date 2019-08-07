@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MTextInputStyle**<br />
 
@@ -118,7 +118,7 @@
 
 * **MDynamicTextStyle**<br />
 
-	* **style** - Transform\<\[[MTextStyle](MTextStyle)\]\> <br />
+	* **style** - [Transform](Transform)\<\[[MTextStyle](MTextStyle)\]\> <br />
 
 
 * **MLabelTextStyle**<br />
@@ -171,14 +171,14 @@
 * **MElevation**<br />
 	Elevation on focus (8. by default)<br />
 
-	* **elevation** - Transform\<double\> <br />
+	* **elevation** - [Transform](Transform)\<double\> <br />
 
 
 * **MInputBackgroundStyle**<br />
 	Input background, empty for inputs without popups<br />
 
-	* **normal** - \[TGraphicsStyle\] <br />
-	* **focused** - \[TGraphicsStyle\] <br />
+	* **normal** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
+	* **focused** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MNativeInput**<br />
@@ -204,7 +204,7 @@
 * **MNumericStep**<br />
 	Sets step to increase/decrease value into numeric type textinput<br />
 
-	* **step** - Transform\<double\> <br />
+	* **step** - [Transform](Transform)\<double\> <br />
 
 
 * **MFilled**<br />

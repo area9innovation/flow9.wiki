@@ -1,6 +1,6 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MChart**<br />
+### **MChart** <br />
 
 <br />
 Line Chart<br />
@@ -9,5 +9,6 @@ Line Chart<br />
 Heigth of the chart is calculated without title and subtitle height<br />
 Width of the chart is calculated with width of the legend which is 1/4 of the chart width<br />
 
-* **data** - MChartData<br />
-* **style** - \[[MChartStyle](MChartStyle)\]<br />
+* **data** : MChartData<br />
+* **style** : \[[MChartStyle](MChartStyle)\]<br />
+

@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MSliderStyle**<br />
 
@@ -90,13 +90,13 @@
 	  since thumb is likely to be animated. So use your own MBorder to set upper border<br />
 	  if you're not satisfied with material spec one<br />
 
-	* **mkThumb** - (**down** - Transform\<bool\>, **focused** - Transform\<bool\>) -> [Material](Material) <br />
+	* **mkThumb** - (**down** - [Transform](Transform)\<bool\>, **focused** - [Transform](Transform)\<bool\>) -> [Material](Material) <br />
 
 
 * **MSliderShowDiscreteValues**<br />
 	By default true on mouse down or on hover if is undefined.<br />
 
-	* **show** - Transform\<bool\> <br />
+	* **show** - [Transform](Transform)\<bool\> <br />
 
 
 * **MItemsColor**<br />

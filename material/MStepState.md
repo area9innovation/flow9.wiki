@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MStepState**<br />
 
@@ -10,7 +10,7 @@
 
 * **MultilineErrorState**<br />
 
-	* **text** - Transform\<string\> <br />
+	* **text** - [Transform](Transform)\<string\> <br />
 
 
 * **MContinueFn**<br />
@@ -31,7 +31,7 @@
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MBackButton**<br />

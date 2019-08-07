@@ -1,8 +1,9 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MScaleAvailable**<br />
+### **MScaleAvailable** <br />
 
 Scales available space<br />
 
-* **factor** - Transform\<Factor\><br />
-* **m** - [Material](Material)<br />
+* **factor** : [Transform](Transform)\<Factor\><br />
+* **m** : [Material](Material)<br />
+

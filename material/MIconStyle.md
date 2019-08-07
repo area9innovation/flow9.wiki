@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MIconStyle**<br />
 
@@ -34,12 +34,12 @@
 * **MElevation**<br />
 	Elevation on focus (8. by default)<br />
 
-	* **elevation** - Transform\<double\> <br />
+	* **elevation** - [Transform](Transform)\<double\> <br />
 
 
 * **MIconCounter**<br />
 
-	* **value** - Transform\<int\> <br />
+	* **value** - [Transform](Transform)\<int\> <br />
 	* **style** - \[[MIconCounterStyle](MIconCounterStyle)\] <br />
 
 

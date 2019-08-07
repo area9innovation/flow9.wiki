@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MMenuStyle**<br />
 
@@ -7,7 +7,7 @@
 
 * **MOnListClick**<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 	* **onClick** - (int) -> void <br />
 
 
@@ -62,7 +62,7 @@
 
 * **MShowTooltip**<br />
 
-	* **show** - Transform\<bool\> <br />
+	* **show** - [Transform](Transform)\<bool\> <br />
 
 
 * **MCustomLineHeight**<br />
@@ -78,7 +78,7 @@
 
 * **MMenuShift**<br />
 
-	* **shift** - Transform\<Point\> <br />
+	* **shift** - [Transform](Transform)\<Point\> <br />
 
 
 * **MFixPosition**<br />
@@ -89,7 +89,7 @@
 
 * **MCustomScale**<br />
 
-	* **factor** - Transform\<Factor\> <br />
+	* **factor** - [Transform](Transform)\<Factor\> <br />
 
 
 * **MMenuCols**<br />

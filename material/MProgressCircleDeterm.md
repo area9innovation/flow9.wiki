@@ -1,7 +1,8 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MProgressCircleDeterm**<br />
+### **MProgressCircleDeterm** <br />
 
 
-* **percent** - Transform\<double\><br />
-* **style** - \[[MProgressCircleStyle](MProgressCircleStyle)\]<br />
+* **percent** : [Transform](Transform)\<double\><br />
+* **style** : \[[MProgressCircleStyle](MProgressCircleStyle)\]<br />
+

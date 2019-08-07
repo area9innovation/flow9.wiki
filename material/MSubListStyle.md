@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MSubListStyle**<br />
 
@@ -35,6 +35,6 @@
 * **MSideBorders**<br />
 	Add borders to left and right sides of each line (16.0 by default)<br />
 
-	* **borders** - Transform\<double\> <br />
+	* **borders** - [Transform](Transform)\<double\> <br />
 
 

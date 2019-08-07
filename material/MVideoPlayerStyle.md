@@ -1,10 +1,10 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MVideoPlayerStyle**<br />
 
 Ignores OnVideoLoadingError and FVideoControls<br />
 
-* **FVideoStyle**<br />
+* **[FVideoStyle](FVideoStyle)**<br />
 
 * **[MColor](MColor)**<br />
 	https://www.google.com/design/spec/style/color.html#color-color-palette<br />
@@ -18,12 +18,12 @@ Ignores OnVideoLoadingError and FVideoControls<br />
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MPlayerShowPanel**<br />
 
-	* **show** - Transform\<bool\> <br />
+	* **show** - [Transform](Transform)\<bool\> <br />
 
 
 * **MPlayerPanelAutoHide**<br />
@@ -39,7 +39,7 @@ Ignores OnVideoLoadingError and FVideoControls<br />
 * **MPlayerVisibleRange**<br />
 	video range displayed in UI<br />
 
-	* **start** - Transform\<double\> <br />
-	* **end** - Transform\<double\> <br />
+	* **start** - [Transform](Transform)\<double\> <br />
+	* **end** - [Transform](Transform)\<double\> <br />
 
 

@@ -1,7 +1,8 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MSeparatorSize**<br />
+### **MSeparatorSize** <br />
 
 
-* **horizontal** - bool<br />
-* **minSize** - double<br />
+* **horizontal** : bool<br />
+* **minSize** : double<br />
+

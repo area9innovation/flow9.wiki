@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MDynamicListStyle**<br />
 
@@ -34,7 +34,7 @@
 * **MSelectedBackgroundStyle**<br />
 	MSelectedX styles works only with MListSelection() state<br />
 
-	* **style** - \[TGraphicsStyle\] <br />
+	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MCondensed**<br />
@@ -55,18 +55,18 @@
 * **MSideBorders**<br />
 	Add borders to left and right sides of each line (16.0 by default)<br />
 
-	* **borders** - Transform\<double\> <br />
+	* **borders** - [Transform](Transform)\<double\> <br />
 
 
 * **MPrimaryActionWidth**<br />
 	Set width of each line`s primary action (72.0 by default)<br />
 
-	* **width** - Transform\<double\> <br />
+	* **width** - [Transform](Transform)\<double\> <br />
 
 
 * **MListMinimize**<br />
 
-	* **minimize** - Transform\<bool\> <br />
+	* **minimize** - [Transform](Transform)\<bool\> <br />
 
 
 * **MListMinimizedWidth**<br />

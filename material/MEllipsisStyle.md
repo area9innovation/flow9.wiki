@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MEllipsisStyle**<br />
 
@@ -7,7 +7,7 @@
 
 * **MShowTooltip**<br />
 
-	* **show** - Transform\<bool\> <br />
+	* **show** - [Transform](Transform)\<bool\> <br />
 
 
 * **MDisableOnDragging**<br />

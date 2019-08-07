@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MBottomNavActionStyle**<br />
 
@@ -13,7 +13,7 @@
 
 * **MIconCounter**<br />
 
-	* **value** - Transform\<int\> <br />
+	* **value** - [Transform](Transform)\<int\> <br />
 	* **style** - \[[MIconCounterStyle](MIconCounterStyle)\] <br />
 
 

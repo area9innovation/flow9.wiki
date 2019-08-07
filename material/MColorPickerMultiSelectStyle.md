@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MColorPickerMultiSelectStyle**<br />
 
@@ -21,7 +21,7 @@
 * **MColorPickerAdditionalColors**<br />
 	Show additional color palette<br />
 
-	* **colors** - Transform\<\[[MColor](MColor)\]\> <br />
+	* **colors** - [Transform](Transform)\<\[[MColor](MColor)\]\> <br />
 
 
 * **MCustomColorPickerDialog**<br />
@@ -34,7 +34,7 @@
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MUpdateOnClose**<br />

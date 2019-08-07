@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **Material**<br />
 
@@ -158,13 +158,13 @@
 	determinate, percent should grow from 0.0 to 1.0<br />
 	If size.width < 0, fill x. If size.height < 0, use default height.<br />
 
-	* **percent** - Transform\<double\> <br />
+	* **percent** - [Transform](Transform)\<double\> <br />
 	* **style** - \[[MProgressBarStyle](MProgressBarStyle)\] <br />
 
 
 * **[MProgressCircleDeterm](MProgressCircleDeterm)**<br />
 
-	* **percent** - Transform\<double\> <br />
+	* **percent** - [Transform](Transform)\<double\> <br />
 	* **style** - \[[MProgressCircleStyle](MProgressCircleStyle)\] <br />
 
 
@@ -265,7 +265,7 @@
 
 * **[MBaselineOffset](MBaselineOffset)**<br />
 
-	* **offset** - Transform\<double\> <br />
+	* **offset** - [Transform](Transform)\<double\> <br />
 	* **m** - [Material](Material) <br />
 
 
@@ -306,14 +306,14 @@
 * **[MAlpha](MAlpha)**<br />
 	See also MAvailable* helpers into material_gui.flow<br />
 
-	* **alpha** - Transform\<double\> <br />
+	* **alpha** - [Transform](Transform)\<double\> <br />
 	* **m** - [Material](Material) <br />
 
 
 * **[MCrop](MCrop)**<br />
 
-	* **topleft** - Transform\<Point\> <br />
-	* **widthHeight** - Transform\<WidthHeight\> <br />
+	* **topleft** - [Transform](Transform)\<Point\> <br />
+	* **widthHeight** - [Transform](Transform)\<WidthHeight\> <br />
 	* **m** - [Material](Material) <br />
 
 
@@ -326,20 +326,20 @@
 * **[MVisible](MVisible)**<br />
 	Preserves the size when invisible<br />
 
-	* **value** - Transform\<bool\> <br />
+	* **value** - [Transform](Transform)\<bool\> <br />
 	* **m** - [Material](Material) <br />
 
 
 * **[MShow](MShow)**<br />
 	Destroys and reconstructs, and is 0 size when invisible<br />
 
-	* **show** - Transform\<bool\> <br />
+	* **show** - [Transform](Transform)\<bool\> <br />
 	* **m** - [Material](Material) <br />
 
 
 * **[MIf](MIf)**<br />
 
-	* **condition** - Transform\<bool\> <br />
+	* **condition** - [Transform](Transform)\<bool\> <br />
 	* **then** - [Material](Material) <br />
 	* **elset** - [Material](Material) <br />
 
@@ -347,7 +347,7 @@
 * **[MIfPreRender](MIfPreRender)**<br />
 	Workaround for MIf to prerender inner stuff, use only in special cases<br />
 
-	* **condition** - Transform\<bool\> <br />
+	* **condition** - [Transform](Transform)\<bool\> <br />
 	* **then** - [Material](Material) <br />
 	* **elset** - [Material](Material) <br />
 	* **sameSize** - bool <br />
@@ -355,13 +355,13 @@
 
 * **[MIfLazy](MIfLazy)**<br />
 
-	* **condition** - Transform\<bool\> <br />
+	* **condition** - [Transform](Transform)\<bool\> <br />
 	* **f** - (bool) -> [Material](Material) <br />
 
 
 * **[MInteractive](MInteractive)**<br />
 
-	* **interactivity** - \[TInteractivity\] <br />
+	* **interactivity** - \[[TInteractivity](TInteractivity)\] <br />
 	* **form** - [Material](Material) <br />
 
 
@@ -391,13 +391,13 @@
 
 * **[MTranslate](MTranslate)**<br />
 
-	* **point** - Transform\<Point\> <br />
+	* **point** - [Transform](Transform)\<Point\> <br />
 	* **form** - [Material](Material) <br />
 
 
 * **[MRotate](MRotate)**<br />
 
-	* **degree** - Transform\<double\> <br />
+	* **degree** - [Transform](Transform)\<double\> <br />
 	* **mat** - [Material](Material) <br />
 
 
@@ -522,7 +522,7 @@
 
 * **[MMutable](MMutable)**<br />
 
-	* **m** - Transform\<[Material](Material)\> <br />
+	* **m** - [Transform](Transform)\<[Material](Material)\> <br />
 
 
 * **[MTooltip](MTooltip)**<br />
@@ -564,7 +564,7 @@
 
 	* **head** - [MSNHead](MSNHead) <br />
 	* **list** - [Material](Material) <br />
-	* **expander** - Transform\<bool\> <br />
+	* **expander** - [Transform](Transform)\<bool\> <br />
 	* **style** - \[[MSideNavStyle](MSideNavStyle)\] <br />
 
 
@@ -592,7 +592,7 @@
 * **[MAnimatedExpander](MAnimatedExpander)**<br />
 
 	* **content** - [Material](Material) <br />
-	* **expanded** - Transform\<bool\> <br />
+	* **expanded** - [Transform](Transform)\<bool\> <br />
 	* **style** - \[[MAnimatedExpanderStyle](MAnimatedExpanderStyle)\] <br />
 
 
@@ -615,7 +615,7 @@
 * **[MDynamicMenu](MDynamicMenu)**<br />
 
 	* **button** - [Material](Material) <br />
-	* **items** - Transform\<\[[MMenuLine](MMenuLine)\]\> <br />
+	* **items** - [Transform](Transform)\<\[[MMenuLine](MMenuLine)\]\> <br />
 	* **style** - \[[MMenuStyle](MMenuStyle)\] <br />
 
 
@@ -642,25 +642,25 @@
 	A grid list consists of a repeated pattern of cells arrayed in a vertical and horizontal layout.<br />
 	Grid lists are best used on similar data types. They help improve the visual comprehension of the content they contain.<br />
 
-	* **cells** - Transform\<\[MGridListCell\]\> <br />
+	* **cells** - [Transform](Transform)\<\[MGridListCell\]\> <br />
 	* **style** - \[[MGridListStyle](MGridListStyle)\] <br />
 
 
 * **[MFlexibleGrid](MFlexibleGrid)**<br />
 
-	* **items** - Transform\<\[[Material](Material)\]\> <br />
+	* **items** - [Transform](Transform)\<\[[Material](Material)\]\> <br />
 	* **style** - \[[MFlexibleGridStyle](MFlexibleGridStyle)\] <br />
 
 
 * **[MDynamicGrid](MDynamicGrid)**<br />
 
-	* **items** - Transform\<\[[Material](Material)\]\> <br />
+	* **items** - [Transform](Transform)\<\[[Material](Material)\]\> <br />
 	* **style** - \[[MDynamicGridStyle](MDynamicGridStyle)\] <br />
 
 
 * **[MTree](MTree)**<br />
 
-	* **children** - Transform\<\[MTreeNode\<typevariable ?\>\]\> <br />
+	* **children** - [Transform](Transform)\<\[MTreeNode\<typevariable ?\>\]\> <br />
 	* **style** - \[[MTreeStyle](MTreeStyle)\] <br />
 
 
@@ -695,13 +695,13 @@
 	[Material Guidelines | Elevation Shadows](https://www.google.com/design/spec/what-is-material/elevation-shadows.html)<br />
 	z is between 0.0 (no shade) to 24.0<br />
 
-	* **z** - Transform\<double\> <br />
+	* **z** - [Transform](Transform)\<double\> <br />
 	* **m** - [Material](Material) <br />
 
 
 * **[MShadowShape](MShadowShape)**<br />
 
-	* **z** - Transform\<double\> <br />
+	* **z** - [Transform](Transform)\<double\> <br />
 	* **m** - [Material](Material) <br />
 	* **shape** - [ShadowShape](ShadowShape) <br />
 
@@ -722,7 +722,7 @@
 
 * **[MScale](MScale)**<br />
 
-	* **factor** - Transform\<Factor\> <br />
+	* **factor** - [Transform](Transform)\<Factor\> <br />
 	* **m** - [Material](Material) <br />
 
 
@@ -815,7 +815,7 @@
 	Set a specific theme for the target<br />
 
 	* **target** - [Material](Material) <br />
-	* **light** - Transform\<bool\> <br />
+	* **light** - [Transform](Transform)\<bool\> <br />
 	* **state** - \[[MComponentGroupState](MComponentGroupState)\] <br />
 
 
@@ -833,7 +833,7 @@
 * **[MScaleAvailable](MScaleAvailable)**<br />
 	Scales available space<br />
 
-	* **factor** - Transform\<Factor\> <br />
+	* **factor** - [Transform](Transform)\<Factor\> <br />
 	* **m** - [Material](Material) <br />
 
 
@@ -851,20 +851,20 @@
 
 * **[MComponentGroupMutable](MComponentGroupMutable)**<br />
 
-	* **content** - Transform\<[Material](Material)\> <br />
+	* **content** - [Transform](Transform)\<[Material](Material)\> <br />
 	* **state** - \[[MComponentGroupState](MComponentGroupState)\] <br />
 
 
 * **[MDynamicList](MDynamicList)**<br />
 
-	* **items** - Transform\<\[[MListLine](MListLine)\]\> <br />
+	* **items** - [Transform](Transform)\<\[[MListLine](MListLine)\]\> <br />
 	* **style** - \[[MDynamicListStyle](MDynamicListStyle)\] <br />
 	* **state** - \[[MDynamicListState](MDynamicListState)\] <br />
 
 
 * **[MDynamicTabs](MDynamicTabs)**<br />
 
-	* **tabs** - Transform\<\[MTab\]\> <br />
+	* **tabs** - [Transform](Transform)\<\[MTab\]\> <br />
 	* **selected** - DynamicBehaviour\<int\> <br />
 		Id of the currently selected tab<br />
 	* **style** - \[[MTabsStyle](MTabsStyle)\] <br />
@@ -905,7 +905,7 @@
 
 * **[MAccess](MAccess)**<br />
 
-	* **prop** - \[FAccessProperty\] <br />
+	* **prop** - \[[FAccessProperty](FAccessProperty)\] <br />
 	* **m** - [Material](Material) <br />
 
 
@@ -918,7 +918,7 @@
 * **[MRealHTML](MRealHTML)**<br />
 
 	* **url** - string <br />
-	* **wh** - Transform\<WidthHeight\> <br />
+	* **wh** - [Transform](Transform)\<WidthHeight\> <br />
 	* **style** - \[RealHTMLStyle\] <br />
 
 
@@ -926,7 +926,7 @@
 	Supports YouTube and Vimeo links (creates iframe instead of video)<br />
 
 	* **filename** - string <br />
-	* **wh** - Transform\<WidthHeight\> <br />
+	* **wh** - [Transform](Transform)\<WidthHeight\> <br />
 	* **style** - \[[MVideoPlayerStyle](MVideoPlayerStyle)\] <br />
 
 
@@ -952,7 +952,7 @@
 	3px by default<br />
 	Draggable and DropSpot in one<br />
 
-	* **id** - Transform\<int\> <br />
+	* **id** - [Transform](Transform)\<int\> <br />
 	* **content** - [Material](Material) <br />
 	* **style** - \[[MDragDropStyle](MDragDropStyle)\] <br />
 
@@ -991,7 +991,7 @@
 
 	* **margin** - double <br />
 	* **radius** - double <br />
-	* **style** - \[TGraphicsStyle\] <br />
+	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 	* **box** - [Material](Material) <br />
 
 
@@ -1011,7 +1011,7 @@
 * **[MDynamicParagraph](MDynamicParagraph)**<br />
 	MParagraphDynamic has unlimited width and behaves like filler. You can restrict width by MWidth style.<br />
 
-	* **text** - Transform\<string\> <br />
+	* **text** - [Transform](Transform)\<string\> <br />
 	* **style** - \[[MParagraphStyle](MParagraphStyle)\] <br />
 
 
@@ -1036,7 +1036,7 @@
 * **[MDynamicDataTable](MDynamicDataTable)**<br />
 
 	* **columns** - \[MColumnDynamic\] <br />
-	* **rows** - Transform\<\[\[[Material](Material)\]\]\> <br />
+	* **rows** - [Transform](Transform)\<\[\[[Material](Material)\]\]\> <br />
 	* **style** - \[[MDataTableStyle](MDataTableStyle)\] <br />
 
 
@@ -1051,7 +1051,7 @@
 
 * **[MTweak](MTweak)**<br />
 
-	* **style** - \[TTweakStyle\] <br />
+	* **style** - \[[TTweakStyle](TTweakStyle)\] <br />
 	* **content** - [Material](Material) <br />
 	* **size** - [Material](Material) <br />
 
@@ -1101,13 +1101,13 @@
 
 	* **stackChanges** - DynamicBehaviour\<\[[MGroupChange](MGroupChange)\]\> <br />
 	* **currentStack** - ref \[[Material](Material)\] <br />
-	* **combiner** - TCombiner <br />
+	* **combiner** - [TCombiner](TCombiner) <br />
 
 
 * **[MInspect](MInspect)**<br />
 	Inspects metrics of m. See MAttach* helpers into material_gui also.<br />
 
-	* **inspectors** - \[TInspector\] <br />
+	* **inspectors** - \[[TInspector](TInspector)\] <br />
 	* **m** - [Material](Material) <br />
 
 

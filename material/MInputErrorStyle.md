@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MInputErrorStyle**<br />
 
@@ -15,7 +15,7 @@
 * **MInputErrorColor**<br />
 	error color (MErrorColor by default)<br />
 
-	* **color** - Transform\<[MColor](MColor)\> <br />
+	* **color** - [Transform](Transform)\<[MColor](MColor)\> <br />
 
 
 * **MRequiredField**<br />

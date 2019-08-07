@@ -1,7 +1,8 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MPositionScale**<br />
+### **MPositionScale** <br />
 
 
-* **positionScale** - DynamicBehaviour\<PositionScale\><br />
-* **m** - [Material](Material)<br />
+* **positionScale** : DynamicBehaviour\<PositionScale\><br />
+* **m** : [Material](Material)<br />
+

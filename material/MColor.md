@@ -1,229 +1,204 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MColor** <br />
 
-* **MBlue**<br />
-	Recommended shade is 500. Available shades: 50, 100, 200, ..., 900<br />
+https://www.google.com/design/spec/style/color.html#color-color-palette<br />
+To construct a color, use one of the functions below<br />
+
+* **color** : [MColorName](MColorName)<br />
+* **shade** : int<br />
+* **accent** : bool<br />
+
+**MBlue -> MColor**<br />
+Recommended shade is 500. Available shades: 50, 100, 200, ..., 900<br />
 	The higher the shade number is, the darker the color is.<br />
 	Accent colors only support these shades: 100, 200, 400, 700<br />
 
-	* **shade** - int <br />
+* **shade** : int <br />
 
+**MBlueA -> MColor**<br />
 
-* **MBlueA**<br />
+* **shade** : int <br />
 
-	* **shade** - int <br />
+**MIndigo -> MColor**<br />
 
+* **shade** : int <br />
 
-* **MIndigo**<br />
+**MIndigoA -> MColor**<br />
 
-	* **shade** - int <br />
+* **shade** : int <br />
 
+**MDeepPurple -> MColor**<br />
 
-* **MIndigoA**<br />
+* **shade** : int <br />
 
-	* **shade** - int <br />
+**MDeepPurpleA -> MColor**<br />
 
+* **shade** : int <br />
 
-* **MDeepPurple**<br />
+**MPurple -> MColor**<br />
 
-	* **shade** - int <br />
+* **shade** : int <br />
 
+**MPurpleA -> MColor**<br />
 
-* **MDeepPurpleA**<br />
+* **shade** : int <br />
 
-	* **shade** - int <br />
+**MLightBlue -> MColor**<br />
 
+* **shade** : int <br />
 
-* **MPurple**<br />
+**MLightBlueA -> MColor**<br />
 
-	* **shade** - int <br />
+* **shade** : int <br />
 
+**MCyan -> MColor**<br />
 
-* **MPurpleA**<br />
+* **shade** : int <br />
 
-	* **shade** - int <br />
+**MCyanA -> MColor**<br />
 
+* **shade** : int <br />
 
-* **MLightBlue**<br />
+**MTeal -> MColor**<br />
 
-	* **shade** - int <br />
+* **shade** : int <br />
 
+**MTealA -> MColor**<br />
 
-* **MLightBlueA**<br />
+* **shade** : int <br />
 
-	* **shade** - int <br />
+**MGreen -> MColor**<br />
 
+* **shade** : int <br />
 
-* **MCyan**<br />
+**MGreenA -> MColor**<br />
 
-	* **shade** - int <br />
+* **shade** : int <br />
 
+**MLightGreen -> MColor**<br />
 
-* **MCyanA**<br />
+* **shade** : int <br />
 
-	* **shade** - int <br />
+**MLightGreenA -> MColor**<br />
 
+* **shade** : int <br />
 
-* **MTeal**<br />
+**MLime -> MColor**<br />
 
-	* **shade** - int <br />
+* **shade** : int <br />
 
+**MLimeA -> MColor**<br />
 
-* **MTealA**<br />
+* **shade** : int <br />
 
-	* **shade** - int <br />
+**MYellow -> MColor**<br />
 
+* **shade** : int <br />
 
-* **MGreen**<br />
+**MYellowA -> MColor**<br />
 
-	* **shade** - int <br />
+* **shade** : int <br />
 
+**MAmber -> MColor**<br />
 
-* **MGreenA**<br />
+* **shade** : int <br />
 
-	* **shade** - int <br />
+**MAmberA -> MColor**<br />
 
+* **shade** : int <br />
 
-* **MLightGreen**<br />
+**MOrange -> MColor**<br />
 
-	* **shade** - int <br />
+* **shade** : int <br />
 
+**MOrangeA -> MColor**<br />
 
-* **MLightGreenA**<br />
+* **shade** : int <br />
 
-	* **shade** - int <br />
+**MDeepOrange -> MColor**<br />
 
+* **shade** : int <br />
 
-* **MLime**<br />
+**MDeepOrangeA -> MColor**<br />
 
-	* **shade** - int <br />
+* **shade** : int <br />
 
+**MRed -> MColor**<br />
 
-* **MLimeA**<br />
+* **shade** : int <br />
 
-	* **shade** - int <br />
+**MRedA -> MColor**<br />
 
+* **shade** : int <br />
 
-* **MYellow**<br />
+**MPink -> MColor**<br />
 
-	* **shade** - int <br />
+* **shade** : int <br />
 
+**MPinkA -> MColor**<br />
 
-* **MYellowA**<br />
+* **shade** : int <br />
 
-	* **shade** - int <br />
+**MBrown -> MColor**<br />
 
+* **shade** : int <br />
 
-* **MAmber**<br />
+**MGrey -> MColor**<br />
 
-	* **shade** - int <br />
+* **shade** : int <br />
 
+**MBlueGrey -> MColor**<br />
 
-* **MAmberA**<br />
+* **shade** : int <br />
 
-	* **shade** - int <br />
+**MBlack -> MColor**<br />
 
 
-* **MOrange**<br />
+**MWhite -> MColor**<br />
 
-	* **shade** - int <br />
 
+**MStatusBarColor -> MColor**<br />
 
-* **MOrangeA**<br />
+* **lightBackground** : bool <br />
 
-	* **shade** - int <br />
+**MAppBarColor -> MColor**<br />
 
+* **lightBackground** : bool <br />
 
-* **MDeepOrange**<br />
+**MBackgroundColor -> MColor**<br />
 
-	* **shade** - int <br />
+* **lightBackground** : bool <br />
 
+**MDialogColor -> MColor**<br />
 
-* **MDeepOrangeA**<br />
+* **lightBackground** : bool <br />
 
-	* **shade** - int <br />
+**MDefaultTextColor -> MColor**<br />
 
+* **lightBackground** : bool <br />
 
-* **MRed**<br />
+**MCustomColor -> MColor**<br />
 
-	* **shade** - int <br />
+* **color** : int <br />
 
+**MErrorColor -> MColor**<br />
 
-* **MRedA**<br />
 
-	* **shade** - int <br />
+**MTextMColor -> MColor**<br />
 
+* **m** : [MColor](MColor) <br />
 
-* **MPink**<br />
+**mCustomColor2MColor -> MColor**<br />
 
-	* **shade** - int <br />
+* **color** : [MColor](MColor) <br />
 
+**adjustMColorShade -> MColor**<br />
 
-* **MPinkA**<br />
+* **color** : [MColor](MColor) <br />
+* **delta** : int <br />
 
-	* **shade** - int <br />
+**invertMColorBrightness -> MColor**<br />
 
-
-* **MBrown**<br />
-
-	* **shade** - int <br />
-
-
-* **MGrey**<br />
-
-	* **shade** - int <br />
-
-
-* **MBlueGrey**<br />
-
-	* **shade** - int <br />
-
-
-* **MBlack**<br />
-
-
-
-* **MWhite**<br />
-
-
-
-* **MStatusBarColor**<br />
-
-	* **lightBackground** - bool <br />
-
-
-* **MAppBarColor**<br />
-
-	* **lightBackground** - bool <br />
-
-
-* **MBackgroundColor**<br />
-
-	* **lightBackground** - bool <br />
-
-
-* **MDialogColor**<br />
-
-	* **lightBackground** - bool <br />
-
-
-* **MDefaultTextColor**<br />
-
-	* **lightBackground** - bool <br />
-
-
-* **MCustomColor**<br />
-
-	* **color** - int <br />
-
-
-* **MErrorColor**<br />
-
-
-
-* **MTextMColor**<br />
-
-	* **m** - [MColor](MColor) <br />
-
+* **color** : [MColor](MColor) <br />
 

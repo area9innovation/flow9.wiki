@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MDynamicGridStyle**<br />
 
@@ -12,6 +12,6 @@
 * **MItemSize**<br />
 	Set cell height<br />
 
-	* **wh** - Transform\<WidthHeight\> <br />
+	* **wh** - [Transform](Transform)\<WidthHeight\> <br />
 
 

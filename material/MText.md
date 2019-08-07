@@ -1,10 +1,11 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MText**<br />
+### **MText** <br />
 
 <br />
 Text<br />
 <br />
 
-* **text** - string<br />
-* **style** - \[[MTextStyle](MTextStyle)\]<br />
+* **text** : string<br />
+* **style** : \[[MTextStyle](MTextStyle)\]<br />
+

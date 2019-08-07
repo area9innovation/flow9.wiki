@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MRippleStyle**<br />
 
@@ -6,25 +6,25 @@
 * **MRippleColor**<br />
 	Color of the ripple<br />
 
-	* **color** - Transform\<[MColor](MColor)\> <br />
+	* **color** - [Transform](Transform)\<[MColor](MColor)\> <br />
 
 
 * **MRippleOpacity**<br />
 	Opacity of the ripple<br />
 
-	* **opacity** - Transform\<double\> <br />
+	* **opacity** - [Transform](Transform)\<double\> <br />
 
 
 * **MRippleType**<br />
 	Type of the ripple animation<br />
 
-	* **type** - Transform\<[RippleType](RippleType)\> <br />
+	* **type** - [Transform](Transform)\<[RippleType](RippleType)\> <br />
 
 
 * **MRipplePosition**<br />
 	Position of top left corner of the ripple<br />
 
-	* **position** - Transform\<Point\> <br />
+	* **position** - [Transform](Transform)\<Point\> <br />
 
 
 * **MRippleShape**<br />
@@ -39,28 +39,28 @@
 
 * **MRippleWidthHeight**<br />
 
-	* **wh** - Transform\<WidthHeight\> <br />
+	* **wh** - [Transform](Transform)\<WidthHeight\> <br />
 
 
 * **MRippleFocused**<br />
 	default: true<br />
 
-	* **focused** - Transform\<bool\> <br />
+	* **focused** - [Transform](Transform)\<bool\> <br />
 
 
 * **MRippleHovered**<br />
 
-	* **hovered** - Transform\<bool\> <br />
+	* **hovered** - [Transform](Transform)\<bool\> <br />
 
 
 * **MRippleSelected**<br />
 
-	* **selected** - Transform\<bool\> <br />
+	* **selected** - [Transform](Transform)\<bool\> <br />
 
 
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 

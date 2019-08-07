@@ -1,7 +1,8 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MComponent**<br />
+### **MComponent** <br />
 
 
-* **state** - \[[MButtonState](MButtonState)\]<br />
-* **fn** - (**focus** - MFocus) -> [Material](Material)<br />
+* **state** : \[[MButtonState](MButtonState)\]<br />
+* **fn** : (**focus** - MFocus) -> [Material](Material)<br />
+

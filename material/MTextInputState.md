@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MTextInputState**<br />
 
@@ -9,7 +9,7 @@
 	Helper text displayed below the input<br />
 	If persistent is false, helper text is hidden when there is no focus on the input<br />
 
-	* **text** - Transform\<Maybe\<string\>\> <br />
+	* **text** - [Transform](Transform)\<Maybe\<string\>\> <br />
 	* **persistent** - bool <br />
 
 
@@ -17,7 +17,7 @@
 
 * **MInputError**<br />
 
-	* **text** - Transform\<Maybe\<Pair\<string, bool\>\>\> <br />
+	* **text** - [Transform](Transform)\<Maybe\<Pair\<string, bool\>\>\> <br />
 	* **style** - \[[MInputErrorStyle](MInputErrorStyle)\] <br />
 
 

@@ -1,9 +1,10 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MTimePicker**<br />
+### **MTimePicker** <br />
 
 [Material Guidelines | Time Picker](https://www.google.com/design/spec/components/pickers.html#pickers-time-pickers)<br />
 Only handles the time part of the time, on update sets seconds to 0<br />
 
-* **time** - DynamicBehaviour\<Time\><br />
-* **style** - \[[MTimePickerStyle](MTimePickerStyle)\]<br />
+* **time** : DynamicBehaviour\<Time\><br />
+* **style** : \[[MTimePickerStyle](MTimePickerStyle)\]<br />
+

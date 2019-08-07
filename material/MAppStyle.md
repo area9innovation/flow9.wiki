@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MAppStyle**<br />
 
@@ -15,14 +15,14 @@ Bottom sheet, which is normally hidden. Works for mobile only.<br />
 	gapLength - distance from the left or right of the screen where swipe is enabled<br />
 	enabled - for swipe disabling in some cases (dialog or loading screens for example)<br />
 
-	* **gapLength** - Transform\<double\> <br />
-	* **enabled** - Transform\<bool\> <br />
+	* **gapLength** - [Transform](Transform)\<double\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MSwipeRight**<br />
 
-	* **gapLength** - Transform\<double\> <br />
-	* **enabled** - Transform\<bool\> <br />
+	* **gapLength** - [Transform](Transform)\<double\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **TScrollInspectVisible**<br />
@@ -60,6 +60,6 @@ Bottom sheet, which is normally hidden. Works for mobile only.<br />
 	Specify max width of the MContent after which it's scaled up<br />
 	See MZoomMaxWidth for more info<br />
 
-	* **maxWidth** - Transform\<double\> <br />
+	* **maxWidth** - [Transform](Transform)\<double\> <br />
 
 

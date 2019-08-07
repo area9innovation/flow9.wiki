@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MProgressBarStyle**<br />
 
@@ -18,4 +18,8 @@
 
 
 * **WidthHeight**<br />
+
+	* **width** - double <br />
+	* **height** - double <br />
+
 

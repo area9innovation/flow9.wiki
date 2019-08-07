@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MChartStyle**<br />
 
@@ -112,6 +112,10 @@
 
 * **WidthHeight**<br />
 
+	* **width** - double <br />
+	* **height** - double <br />
+
+
 * **MChartType**<br />
 
 	* **chartType** - \[[MMChartType](MMChartType)\] <br />
@@ -186,6 +190,6 @@
 * **MXAxisValuesTranslate**<br />
 	Move xAxis values<br />
 
-	* **point** - Transform\<Point\> <br />
+	* **point** - [Transform](Transform)\<Point\> <br />
 
 

@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MAutoCompleteStyle**<br />
 
@@ -24,7 +24,7 @@
 * **MPreparedSentenceMatcher**<br />
 	pre-built custom sentence matcher. When it is defined, the 'matcher' function of MSentenceMatcher is not used.<br />
 
-	* **matcher** - Transform\<SentenceMatcher\> <br />
+	* **matcher** - [Transform](Transform)\<SentenceMatcher\> <br />
 
 
 * **MDictionary**<br />
@@ -69,7 +69,7 @@
 * **MSuggestionsBackgroundStyle**<br />
 	Background of the suggestions dropdown<br />
 
-	* **style** - \[TGraphicsStyle\] <br />
+	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MTextInputOutOfPopup**<br />

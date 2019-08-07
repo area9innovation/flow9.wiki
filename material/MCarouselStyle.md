@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MCarouselStyle**<br />
 
@@ -11,7 +11,7 @@
 * **MBackgroundStyle**<br />
 	Background style of the popup<br />
 
-	* **style** - \[TGraphicsStyle\] <br />
+	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
 
 
 * **MCarouselTextColor**<br />
@@ -63,13 +63,13 @@
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MAnimationDuration**<br />
 	hide navigation buttons<br />
 
-	* **seconds** - Transform\<double\> <br />
+	* **seconds** - [Transform](Transform)\<double\> <br />
 
 
 * **MCarouselNoContentScaling**<br />

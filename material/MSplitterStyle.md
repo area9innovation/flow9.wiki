@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MSplitterStyle**<br />
 
@@ -43,7 +43,7 @@
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MSplitterValue**<br />
@@ -60,7 +60,7 @@
 	Set MFocus id which acts also as taborder inside parent MFocusGroup<br />
 	Components with same MFocusId inside same parent can cause problems<br />
 
-	* **id** - Transform\<int\> <br />
+	* **id** - [Transform](Transform)\<int\> <br />
 
 
 * **MSplitterWidthHeight**<br />

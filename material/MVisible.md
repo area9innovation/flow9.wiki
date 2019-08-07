@@ -1,8 +1,9 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MVisible**<br />
+### **MVisible** <br />
 
 Preserves the size when invisible<br />
 
-* **value** - Transform\<bool\><br />
-* **m** - [Material](Material)<br />
+* **value** : [Transform](Transform)\<bool\><br />
+* **m** : [Material](Material)<br />
+

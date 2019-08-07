@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MButtonState**<br />
 
@@ -8,13 +8,13 @@
 * **MFocusEnabled**<br />
 	Enable or disable shortcuts and keys for focus, theme changer and feedback snapshots.<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MForceFocusEnabled**<br />
 	Force focus enabled<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MFocusOnPrevious**<br />
@@ -42,12 +42,16 @@
 	Enable default enter/space apply shortcut<br />
 	True by default<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **AccessRole**<br />
 
 * **FAccessAttribute**<br />
+
+	* **name** - string <br />
+	* **value** - [Transform](Transform)\<string\> <br />
+
 
 * **[MRippleStyle](MRippleStyle)**<br />
 
@@ -60,35 +64,35 @@
 * **MHighlightOnFocus**<br />
 	Add highlight if focused, selected or hovered<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MHighlightOnHover**<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MHighlightOnSelect**<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MCursorShape**<br />
 	Shape of the cursor inside, disabled if MEnabled is disabled too<br />
 
-	* **shape** - Transform\<CursorShape\> <br />
+	* **shape** - [Transform](Transform)\<CursorShape\> <br />
 
 
 * **MClickEnabled**<br />
 	Disable any mouse interaction without making component disabled<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MHoverEnabled**<br />
 	Disable hover<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MShortcutFilter**<br />
@@ -100,7 +104,7 @@
 * **MTooltipText**<br />
 	Simple tooltip<br />
 
-	* **text** - Transform\<string\> <br />
+	* **text** - [Transform](Transform)\<string\> <br />
 
 
 * **MFocused**<br />
@@ -139,14 +143,14 @@
 
 * **IScriptRecordingEnabled**<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MFocusId**<br />
 	Set MFocus id which acts also as taborder inside parent MFocusGroup<br />
 	Components with same MFocusId inside same parent can cause problems<br />
 
-	* **id** - Transform\<int\> <br />
+	* **id** - [Transform](Transform)\<int\> <br />
 
 
 * **MAddFocusGroup**<br />
@@ -169,7 +173,7 @@
 * **MElevation**<br />
 	Elevation on focus (8. by default)<br />
 
-	* **elevation** - Transform\<double\> <br />
+	* **elevation** - [Transform](Transform)\<double\> <br />
 
 
 * **MFocusName**<br />
@@ -179,7 +183,7 @@
 
 * **MButtonTitle**<br />
 
-	* **title** - Transform\<string\> <br />
+	* **title** - [Transform](Transform)\<string\> <br />
 
 
 * **MOnFocus**<br />

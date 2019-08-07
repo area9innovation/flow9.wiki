@@ -1,8 +1,9 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MEllipsis**<br />
+### **MEllipsis** <br />
 
 
-* **full** - [Material](Material)<br />
-* **size** - [Material](Material)<br />
-* **style** - \[[MEllipsisStyle](MEllipsisStyle)\]<br />
+* **full** : [Material](Material)<br />
+* **size** : [Material](Material)<br />
+* **style** : \[[MEllipsisStyle](MEllipsisStyle)\]<br />
+

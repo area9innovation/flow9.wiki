@@ -1,8 +1,9 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MAnimatedExpander**<br />
+### **MAnimatedExpander** <br />
 
 
-* **content** - [Material](Material)<br />
-* **expanded** - Transform\<bool\><br />
-* **style** - \[[MAnimatedExpanderStyle](MAnimatedExpanderStyle)\]<br />
+* **content** : [Material](Material)<br />
+* **expanded** : [Transform](Transform)\<bool\><br />
+* **style** : \[[MAnimatedExpanderStyle](MAnimatedExpanderStyle)\]<br />
+

@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MComponentGroupState**<br />
 
@@ -6,19 +6,19 @@
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MFocusEnabled**<br />
 	Enable or disable shortcuts and keys for focus, theme changer and feedback snapshots.<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MClickEnabled**<br />
 	Disable any mouse interaction without making component disabled<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **IScriptBehaviour**<br />
@@ -48,7 +48,7 @@
 	Set MFocus id which acts also as taborder inside parent MFocusGroup<br />
 	Components with same MFocusId inside same parent can cause problems<br />
 
-	* **id** - Transform\<int\> <br />
+	* **id** - [Transform](Transform)\<int\> <br />
 
 
 * **MFocused**<br />
@@ -62,6 +62,10 @@
 
 * **FAccessAttribute**<br />
 
+	* **name** - string <br />
+	* **value** - [Transform](Transform)\<string\> <br />
+
+
 * **IScriptId**<br />
 
 	* **id** - string <br />
@@ -69,7 +73,7 @@
 
 * **IScriptRecordingEnabled**<br />
 
-	* **enabled** - Transform\<bool\> <br />
+	* **enabled** - [Transform](Transform)\<bool\> <br />
 
 
 * **MFocusVertical**<br />
@@ -86,7 +90,7 @@
 
 * **MZorder**<br />
 
-	* **zorder** - Transform\<int\> <br />
+	* **zorder** - [Transform](Transform)\<int\> <br />
 
 
 * **MAccessOneWayConnection**<br />
@@ -116,7 +120,7 @@
 
 * **MSetParent**<br />
 
-	* **parent** - Transform\<Maybe\<MFocusGroup\>\> <br />
+	* **parent** - [Transform](Transform)\<Maybe\<MFocusGroup\>\> <br />
 
 
 * **UpdateMaterialTheme**<br />

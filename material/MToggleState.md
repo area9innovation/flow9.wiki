@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MToggleState**<br />
 
@@ -14,7 +14,7 @@
 	Helper to update value with Transform<br />
 	and react to value changes with onChange fn<br />
 
-	* **value** - Transform\<bool\> <br />
+	* **value** - [Transform](Transform)\<bool\> <br />
 	* **onChange** - (bool) -> void <br />
 
 

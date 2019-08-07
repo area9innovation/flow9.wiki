@@ -1,4 +1,4 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
 ### **MAnimatedExpanderStyle**<br />
 
@@ -19,7 +19,7 @@
 * **MAnimationDuration**<br />
 	hide navigation buttons<br />
 
-	* **seconds** - Transform\<double\> <br />
+	* **seconds** - [Transform](Transform)\<double\> <br />
 
 
 * **MNoCrop**<br />

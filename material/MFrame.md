@@ -1,9 +1,10 @@
-## Material Wiki<br />
+## Flow Wiki<br />
 
-### **MFrame**<br />
+### **MFrame** <br />
 
 
-* **margin** - double<br />
-* **radius** - double<br />
-* **style** - \[TGraphicsStyle\]<br />
-* **box** - [Material](Material)<br />
+* **margin** : double<br />
+* **radius** : double<br />
+* **style** : \[[TGraphicsStyle](TGraphicsStyle)\]<br />
+* **box** : [Material](Material)<br />
+
