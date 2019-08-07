@@ -2,7 +2,7 @@
 
 ### **MIconButton** <br />
 
-![](/images/MIconButton.png)
+[[/images/MIconButton.png|MIconButton]]
 MIconButton by default has borders that are half of its size, to override this use MIconButtonBorder.<br />
 
 * **name** : string<br />

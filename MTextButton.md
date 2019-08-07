@@ -2,7 +2,7 @@
 
 ### **MTextButton** <br />
 
-![](/images/MTextButton.png)
+[[/images/MTextButton.png|MTextButton]]
 <br />
 Buttons (see also under Icons)<br />
 <br />
