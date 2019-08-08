@@ -7,7 +7,7 @@
 	Id of the currently selected tab<br />
 * **style** : \[ [MTabsStyle](MTabsStyle) \]<br />
 
-* **MTabs** -> MDynamicTabs<br />
+* **MTabs** -> [MDynamicTabs](MDynamicTabs)<br />
 	Tabs<br />
 	[Material Guidelines | Tabs](https://material.io/guidelines/components/tabs.html)<br />
 	Tabs enable content organization at a high level, such as switching between views, data sets, or functional aspects of an app.<br />

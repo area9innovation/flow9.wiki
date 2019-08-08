@@ -52,7 +52,7 @@
 * **CCustom**<br />
 	Custom color<br />
 
-* **structname2mColorName** -> MColorName<br />
+* **structname2mColorName** -> [MColorName](MColorName)<br />
 	If color type is CCustom returns hex value of the color<br />
 	Get MColorName structure from structname string<br />
 	* **color** : string<br />

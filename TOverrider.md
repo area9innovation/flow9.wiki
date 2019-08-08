@@ -44,6 +44,6 @@
 * **IMetricsOnly**<br />
 	Don't show content, only calculate metrics<br />
 
-* **OMetricsOnly** -> TOverrider<br />
+* **OMetricsOnly** -> [TOverrider](TOverrider)<br />
 	Don't show content, only calculate metrics<br />
 

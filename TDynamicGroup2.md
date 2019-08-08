@@ -6,6 +6,6 @@
 * **currentStack** : ref \[ [Tropic](Tropic) \]<br />
 * **combiner** : [TCombiner](TCombiner)<br />
 
-* **TDynamicGroup** -> TDynamicGroup2<br />
+* **TDynamicGroup** -> [TDynamicGroup2](TDynamicGroup2)<br />
 	* **stackChanges** : DynamicBehaviour\<\[ [TGroupChange](TGroupChange) \]\><br />
 

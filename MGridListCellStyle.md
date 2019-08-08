@@ -18,7 +18,7 @@
 
 * **FillOpacity**<br />
 
-* **[MIconButton](MIconButton)**<br />
+* **MIconButton**<br />
 	[[/images/MIconButton.png|MIconButton]]<br />
 	MIconButton by default has borders that are half of its size, to override this use MIconButtonBorder.<br />
 	* **name** : string<br />

@@ -6,7 +6,7 @@
 * **rows** : [Transform](Transform)\<\[\[ [Material](Material) \]\]\><br />
 * **style** : \[ [MDataTableStyle](MDataTableStyle) \]<br />
 
-* **MDataTable** -> MDynamicDataTable<br />
+* **MDataTable** -> [MDynamicDataTable](MDynamicDataTable)<br />
 	A table of information<br />
 	[Material Guidelines | Data Tables](https://www.google.com/design/spec/components/data-tables.html)<br />
 	* **columns** : \[ MColumnDynamic \]<br />

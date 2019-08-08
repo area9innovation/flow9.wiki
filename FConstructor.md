@@ -5,7 +5,7 @@
 * **form** : [FForm](FForm)<br />
 * **fn** : () -> () -> void<br />
 
-* **FDisposer** -> FConstructor<br />
+* **FDisposer** -> [FConstructor](FConstructor)<br />
 	* **form** : [FForm](FForm)<br />
 	* **fn** : () -> void<br />
 

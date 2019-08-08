@@ -10,7 +10,7 @@
 	* **value** : ref ?<br />
 	* **subscribers** : DList\<(?) -> void\><br />
 
-* **getCurrentSubscribersCountBehaviour** -> Behaviour<br />
+* **getCurrentSubscribersCountBehaviour** -> [Behaviour](Behaviour)<br />
 
-* **getCurrentNextCountBehaviour** -> Behaviour<br />
+* **getCurrentNextCountBehaviour** -> [Behaviour](Behaviour)<br />
 

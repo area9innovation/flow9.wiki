@@ -3,6 +3,73 @@
 ### **MButtonState**<br />
 
 * **[MouseOnDownAroundState](MouseOnDownAroundState)**<br />
+	* **MOnClick**<br />
+		Only one type of MOnClick* is called when several conflicting styles are used.<br />
+		For example if button has MOnClick and MOnTripleClick, only MOnTripleClick on triple click.<br />
+		If click starts some async task, then consider to use MOnClickAsync instead<br />
+		* **click** : () -> void<br />
+
+	* **MOnMiddleClick**<br />
+		* **click** : () -> void<br />
+
+	* **MOnRightClick**<br />
+		* **click** : () -> void<br />
+
+	* **MMousePosition**<br />
+		Mouse coordinates inside component<br />
+		* **point** : DynamicBehaviour\<Point\><br />
+
+	* **MOnDoubleClick**<br />
+		* **click** : () -> void<br />
+
+	* **MOnTripleClick**<br />
+		* **click** : () -> void<br />
+
+	* **MOnClickAsync**<br />
+		Blocks button till the end of async action started by the click<br />
+		* **click** : (() -> void) -> void<br />
+
+	* **MOnLongClick**<br />
+		* **click** : () -> void<br />
+
+	* **MOnLongTouch**<br />
+		* **touch** : () -> void<br />
+
+	* **MOnTouch**<br />
+		* **delay** : int<br />
+		* **touch** : () -> void<br />
+
+	* **MDisableHover**<br />
+
+	* **MInteractionId**<br />
+		Id used in manager.currentInteractionItemID<br />
+		* **id** : int<br />
+
+	* **MPassClicks**<br />
+		Pass clicks to elements below<br />
+
+	* **MAdditionalRollOutCheck**<br />
+		Additional check for roll out<br />
+		Useful in cases when your component translated to different point while mouse inside<br />
+
+	* **MMobileForceHover**<br />
+		Force hover on mobile<br />
+
+* **TButtonState**<br />
+
+	* **MEnabled**<br />
+		Disables inner clickable materials in most of the components<br />
+		* **enabled** : [Transform](Transform)\<bool\><br />
+
+	* **MOnMouseDown**<br />
+		* **down** : (**point** : Point, **inside** : bool) -> void<br />
+
+	* **MOnMouseUp**<br />
+		* **up** : (**point** : Point, **inside** : bool) -> void<br />
+
+	* **MInteractionsOnTop**<br />
+		Move interactions on top of the component<br />
+
 
 * **MFocusEnabled**<br />
 	Enable or disable shortcuts and keys for focus, theme changer and feedback snapshots.<br />
@@ -37,6 +104,45 @@
 	* **value** : [Transform](Transform)\<string\><br />
 
 * **[MRippleStyle](MRippleStyle)**<br />
+	* **MRippleColor**<br />
+		Color of the ripple<br />
+		* **color** : [Transform](Transform)\<[MColor](MColor)\><br />
+
+	* **MRippleOpacity**<br />
+		Opacity of the ripple<br />
+		* **opacity** : [Transform](Transform)\<double\><br />
+
+	* **MRippleType**<br />
+		Type of the ripple animation<br />
+		* **type** : [Transform](Transform)\<[RippleType](RippleType)\><br />
+
+	* **MRipplePosition**<br />
+		Position of top left corner of the ripple<br />
+		* **position** : [Transform](Transform)\<Point\><br />
+
+	* **MRippleShape**<br />
+		* **component** : string<br />
+
+	* **MRippleOverlay**<br />
+		* **overlay** : bool<br />
+
+	* **MRippleWidthHeight**<br />
+		* **wh** : [Transform](Transform)\<WidthHeight\><br />
+
+	* **MRippleFocused**<br />
+		default: true<br />
+		* **focused** : [Transform](Transform)\<bool\><br />
+
+	* **MRippleHovered**<br />
+		* **hovered** : [Transform](Transform)\<bool\><br />
+
+	* **MRippleSelected**<br />
+		* **selected** : [Transform](Transform)\<bool\><br />
+
+	* **MEnabled**<br />
+		Disables inner clickable materials in most of the components<br />
+		* **enabled** : [Transform](Transform)\<bool\><br />
+
 
 * **MFocusOnDown**<br />
 	Set focus to true on mouse down inside<br />

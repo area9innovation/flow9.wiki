@@ -2,6 +2,7 @@
 
 ### **MIcon**<br />
 
+[[/images/MIcon.png|MIcon]]<br />
 Exhaustive list here:<br />
 [Icon Font](https://github.com/google/material-design-icons/blob/master/iconfont/codepoints)<br />
 * **name** : string<br />

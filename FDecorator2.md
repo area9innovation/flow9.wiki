@@ -7,7 +7,7 @@
 * **above** : bool<br />
 * **stack** : native<br />
 
-* **FDecorator** -> FDecorator2<br />
+* **FDecorator** -> [FDecorator2](FDecorator2)<br />
 	* **form** : [FForm](FForm)<br />
 	* **decorators** : <br />
 	* **above** : bool<br />

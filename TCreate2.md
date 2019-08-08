@@ -5,6 +5,6 @@
 * **current** : ref [Tropic](Tropic)<br />
 * **fn** : () -> [Tropic](Tropic)<br />
 
-* **TCreate** -> TCreate2<br />
+* **TCreate** -> [TCreate2](TCreate2)<br />
 	* **fn** : () -> [Tropic](Tropic)<br />
 

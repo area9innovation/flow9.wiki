@@ -8,7 +8,7 @@ Cards<br />
 * **style** : \[ [MCardStyle](MCardStyle) \]<br />
 * **state** : \[ [MButtonState](MButtonState) \]<br />
 
-* **MTextCard** -> MCard<br />
+* **MTextCard** -> [MCard](MCard)<br />
 	Card with title and subtitle only<br />
 	* **title** : string<br />
 	* **text** : string<br />

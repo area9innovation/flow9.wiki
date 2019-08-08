@@ -2,6 +2,7 @@
 
 ### **MTextClickable**<br />
 
+[[/images/MTextClickable.png|MTextClickable]]<br />
 * **text** : string<br />
 * **onClick** : () -> void<br />
 * **style** : \[ [MClickableTextStyle](MClickableTextStyle) \]<br />

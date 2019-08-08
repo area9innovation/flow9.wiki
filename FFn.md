@@ -36,7 +36,7 @@ Builtin functions - use the functions above instead<br />
 	* **then** : ?<br />
 	* **else_** : ?<br />
 
-* **fcompose** -> FFn<br />
+* **fcompose** -> [FFn](FFn)<br />
 	* **f1** : [FFn](FFn)\<flow, ??\><br />
 	* **f2** : [FFn](FFn)\<?, flow\><br />
 

@@ -24,7 +24,7 @@
 	* **text** : string<br />
 	* **style** : \[ [MCardStyle](MCardStyle) \]<br />
 
-* **[MCard](MCard)**<br />
+* **MCard**<br />
 	Cards<br />
 	[Material Guidelines | Cards](https://www.google.com/design/spec/components/cards.html)<br />
 	* **blocks** : \[ [MCardBlock](MCardBlock) \]<br />
@@ -41,6 +41,6 @@
 	* **expander** : DynamicBehaviour\<bool\><br />
 	* **expanderStyle** : \[ [MExpanderStyle](MExpanderStyle) \]<br />
 
-* **[TEmpty](TEmpty)**<br />
+* **TEmpty**<br />
 	Practically exact copies of Form<br />
 

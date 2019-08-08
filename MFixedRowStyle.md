@@ -3,6 +3,17 @@
 ### **MFixedRowStyle**<br />
 
 * **[TGraphicsStyle](TGraphicsStyle)**<br />
+* **GraphicsStyle**<br />
+
+	* **[TCssStyle](TCssStyle)**<br />
+		* **TStyle**<br />
+			* **name** : string<br />
+
+		* **TStyleWithSelector**<br />
+			* **name** : string<br />
+			* **selector** : string<br />
+
+
 
 * **MOnClick**<br />
 	Only one type of MOnClick* is called when several conflicting styles are used.<br />
