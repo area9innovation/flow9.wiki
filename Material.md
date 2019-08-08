@@ -4,12 +4,18 @@
 
 * **[MText](MText)**<br />
 	[[/images/MText.png|MText]]<br />
+	```
+	MText("MText", [])
+	```
 	Text<br />
 	* **text** : string<br />
 	* **style** : \[ [MTextStyle](MTextStyle) \]<br />
 
 * **[MIcon](MIcon)**<br />
 	[[/images/MIcon.png|MIcon]]<br />
+	```
+	MIcon("home", [])
+	```
 	Exhaustive list here:<br />
 	[Icon Font](https://github.com/google/material-design-icons/blob/master/iconfont/codepoints)<br />
 	* **name** : string<br />
@@ -18,6 +24,9 @@
 
 * **[MLetterIcon](MLetterIcon)**<br />
 	[[/images/MLetterIcon.png|MLetterIcon]]<br />
+	```
+	MLetterIcon("M", [], [])
+	```
 	Best with single-letter text<br />
 	* **text** : string<br />
 	* **iconStyle** : \[ [MIconStyle](MIconStyle) \]<br />
@@ -25,6 +34,17 @@
 
 * **[MTextButton](MTextButton)**<br />
 	[[/images/MTextButton.png|MTextButton]]<br />
+	```
+	MBaselineCols([
+		MTextButton("MTEXTBUTTON", nop, [], []),
+		MFixedX(8.0),
+		MTextButton("MTEXTBUTTON", nop, [], [THovering(make(true))]),
+		MFixedX(8.0),
+		MTextButton("MTEXTBUTTON", nop, [MButtonRaised()], []),
+		MFixedX(8.0),
+		MTextButton("MTEXTBUTTON", nop, [MButtonRaised()], [THovering(make(true))])
+	])
+	```
 	Buttons (see also under Icons)<br />
 	[Material Guidelines | Buttons](https://www.google.com/design/spec/components/buttons.html)<br />
 	* **text** : string<br />
@@ -34,6 +54,13 @@
 
 * **[MTextClickable](MTextClickable)**<br />
 	[[/images/MTextClickable.png|MTextClickable]]<br />
+	```
+	MBaselineCols([
+		MTextClickable("MTextClickable", nop, [], []),
+		MFixedX(8.0),
+		MTextClickable("MTextClickable", nop, [], [THovering(make(true))])
+	])
+	```
 	* **text** : string<br />
 	* **onClick** : () -> void<br />
 	* **style** : \[ [MClickableTextStyle](MClickableTextStyle) \]<br />
@@ -41,6 +68,13 @@
 
 * **[MIconButton](MIconButton)**<br />
 	[[/images/MIconButton.png|MIconButton]]<br />
+	```
+	MBaselineCols([
+		MTextClickable("MTextClickable", nop, [], []),
+		MFixedX(8.0),
+		MTextClickable("MTextClickable", nop, [], [THovering(make(true))])
+	])
+	```
 	MIconButton by default has borders that are half of its size, to override this use MIconButtonBorder.<br />
 	* **name** : string<br />
 		Name of the icon from [Material Icons](https://www.google.com/design/icons/) <br />
@@ -50,6 +84,13 @@
 
 * **[MFloatingButton](MFloatingButton)**<br />
 	[[/images/MFloatingButton.png|MFloatingButton]]<br />
+	```
+	MBaselineCols([
+		MFloatingButton("home", [], []),
+		MFixedX(8.0),
+		MFloatingButton("home", [], [TPressed(make(true))]),
+	])
+	```
 	[Material Guidelines | Floating Action Button](https://www.google.com/design/spec/components/buttons-floating-action-button.html)<br />
 	* **icon** : string<br />
 	* **style** : \[ [MFabStyle](MFabStyle) \]<br />
@@ -57,6 +98,9 @@
 
 * **[MBackground](MBackground)**<br />
 	[[/images/MBackground.png|MBackground]]<br />
+	```
+	MBackground(8, MFrame(8.0, 0.0, [MStroke(MBlue(500))], MText("m", [MBlue(500)])))
+	```
 	Low-level, Tropic-like<br />
 	Draws a white or dark background for the content with a margin, with a shadow according to the depth<br />
 	* **depth** : int<br />
@@ -64,6 +108,17 @@
 
 * **[MList](MList)**<br />
 	[[/images/MList.png|MList]]<br />
+	```
+	MList(
+		[
+			MSingleLine("MSingleLine", []),
+			MDoubleLine("MDoubleLine", "MDoubleLine", [THovering(make(true))]),
+			MTripleLine("MTripleLine", "MTripleLine\nMTripleLine", []),
+		],
+		[],
+		[]
+	)
+	```
 	Lists, dropdown, tables<br />
 	[Material Guidelines | Lists](https://www.google.com/design/spec/components/lists.html)<br />
 	* **lines** : \[ [MListLine](MListLine) \]<br />
