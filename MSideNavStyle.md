@@ -19,7 +19,8 @@
 
 * **MSideNavMini**<br />
 	Sidebar minimizes to mini version.<br />
-	https://www.google.com/design/spec/patterns/navigation-drawer.html#navigation-drawer-behavior<br />
+	Link is deprecated. TODO: add appropriate doc link here.<br />
+	https://material.io/archive/guidelines/patterns/navigation-drawer.html#navigation-drawer-behavior<br />
 
 * **MListMinimizedWidth**<br />
 	* **width** : double<br />

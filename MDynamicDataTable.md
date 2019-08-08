@@ -8,7 +8,7 @@
 
 * **MDataTable** -> [MDynamicDataTable](MDynamicDataTable)<br />
 	A table of information<br />
-	[Material Guidelines | Data Tables](https://www.google.com/design/spec/components/data-tables.html)<br />
+	[Material Guidelines | Data Tables](https://material.io/design/components/data-tables.html)<br />
 	* **columns** : \[ MColumnDynamic \]<br />
 	* **rows** : \[\[ [Material](Material) \]\]<br />
 	* **style** : \[ [MDataTableStyle](MDataTableStyle) \]<br />

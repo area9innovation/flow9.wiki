@@ -3,7 +3,7 @@
 ### **MSplitter**<br />
 
 Splitter<br />
-[Material Guidelines | Split Screen](https://www.google.com/design/spec/layout/split-screen.html)<br />
+[Material Guidelines | Android Split-screen](https://material.io/design/platform-guidance/android-split-screen.html)<br />
 * **m1** : [Material](Material)<br />
 * **m2** : [Material](Material)<br />
 * **size** : [Material](Material)<br />

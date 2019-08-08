@@ -2,7 +2,7 @@
 
 ### **MProgressBar**<br />
 
-[Material Guidelines | Progress Acivity](https://www.google.com/design/spec/components/progress-activity.html)<br />
+[Material Guidelines | Linear Progress Indicators](https://material.io/design/components/progress-indicators.html#linear-progress-indicators)<br />
 indeterminate<br />
 * **style** : \[ [MProgressBarStyle](MProgressBarStyle) \]<br />
 

@@ -33,5 +33,6 @@
 
 * **MBanner**<br />
 	For showing medium-priority messages. Appears on top of the content.<br />
+	[Material Guidelines | Banner](https://material.io/design/components/banners.html)<br />
 	* **banner** : [Transform](Transform)\<MBannerContent\><br />
 

@@ -2,7 +2,7 @@
 
 ### **MIconToggle**<br />
 
-[Material Guidelines | Toggle Buttons](https://www.google.com/design/spec/components/buttons.html#buttons-toggle-buttons)<br />
+[Material Guidelines | Toggle Button](https://material.io/design/components/buttons.html#toggle-button)<br />
 * **icon** : string<br />
 * **style** : \[ [MToggleStyle](MToggleStyle) \]<br />
 * **state** : \[ [MToggleState](MToggleState) \]<br />

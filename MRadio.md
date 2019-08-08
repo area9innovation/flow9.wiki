@@ -2,7 +2,7 @@
 
 ### **MRadio**<br />
 
-[Material Guidelines | Radio Button](https://www.google.com/design/spec/components/selection-controls.html#selection-controls-radio-button)<br />
+[Material Guidelines | Radio Buttons](https://material.io/design/components/selection-controls.html#radio-buttons)<br />
 use MRadios to create a group of MRadio at once<br />
 * **caption** : [Material](Material)<br />
 * **thisValue** : int<br />

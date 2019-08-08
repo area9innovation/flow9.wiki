@@ -26,7 +26,7 @@
 
 * **[MCard](MCard)**<br />
 	Cards<br />
-	[Material Guidelines | Cards](https://www.google.com/design/spec/components/cards.html)<br />
+	[Material Guidelines | Cards](https://material.io/design/components/cards.html)<br />
 	* **blocks** : \[ [MCardBlock](MCardBlock) \]<br />
 	* **style** : \[ [MCardStyle](MCardStyle) \]<br />
 	* **state** : \[ [MButtonState](MButtonState) \]<br />

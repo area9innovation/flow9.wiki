@@ -3,7 +3,7 @@
 ### **MBottomNav**<br />
 
 Bottom Navigation<br />
-[Material Guidelines | Bottom Navigation](https://www.google.com/design/spec/components/bottom-navigation.html)<br />
+[Material Guidelines | Bottom Navigation](https://material.io/design/components/bottom-navigation.html)<br />
 * **actions** : \[ MBottomNavAction \]<br />
 * **style** : \[ [MBottomNavStyle](MBottomNavStyle) \]<br />
 * **selected** : DynamicBehaviour\<int\><br />

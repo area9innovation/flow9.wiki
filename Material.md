@@ -19,7 +19,7 @@
 	Exhaustive list here:<br />
 	[Icon Font](https://github.com/google/material-design-icons/blob/master/iconfont/codepoints)<br />
 	* **name** : string<br />
-		Name of the icon from [Material Icons](https://www.google.com/design/icons/) <br />
+		Name of the icon from [Material Icons](https://material.io/resources/icons/) <br />
 	* **style** : \[ [MIconStyle](MIconStyle) \]<br />
 
 * **[MLetterIcon](MLetterIcon)**<br />
@@ -46,7 +46,7 @@
 	])
 	```
 	Buttons (see also under Icons)<br />
-	[Material Guidelines | Buttons](https://www.google.com/design/spec/components/buttons.html)<br />
+	[Material Guidelines | Buttons](https://material.io/design/components/buttons.html)<br />
 	* **text** : string<br />
 	* **onClick** : () -> void<br />
 	* **style** : \[ [MTextButtonStyle](MTextButtonStyle) \]<br />
@@ -77,7 +77,7 @@
 	```
 	MIconButton by default has borders that are half of its size, to override this use MIconButtonBorder.<br />
 	* **name** : string<br />
-		Name of the icon from [Material Icons](https://www.google.com/design/icons/) <br />
+		Name of the icon from [Material Icons](https://material.io/resources/icons/) <br />
 	* **onClick** : () -> void<br />
 	* **style** : \[ [MIconButtonStyle](MIconButtonStyle) \]<br />
 	* **state** : \[ [MButtonState](MButtonState) \]<br />
@@ -91,7 +91,7 @@
 		MFloatingButton("home", [], [TPressed(make(true))]),
 	])
 	```
-	[Material Guidelines | Floating Action Button](https://www.google.com/design/spec/components/buttons-floating-action-button.html)<br />
+	[Material Guidelines | Floating Action Button](https://material.io/design/components/buttons-floating-action-button.html)<br />
 	* **icon** : string<br />
 	* **style** : \[ [MFabStyle](MFabStyle) \]<br />
 	* **state** : \[ [MButtonState](MButtonState) \]<br />
@@ -120,7 +120,7 @@
 	)
 	```
 	Lists, dropdown, tables<br />
-	[Material Guidelines | Lists](https://www.google.com/design/spec/components/lists.html)<br />
+	[Material Guidelines | Lists](https://material.io/design/components/lists.html)<br />
 	* **lines** : \[ [MListLine](MListLine) \]<br />
 	* **style** : \[ [MListStyle](MListStyle) \]<br />
 	* **state** : \[ [MListState](MListState) \]<br />
@@ -140,7 +140,8 @@
 	)
 	```
 	The non-specified string is used when the current item is outside the range of items<br />
-	[Material Guidelines | Dropdown Buttons](https://www.google.com/design/spec/components/buttons.html#buttons-dropdown-buttons)<br />
+	Link is deprecated. TODO: add appropriate doc link here.<br />
+	[Material Guidelines | Dropdown Buttons](https://material.io/archive/guidelines/components/buttons.html#buttons-dropdown-buttons)<br />
 	* **current** : DynamicBehaviour\<int\><br />
 	* **nonSpecified** : string<br />
 	* **items** : \[ string \]<br />
@@ -166,25 +167,19 @@
 * **[MDatePicker](MDatePicker)**<br />
 	[[/images/MDatePicker.png|MDatePicker]]<br />
 	```
-	MDatePicker(
-		make(stamp2date(timestamp())),
-		[]
-	)
+	MDatePicker(make(stamp2date(timestamp())), [])
 	```
 	Time and date picker<br />
-	[Material Guidelines | Date Picker](https://www.google.com/design/spec/components/pickers.html#pickers-date-pickers)<br />
+	[Material Guidelines | Pickers](https://material.io/design/components/pickers.html)<br />
 	* **date** : DynamicBehaviour\<Date\><br />
 	* **style** : \[ [MDatePickerStyle](MDatePickerStyle) \]<br />
 
 * **[MTimePicker](MTimePicker)**<br />
 	[[/images/MTimePicker.png|MTimePicker]]<br />
 	```
-	MTimePicker(
-		make(stamp2time(timestamp())),
-		[]
-	)
+	MTimePicker(make(stamp2time(timestamp())), [])
 	```
-	[Material Guidelines | Time Picker](https://www.google.com/design/spec/components/pickers.html#pickers-time-pickers)<br />
+	[Material Guidelines | Pickers](https://material.io/design/components/pickers.html)<br />
 	Only handles the time part of the time, on update sets seconds to 0<br />
 	* **time** : DynamicBehaviour\<Time\><br />
 	* **style** : \[ [MTimePickerStyle](MTimePickerStyle) \]<br />
@@ -192,10 +187,7 @@
 * **[MColorPicker](MColorPicker)**<br />
 	[[/images/MColorPicker.png|MColorPicker]]<br />
 	```
-	MColorPicker(
-		make(MBlue(500)),
-		[]
-	)
+	MColorPicker(make(MBlue(500)), [])
 	```
 	* **color** : DynamicBehaviour\<[MColor](MColor)\><br />
 	* **style** : \[ [MColorPickerStyle](MColorPickerStyle) \]<br />
@@ -203,10 +195,7 @@
 * **[MColorPickerMultiSelect](MColorPickerMultiSelect)**<br />
 	[[/images/MColorPickerMultiSelect.png|MColorPickerMultiSelect]]<br />
 	```
-	MColorPickerMultiSelect(
-		make(buildSet([MBlue(500), MRed(500)])),
-		[]
-	)
+	MColorPickerMultiSelect(make(buildSet([MBlue(500), MRed(500)])), [])
 	```
 	* **colors** : DynamicBehaviour\<Set\<[MColor](MColor)\>\><br />
 	* **style** : \[ [MColorPickerMultiSelectStyle](MColorPickerMultiSelectStyle) \]<br />
@@ -217,11 +206,12 @@
 	* **style** : \[ [MAvatarStyle](MAvatarStyle) \]<br />
 
 * **[MProgressBar](MProgressBar)**<br />
-	[Material Guidelines | Progress Acivity](https://www.google.com/design/spec/components/progress-activity.html)<br />
+	[Material Guidelines | Linear Progress Indicators](https://material.io/design/components/progress-indicators.html#linear-progress-indicators)<br />
 	indeterminate<br />
 	* **style** : \[ [MProgressBarStyle](MProgressBarStyle) \]<br />
 
 * **[MProgressCircle](MProgressCircle)**<br />
+	[Material Guidelines | Circular Progress Indicators](https://material.io/design/components/progress-indicators.html#circular-progress-indicators)<br />
 	* **style** : \[ [MProgressCircleStyle](MProgressCircleStyle) \]<br />
 
 * **[MProgressBarDeterm](MProgressBarDeterm)**<br />
@@ -243,6 +233,7 @@
 
 * **[MSeparator](MSeparator)**<br />
 	1dp separator<br />
+	[Material Guidelines | Dividers](https://material.io/design/components/dividers.html)<br />
 	* **horizontal** : bool<br />
 
 * **[MSeparatorSize](MSeparatorSize)**<br />
@@ -443,13 +434,13 @@
 * **[MCheckBox](MCheckBox)**<br />
 	Switches, check boxes, sliders, text input<br />
 	Use MText with MBody style for normal text<br />
-	[Material Guidelines | Checkbox](https://www.google.com/design/spec/components/selection-controls.html#selection-controls-checkbox)<br />
+	[Material Guidelines | Checkboxes](https://material.io/design/components/selection-controls.html#checkboxes)<br />
 	* **caption** : [Material](Material)<br />
 	* **value** : DynamicBehaviour\<bool\><br />
 	* **style** : \[ [MCheckableStyle](MCheckableStyle) \]<br />
 
 * **[MRadio](MRadio)**<br />
-	[Material Guidelines | Radio Button](https://www.google.com/design/spec/components/selection-controls.html#selection-controls-radio-button)<br />
+	[Material Guidelines | Radio Buttons](https://material.io/design/components/selection-controls.html#radio-buttons)<br />
 	use MRadios to create a group of MRadio at once<br />
 	* **caption** : [Material](Material)<br />
 	* **thisValue** : int<br />
@@ -457,19 +448,19 @@
 	* **style** : \[ [MCheckableStyle](MCheckableStyle) \]<br />
 
 * **[MSlider](MSlider)**<br />
-	[Material Guidelines | Sliders](https://www.google.com/design/spec/components/sliders.html)<br />
+	[Material Guidelines | Sliders](https://material.io/design/components/sliders.html)<br />
 	Value is within 0.0 - 1.0 by default<br />
 	MWidth defines width of the slider itself, regardless of borders or icons. To define width of whole MSlider, wrap it into MAvailableWidth.<br />
 	* **value** : DynamicBehaviour\<double\><br />
 	* **style** : \[ [MSliderStyle](MSliderStyle) \]<br />
 
 * **[MSwitchControl](MSwitchControl)**<br />
-	[Material Guidelines | Switch Control](https://www.google.com/design/spec/components/selection-controls.html#selection-controls-switch)<br />
+	[Material Guidelines | Switches](https://material.io/design/components/selection-controls.html#switches)<br />
 	* **value** : DynamicBehaviour\<bool\><br />
 	* **style** : \[ [MSwitchControlStyle](MSwitchControlStyle) \]<br />
 
 * **[MIconToggle](MIconToggle)**<br />
-	[Material Guidelines | Toggle Buttons](https://www.google.com/design/spec/components/buttons.html#buttons-toggle-buttons)<br />
+	[Material Guidelines | Toggle Button](https://material.io/design/components/buttons.html#toggle-button)<br />
 	* **icon** : string<br />
 	* **style** : \[ [MToggleStyle](MToggleStyle) \]<br />
 	* **state** : \[ [MToggleState](MToggleState) \]<br />
@@ -479,14 +470,14 @@
 
 * **[MTooltip](MTooltip)**<br />
 	Tooltip, progress, misc<br />
-	[Material Guidelines | Tooltips](https://www.google.com/design/spec/components/tooltips.html)<br />
+	[Material Guidelines | Tooltips](https://material.io/design/components/tooltips.html)<br />
 	* **box** : [Material](Material)<br />
 	* **tooltip** : [Material](Material)<br />
 		Content of the popup<br />
 	* **style** : \[ [MTooltipStyle](MTooltipStyle) \]<br />
 
 * **[MToolbar](MToolbar)**<br />
-	[Material Guidelines | Toolbars](https://www.google.com/design/spec/layout/structure.html#structure-toolbars)<br />
+	[Material Guidelines | App Bars: Top](https://material.io/design/components/app-bars-top.html)<br />
 	You can add FAB to toolbar just passing it to style. Size of the toolbar stays same.<br />
 	You can extend size of the toolbar or change its content by passing your Material to MToolbarContent.<br />
 	* **expander** : DynamicBehaviour\<bool\><br />
@@ -497,7 +488,7 @@
 * **[MAppStructure](MAppStructure)**<br />
 	Inspects animation progress<br />
 	Application structure<br />
-	[Material Guidelines | Structure UI Regions](https://www.google.com/design/spec/layout/structure.html#structure-ui-regions)<br />
+	[Material Guidelines | UI Regions](https://material.io/design/layout/responsive-layout-grid.html#ui-regions)<br />
 	* **parts** : \[ [MLayoutPart](MLayoutPart) \]<br />
 	* **style** : \[ [MAppStyle](MAppStyle) \]<br />
 
@@ -510,14 +501,15 @@
 
 * **[MCard](MCard)**<br />
 	Cards<br />
-	[Material Guidelines | Cards](https://www.google.com/design/spec/components/cards.html)<br />
+	[Material Guidelines | Cards](https://material.io/design/components/cards.html)<br />
 	* **blocks** : \[ [MCardBlock](MCardBlock) \]<br />
 	* **style** : \[ [MCardStyle](MCardStyle) \]<br />
 	* **state** : \[ [MButtonState](MButtonState) \]<br />
 
 * **[MExpander](MExpander)**<br />
 	Displays the header. When expanded, displays the details<br />
-	[Material Guidelines | Expansion Panels](https://www.google.com/design/spec/components/expansion-panels.html#)<br />
+	Link is deprecated. TODO: add appropriate doc link here.<br />
+	[Material Guidelines | Expansion Panels](https://material.io/archive/guidelines/components/expansion-panels.html)<br />
 	* **header** : [Material](Material)<br />
 	* **details** : () -> [Material](Material)<br />
 	* **expander** : DynamicBehaviour\<bool\><br />
@@ -530,7 +522,7 @@
 
 * **[MMenu](MMenu)**<br />
 	Menu<br />
-	[Material Guidelines | Menus](https://www.google.com/design/spec/components/menus.html)<br />
+	[Material Guidelines | Menus](https://material.io/design/components/menus.html)<br />
 	When button is MTextButton or MIconButton MOpenMenu is created automatically, in other cases<br />
 	you should handle menu opening yourself.<br />
 	You can handle onClick actions from whole menu with item id as parameter using MOnListClick or<br />
@@ -546,6 +538,7 @@
 
 * **[MDropDownMenu](MDropDownMenu)**<br />
 	Helper for dropdown like MMenu<br />
+	[Material Guidelines | Dropdown Menu](https://material.io/design/components/menus.html#dropdown-menu)<br />
 	* **items** : \[ [MDropDownMenuLine](MDropDownMenuLine) \]<br />
 	* **current** : DynamicBehaviour\<int\><br />
 	* **style** : \[ [MDropDownMenuStyle](MDropDownMenuStyle) \]<br />
@@ -557,7 +550,7 @@
 
 * **[MGridList](MGridList)**<br />
 	Grid List<br />
-	[Material Guidelines | Grid List](https://material.io/guidelines/components/grid-lists.html)<br />
+	[Material Guidelines | Image Lists](https://material.io/design/components/image-lists.html)<br />
 	A grid list consists of a repeated pattern of cells arrayed in a vertical and horizontal layout.<br />
 	Grid lists are best used on similar data types. They help improve the visual comprehension of the content they contain.<br />
 	* **cells** : [Transform](Transform)\<\[ MGridListCell \]\><br />
@@ -587,7 +580,7 @@
 
 * **[MSplitter](MSplitter)**<br />
 	Splitter<br />
-	[Material Guidelines | Split Screen](https://www.google.com/design/spec/layout/split-screen.html)<br />
+	[Material Guidelines | Android Split-screen](https://material.io/design/platform-guidance/android-split-screen.html)<br />
 	* **m1** : [Material](Material)<br />
 	* **m2** : [Material](Material)<br />
 	* **size** : [Material](Material)<br />
@@ -595,7 +588,7 @@
 
 * **[MShadow](MShadow)**<br />
 	Adds a shadow to reflect the z-order as specified in<br />
-	[Material Guidelines | Elevation Shadows](https://www.google.com/design/spec/what-is-material/elevation-shadows.html)<br />
+	[Material Guidelines | Elevation](https://material.io/design/environment/elevation.html)<br />
 	z is between 0.0 (no shade) to 24.0<br />
 	* **z** : [Transform](Transform)\<double\><br />
 	* **m** : [Material](Material)<br />
@@ -689,7 +682,7 @@
 * **[MChip](MChip)**<br />
 	true by default for actions <= 3<br />
 	Chips<br />
-	[Material Guidelines | Chips](https://material.google.com/components/chips.html)<br />
+	[Material Guidelines | Chips](https://material.io/design/components/chips.html)<br />
 	* **title** : string<br />
 	* **style** : \[ [MChipStyle](MChipStyle) \]<br />
 
@@ -767,7 +760,7 @@
 
 * **[MBottomNav](MBottomNav)**<br />
 	Bottom Navigation<br />
-	[Material Guidelines | Bottom Navigation](https://www.google.com/design/spec/components/bottom-navigation.html)<br />
+	[Material Guidelines | Bottom Navigation](https://material.io/design/components/bottom-navigation.html)<br />
 	* **actions** : \[ MBottomNavAction \]<br />
 	* **style** : \[ [MBottomNavStyle](MBottomNavStyle) \]<br />
 	* **selected** : DynamicBehaviour\<int\><br />
@@ -786,7 +779,7 @@
 
 * **[MStepper](MStepper)**<br />
 	A wizard-like stepper<br />
-	[Material Guidelines | Steppers](https://www.google.com/design/spec/components/steppers.html#)<br />
+	[Material Guidelines | Steppers](https://material.io/archive/guidelines/components/steppers.html)<br />
 	* **steps** : \[ MStep \]<br />
 	* **selectedId** : DynamicBehaviour\<int\><br />
 	* **type** : [MStepperType](MStepperType)<br />
@@ -823,12 +816,14 @@
 * **[MTextInput](MTextInput)**<br />
 	Be sure to make the width a multiple of 8<br />
 	If width < 0, takes all available width<br />
+	[Material Guidelines | Text Fields](https://material.io/design/components/text-fields.html)<br />
 	* **content** : DynamicBehaviour\<string\><br />
 	* **style** : \[ [MTextInputStyle](MTextInputStyle) \]<br />
 	* **state** : \[ [MTextInputState](MTextInputState) \]<br />
 
 * **[MSmallEditDialog](MSmallEditDialog)**<br />
-	[Material Guidelines | Data Table Interactions](https://material.io/guidelines/components/data-tables.html#data-tables-interaction)<br />
+	Link is deprecated. TODO: add appropriate doc link here.<br />
+	[Material Guidelines | Data Table Interactions](https://material.io/archive/guidelines/components/data-tables.html#data-tables-interaction)<br />
 	Text input with edit popup. Intended for usage inside MDataTable.<br />
 	* **content** : DynamicBehaviour\<string\><br />
 	* **style** : \[ [MTextInputStyle](MTextInputStyle) \]<br />
@@ -840,7 +835,6 @@
 	* **style** : \[ [MDataTableStyle](MDataTableStyle) \]<br />
 
 * **[MAutoComplete](MAutoComplete)**<br />
-	[Material Guidelines | Auto Complete Text Field](https://www.google.com/design/spec/components/text-fields.html#text-fields-auto-complete-text-field)<br />
 	* **content** : DynamicBehaviour\<string\><br />
 	* **dictionaries** : \[ string \]<br />
 	* **style** : \[ [MAutoCompleteStyle](MAutoCompleteStyle) \]<br />
@@ -891,6 +885,7 @@
 	* **m** : [Material](Material)<br />
 
 * **[MBackdrop](MBackdrop)**<br />
+	[ Material Guidelines | Backdrop ](https://material.io/design/components/backdrop.html)<br />
 	* **header** : [Material](Material)<br />
 	* **content** : [Material](Material)<br />
 	* **style** : \[ [MBackdropStyle](MBackdropStyle) \]<br />

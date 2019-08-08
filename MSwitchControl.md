@@ -2,7 +2,7 @@
 
 ### **MSwitchControl**<br />
 
-[Material Guidelines | Switch Control](https://www.google.com/design/spec/components/selection-controls.html#selection-controls-switch)<br />
+[Material Guidelines | Switches](https://material.io/design/components/selection-controls.html#switches)<br />
 * **value** : DynamicBehaviour\<bool\><br />
 * **style** : \[ [MSwitchControlStyle](MSwitchControlStyle) \]<br />
 

@@ -3,7 +3,7 @@
 ### **MMenu**<br />
 
 Menu<br />
-[Material Guidelines | Menus](https://www.google.com/design/spec/components/menus.html)<br />
+[Material Guidelines | Menus](https://material.io/design/components/menus.html)<br />
 When button is MTextButton or MIconButton MOpenMenu is created automatically, in other cases<br />
 you should handle menu opening yourself.<br />
 You can handle onClick actions from whole menu with item id as parameter using MOnListClick or<br />

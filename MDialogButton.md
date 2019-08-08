@@ -24,7 +24,7 @@
 	])
 	```
 	Buttons (see also under Icons)<br />
-	[Material Guidelines | Buttons](https://www.google.com/design/spec/components/buttons.html)<br />
+	[Material Guidelines | Buttons](https://material.io/design/components/buttons.html)<br />
 	* **text** : string<br />
 	* **onClick** : () -> void<br />
 	* **style** : \[ [MTextButtonStyle](MTextButtonStyle) \]<br />

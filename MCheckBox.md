@@ -4,7 +4,7 @@
 
 Switches, check boxes, sliders, text input<br />
 Use MText with MBody style for normal text<br />
-[Material Guidelines | Checkbox](https://www.google.com/design/spec/components/selection-controls.html#selection-controls-checkbox)<br />
+[Material Guidelines | Checkboxes](https://material.io/design/components/selection-controls.html#checkboxes)<br />
 * **caption** : [Material](Material)<br />
 * **value** : DynamicBehaviour\<bool\><br />
 * **style** : \[ [MCheckableStyle](MCheckableStyle) \]<br />

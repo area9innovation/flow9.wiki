@@ -3,7 +3,7 @@
 ### **MTooltip**<br />
 
 Tooltip, progress, misc<br />
-[Material Guidelines | Tooltips](https://www.google.com/design/spec/components/tooltips.html)<br />
+[Material Guidelines | Tooltips](https://material.io/design/components/tooltips.html)<br />
 * **box** : [Material](Material)<br />
 * **tooltip** : [Material](Material)<br />
 	Content of the popup<br />
