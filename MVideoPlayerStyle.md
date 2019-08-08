@@ -67,7 +67,7 @@ Ignores OnVideoLoadingError and FVideoControls<br />
 		* **sources** : \[ FVideoSource \]<br />
 
 
-* **MColor**<br />
+* **[MColor](MColor)**<br />
 	https://www.google.com/design/spec/style/color.html#color-color-palette<br />
 	To construct a color, use one of the functions below<br />
 	* **color** : [MColorName](MColorName)<br />

@@ -10,7 +10,7 @@
 	* **shortcut** : string<br />
 	* **fn** : () -> void<br />
 
-* **MTextButton**<br />
+* **[MTextButton](MTextButton)**<br />
 	[[/images/MTextButton.png|MTextButton]]<br />
 	Buttons (see also under Icons)<br />
 	[Material Guidelines | Buttons](https://www.google.com/design/spec/components/buttons.html)<br />

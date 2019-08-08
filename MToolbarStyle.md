@@ -262,7 +262,7 @@
 	* **content** : [Material](Material)<br />
 	* **addBorders** : bool<br />
 
-* **MFloatingButton**<br />
+* **[MFloatingButton](MFloatingButton)**<br />
 	[[/images/MFloatingButton.png|MFloatingButton]]<br />
 	[Material Guidelines | Floating Action Button](https://www.google.com/design/spec/components/buttons-floating-action-button.html)<br />
 	* **icon** : string<br />

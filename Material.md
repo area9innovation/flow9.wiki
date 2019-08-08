@@ -2,13 +2,13 @@
 
 ### **Material**<br />
 
-* **MText**<br />
+* **[MText](MText)**<br />
 	[[/images/MText.png|MText]]<br />
 	Text<br />
 	* **text** : string<br />
 	* **style** : \[ [MTextStyle](MTextStyle) \]<br />
 
-* **MIcon**<br />
+* **[MIcon](MIcon)**<br />
 	[[/images/MIcon.png|MIcon]]<br />
 	Exhaustive list here:<br />
 	[Icon Font](https://github.com/google/material-design-icons/blob/master/iconfont/codepoints)<br />
@@ -16,14 +16,14 @@
 		Name of the icon from [Material Icons](https://www.google.com/design/icons/) <br />
 	* **style** : \[ [MIconStyle](MIconStyle) \]<br />
 
-* **MLetterIcon**<br />
+* **[MLetterIcon](MLetterIcon)**<br />
 	[[/images/MLetterIcon.png|MLetterIcon]]<br />
 	Best with single-letter text<br />
 	* **text** : string<br />
 	* **iconStyle** : \[ [MIconStyle](MIconStyle) \]<br />
 	* **textStyle** : \[ [MTextStyle](MTextStyle) \]<br />
 
-* **MTextButton**<br />
+* **[MTextButton](MTextButton)**<br />
 	[[/images/MTextButton.png|MTextButton]]<br />
 	Buttons (see also under Icons)<br />
 	[Material Guidelines | Buttons](https://www.google.com/design/spec/components/buttons.html)<br />
@@ -32,14 +32,14 @@
 	* **style** : \[ [MTextButtonStyle](MTextButtonStyle) \]<br />
 	* **state** : \[ [MButtonState](MButtonState) \]<br />
 
-* **MTextClickable**<br />
+* **[MTextClickable](MTextClickable)**<br />
 	[[/images/MTextClickable.png|MTextClickable]]<br />
 	* **text** : string<br />
 	* **onClick** : () -> void<br />
 	* **style** : \[ [MClickableTextStyle](MClickableTextStyle) \]<br />
 	* **state** : \[ [MButtonState](MButtonState) \]<br />
 
-* **MIconButton**<br />
+* **[MIconButton](MIconButton)**<br />
 	[[/images/MIconButton.png|MIconButton]]<br />
 	MIconButton by default has borders that are half of its size, to override this use MIconButtonBorder.<br />
 	* **name** : string<br />
@@ -48,20 +48,21 @@
 	* **style** : \[ [MIconButtonStyle](MIconButtonStyle) \]<br />
 	* **state** : \[ [MButtonState](MButtonState) \]<br />
 
-* **MFloatingButton**<br />
+* **[MFloatingButton](MFloatingButton)**<br />
 	[[/images/MFloatingButton.png|MFloatingButton]]<br />
 	[Material Guidelines | Floating Action Button](https://www.google.com/design/spec/components/buttons-floating-action-button.html)<br />
 	* **icon** : string<br />
 	* **style** : \[ [MFabStyle](MFabStyle) \]<br />
 	* **state** : \[ [MButtonState](MButtonState) \]<br />
 
-* **MBackground**<br />
+* **[MBackground](MBackground)**<br />
+	[[/images/MBackground.png|MBackground]]<br />
 	Low-level, Tropic-like<br />
 	Draws a white or dark background for the content with a margin, with a shadow according to the depth<br />
 	* **depth** : int<br />
 	* **m** : [Material](Material)<br />
 
-* **MList**<br />
+* **[MList](MList)**<br />
 	[[/images/MList.png|MList]]<br />
 	Lists, dropdown, tables<br />
 	[Material Guidelines | Lists](https://www.google.com/design/spec/components/lists.html)<br />
@@ -69,7 +70,7 @@
 	* **style** : \[ [MListStyle](MListStyle) \]<br />
 	* **state** : \[ [MListState](MListState) \]<br />
 
-* **MDropDown**<br />
+* **[MDropDown](MDropDown)**<br />
 	The non-specified string is used when the current item is outside the range of items<br />
 	[Material Guidelines | Dropdown Buttons](https://www.google.com/design/spec/components/buttons.html#buttons-dropdown-buttons)<br />
 	* **current** : DynamicBehaviour\<int\><br />
@@ -77,253 +78,253 @@
 	* **items** : \[ string \]<br />
 	* **style** : \[ [MDropDownStyle](MDropDownStyle) \]<br />
 
-* **MMultiSelectDropDown**<br />
+* **[MMultiSelectDropDown](MMultiSelectDropDown)**<br />
 	* **selected** : DynamicBehaviour\<\[ int \]\><br />
 	* **items** : \[ string \]<br />
 	* **style** : \[ [MMultiSelectDropDownStyle](MMultiSelectDropDownStyle) \]<br />
 
-* **MDatePicker**<br />
+* **[MDatePicker](MDatePicker)**<br />
 	Time and date picker<br />
 	[Material Guidelines | Date Picker](https://www.google.com/design/spec/components/pickers.html#pickers-date-pickers)<br />
 	* **date** : DynamicBehaviour\<Date\><br />
 	* **style** : \[ [MDatePickerStyle](MDatePickerStyle) \]<br />
 
-* **MTimePicker**<br />
+* **[MTimePicker](MTimePicker)**<br />
 	[Material Guidelines | Time Picker](https://www.google.com/design/spec/components/pickers.html#pickers-time-pickers)<br />
 	Only handles the time part of the time, on update sets seconds to 0<br />
 	* **time** : DynamicBehaviour\<Time\><br />
 	* **style** : \[ [MTimePickerStyle](MTimePickerStyle) \]<br />
 
-* **MColorPicker**<br />
+* **[MColorPicker](MColorPicker)**<br />
 	* **color** : DynamicBehaviour\<[MColor](MColor)\><br />
 	* **style** : \[ [MColorPickerStyle](MColorPickerStyle) \]<br />
 
-* **MColorPickerMultiSelect**<br />
+* **[MColorPickerMultiSelect](MColorPickerMultiSelect)**<br />
 	* **colors** : DynamicBehaviour\<Set\<[MColor](MColor)\>\><br />
 	* **style** : \[ [MColorPickerMultiSelectStyle](MColorPickerMultiSelectStyle) \]<br />
 
-* **MAvatar**<br />
+* **[MAvatar](MAvatar)**<br />
 	Picture centered and resized to fit circle (18 dp radius by default)<br />
 	* **imageurl** : string<br />
 	* **style** : \[ [MAvatarStyle](MAvatarStyle) \]<br />
 
-* **MProgressBar**<br />
+* **[MProgressBar](MProgressBar)**<br />
 	[Material Guidelines | Progress Acivity](https://www.google.com/design/spec/components/progress-activity.html)<br />
 	indeterminate<br />
 	* **style** : \[ [MProgressBarStyle](MProgressBarStyle) \]<br />
 
-* **MProgressCircle**<br />
+* **[MProgressCircle](MProgressCircle)**<br />
 	* **style** : \[ [MProgressCircleStyle](MProgressCircleStyle) \]<br />
 
-* **MProgressBarDeterm**<br />
+* **[MProgressBarDeterm](MProgressBarDeterm)**<br />
 	determinate, percent should grow from 0.0 to 1.0<br />
 	If size.width < 0, fill x. If size.height < 0, use default height.<br />
 	* **percent** : [Transform](Transform)\<double\><br />
 	* **style** : \[ [MProgressBarStyle](MProgressBarStyle) \]<br />
 
-* **MProgressCircleDeterm**<br />
+* **[MProgressCircleDeterm](MProgressCircleDeterm)**<br />
 	* **percent** : [Transform](Transform)\<double\><br />
 	* **style** : \[ [MProgressCircleStyle](MProgressCircleStyle) \]<br />
 
-* **MRipple**<br />
+* **[MRipple](MRipple)**<br />
 	TODO: Describe what this is<br />
 	* **m** : [Material](Material)<br />
 
-* **MRippleCircle**<br />
+* **[MRippleCircle](MRippleCircle)**<br />
 	* **m** : [Material](Material)<br />
 
-* **MSeparator**<br />
+* **[MSeparator](MSeparator)**<br />
 	1dp separator<br />
 	* **horizontal** : bool<br />
 
-* **MSeparatorSize**<br />
+* **[MSeparatorSize](MSeparatorSize)**<br />
 	* **horizontal** : bool<br />
 	* **minSize** : double<br />
 
-* **MBaselineCols**<br />
+* **[MBaselineCols](MBaselineCols)**<br />
 	* **m** : \[ [Material](Material) \]<br />
 
-* **MBaselineLines**<br />
+* **[MBaselineLines](MBaselineLines)**<br />
 	* **m** : \[ [Material](Material) \]<br />
 
-* **MGrid**<br />
+* **[MGrid](MGrid)**<br />
 	* **m** : \[\[ [Material](Material) \]\]<br />
 
-* **MLines**<br />
+* **[MLines](MLines)**<br />
 	* **m** : \[ [Material](Material) \]<br />
 
-* **MCols**<br />
+* **[MCols](MCols)**<br />
 	* **m** : \[ [Material](Material) \]<br />
 
-* **MGroup**<br />
+* **[MGroup](MGroup)**<br />
 	* **m** : \[ [Material](Material) \]<br />
 
-* **MLines2**<br />
+* **[MLines2](MLines2)**<br />
 	* **m1** : [Material](Material)<br />
 	* **m2** : [Material](Material)<br />
 
-* **MCols2**<br />
+* **[MCols2](MCols2)**<br />
 	* **m1** : [Material](Material)<br />
 	* **m2** : [Material](Material)<br />
 
-* **MGroup2**<br />
+* **[MGroup2](MGroup2)**<br />
 	* **m1** : [Material](Material)<br />
 	* **m2** : [Material](Material)<br />
 
-* **MBaselineCols2**<br />
+* **[MBaselineCols2](MBaselineCols2)**<br />
 	* **m1** : [Material](Material)<br />
 	* **m2** : [Material](Material)<br />
 
-* **MBaselineLines2**<br />
+* **[MBaselineLines2](MBaselineLines2)**<br />
 	* **m1** : [Material](Material)<br />
 	* **m2** : [Material](Material)<br />
 
-* **MMinimumGroup2**<br />
+* **[MMinimumGroup2](MMinimumGroup2)**<br />
 	* **m1** : [Material](Material)<br />
 	* **m2** : [Material](Material)<br />
 
-* **MSubtractGroup2**<br />
+* **[MSubtractGroup2](MSubtractGroup2)**<br />
 	* **m1** : [Material](Material)<br />
 	* **m2** : [Material](Material)<br />
 
-* **MBaselineOffset**<br />
+* **[MBaselineOffset](MBaselineOffset)**<br />
 	* **offset** : [Transform](Transform)\<double\><br />
 	* **m** : [Material](Material)<br />
 
-* **MBorder**<br />
+* **[MBorder](MBorder)**<br />
 	* **left** : double<br />
 	* **top** : double<br />
 	* **right** : double<br />
 	* **bottom** : double<br />
 	* **m** : [Material](Material)<br />
 
-* **MLet**<br />
+* **[MLet](MLet)**<br />
 	* **name** : string<br />
 	* **value** : [Material](Material)<br />
 	* **scope** : [Material](Material)<br />
 
-* **MLetMany**<br />
+* **[MLetMany](MLetMany)**<br />
 	* **items** : \[ Pair\<string, [Material](Material)\> \]<br />
 	* **scope** : [Material](Material)<br />
 
-* **MLetAvailable**<br />
+* **[MLetAvailable](MLetAvailable)**<br />
 	* **name** : string<br />
 	* **scope** : [Material](Material)<br />
 
-* **MAvailable**<br />
+* **[MAvailable](MAvailable)**<br />
 	* **box** : [Material](Material)<br />
 	* **avail** : [Material](Material)<br />
 
-* **MAlpha**<br />
+* **[MAlpha](MAlpha)**<br />
 	See also MAvailable* helpers into material_gui.flow<br />
 	* **alpha** : [Transform](Transform)\<double\><br />
 	* **m** : [Material](Material)<br />
 
-* **MCrop**<br />
+* **[MCrop](MCrop)**<br />
 	* **topleft** : [Transform](Transform)\<Point\><br />
 	* **widthHeight** : [Transform](Transform)\<WidthHeight\><br />
 	* **m** : [Material](Material)<br />
 
-* **MCropSize**<br />
+* **[MCropSize](MCropSize)**<br />
 	* **s** : [Material](Material)<br />
 	* **m** : [Material](Material)<br />
 
-* **MVisible**<br />
+* **[MVisible](MVisible)**<br />
 	Preserves the size when invisible<br />
 	* **value** : [Transform](Transform)\<bool\><br />
 	* **m** : [Material](Material)<br />
 
-* **MShow**<br />
+* **[MShow](MShow)**<br />
 	Destroys and reconstructs, and is 0 size when invisible<br />
 	* **show** : [Transform](Transform)\<bool\><br />
 	* **m** : [Material](Material)<br />
 
-* **MIf**<br />
+* **[MIf](MIf)**<br />
 	* **condition** : [Transform](Transform)\<bool\><br />
 	* **then** : [Material](Material)<br />
 	* **elset** : [Material](Material)<br />
 
-* **MIfPreRender**<br />
+* **[MIfPreRender](MIfPreRender)**<br />
 	Workaround for MIf to prerender inner stuff, use only in special cases<br />
 	* **condition** : [Transform](Transform)\<bool\><br />
 	* **then** : [Material](Material)<br />
 	* **elset** : [Material](Material)<br />
 	* **sameSize** : bool<br />
 
-* **MIfLazy**<br />
+* **[MIfLazy](MIfLazy)**<br />
 	* **condition** : [Transform](Transform)\<bool\><br />
 	* **f** : (bool) -> [Material](Material)<br />
 
-* **MInteractive**<br />
+* **[MInteractive](MInteractive)**<br />
 	* **interactivity** : \[ [TInteractivity](TInteractivity) \]<br />
 	* **form** : [Material](Material)<br />
 
-* **MCursor**<br />
+* **[MCursor](MCursor)**<br />
 	* **kind** : CursorShape2<br />
 	* **m** : [Material](Material)<br />
 
-* **MConstruct**<br />
+* **[MConstruct](MConstruct)**<br />
 	* **constructors** : \[ () -> () -> void \]<br />
 	* **m** : [Material](Material)<br />
 
-* **MCreate2**<br />
+* **[MCreate2](MCreate2)**<br />
 	* **current** : ref [Material](Material)<br />
 	* **fn** : () -> [Material](Material)<br />
 
-* **MDispose**<br />
+* **[MDispose](MDispose)**<br />
 	* **disposers** : \[ () -> void \]<br />
 	* **m** : [Material](Material)<br />
 
-* **MTranslate**<br />
+* **[MTranslate](MTranslate)**<br />
 	* **point** : [Transform](Transform)\<Point\><br />
 	* **form** : [Material](Material)<br />
 
-* **MRotate**<br />
+* **[MRotate](MRotate)**<br />
 	* **degree** : [Transform](Transform)\<double\><br />
 	* **mat** : [Material](Material)<br />
 
-* **MAttach**<br />
+* **[MAttach](MAttach)**<br />
 	* **ghost** : [Material](Material)<br />
 	* **fn** : (TFormMetrics) -> [Material](Material)<br />
 
-* **MFixSize**<br />
+* **[MFixSize](MFixSize)**<br />
 	Overrides logical size (doesn't effect display!). Use only in specific cases<br />
 	* **m** : [Material](Material)<br />
 	* **size** : [Material](Material)<br />
 
-* **MCenter**<br />
+* **[MCenter](MCenter)**<br />
 	* **m** : [Material](Material)<br />
 
-* **MCenterIn**<br />
-	* **m** : [Material](Material)<br />
-	* **box** : [Material](Material)<br />
-
-* **MCenterX**<br />
-	* **m** : [Material](Material)<br />
-
-* **MCenterY**<br />
-	* **m** : [Material](Material)<br />
-
-* **MCenterXIn**<br />
+* **[MCenterIn](MCenterIn)**<br />
 	* **m** : [Material](Material)<br />
 	* **box** : [Material](Material)<br />
 
-* **MCenterYIn**<br />
+* **[MCenterX](MCenterX)**<br />
+	* **m** : [Material](Material)<br />
+
+* **[MCenterY](MCenterY)**<br />
+	* **m** : [Material](Material)<br />
+
+* **[MCenterXIn](MCenterXIn)**<br />
 	* **m** : [Material](Material)<br />
 	* **box** : [Material](Material)<br />
 
-* **MCase**<br />
+* **[MCenterYIn](MCenterYIn)**<br />
+	* **m** : [Material](Material)<br />
+	* **box** : [Material](Material)<br />
+
+* **[MCase](MCase)**<br />
 	Render content which depends on available area.<br />
 	Not very convenient in this signature, only use if you know what you're doing.<br />
 	* **sizes** : \[ [Material](Material) \]<br />
 	* **m** : \[ [Material](Material) \]<br />
 
-* **MScroll**<br />
+* **[MScroll](MScroll)**<br />
 	* **content** : [Material](Material)<br />
 	* **box** : [Material](Material)<br />
 	* **style** : \[ [MScrollStyle](MScrollStyle) \]<br />
 
-* **MChart**<br />
+* **[MChart](MChart)**<br />
 	Line Chart<br />
 	[Google Charts | Line Chart](https://developers.google.com/chart/interactive/docs/gallery/linechart)<br />
 	Heigth of the chart is calculated without title and subtitle height<br />
@@ -331,7 +332,7 @@
 	* **data** : MChartData<br />
 	* **style** : \[ [MChartStyle](MChartStyle) \]<br />
 
-* **MCheckBox**<br />
+* **[MCheckBox](MCheckBox)**<br />
 	Switches, check boxes, sliders, text input<br />
 	Use MText with MBody style for normal text<br />
 	[Material Guidelines | Checkbox](https://www.google.com/design/spec/components/selection-controls.html#selection-controls-checkbox)<br />
@@ -339,7 +340,7 @@
 	* **value** : DynamicBehaviour\<bool\><br />
 	* **style** : \[ [MCheckableStyle](MCheckableStyle) \]<br />
 
-* **MRadio**<br />
+* **[MRadio](MRadio)**<br />
 	[Material Guidelines | Radio Button](https://www.google.com/design/spec/components/selection-controls.html#selection-controls-radio-button)<br />
 	use MRadios to create a group of MRadio at once<br />
 	* **caption** : [Material](Material)<br />
@@ -347,28 +348,28 @@
 	* **activeValue** : DynamicBehaviour\<int\><br />
 	* **style** : \[ [MCheckableStyle](MCheckableStyle) \]<br />
 
-* **MSlider**<br />
+* **[MSlider](MSlider)**<br />
 	[Material Guidelines | Sliders](https://www.google.com/design/spec/components/sliders.html)<br />
 	Value is within 0.0 - 1.0 by default<br />
 	MWidth defines width of the slider itself, regardless of borders or icons. To define width of whole MSlider, wrap it into MAvailableWidth.<br />
 	* **value** : DynamicBehaviour\<double\><br />
 	* **style** : \[ [MSliderStyle](MSliderStyle) \]<br />
 
-* **MSwitchControl**<br />
+* **[MSwitchControl](MSwitchControl)**<br />
 	[Material Guidelines | Switch Control](https://www.google.com/design/spec/components/selection-controls.html#selection-controls-switch)<br />
 	* **value** : DynamicBehaviour\<bool\><br />
 	* **style** : \[ [MSwitchControlStyle](MSwitchControlStyle) \]<br />
 
-* **MIconToggle**<br />
+* **[MIconToggle](MIconToggle)**<br />
 	[Material Guidelines | Toggle Buttons](https://www.google.com/design/spec/components/buttons.html#buttons-toggle-buttons)<br />
 	* **icon** : string<br />
 	* **style** : \[ [MToggleStyle](MToggleStyle) \]<br />
 	* **state** : \[ [MToggleState](MToggleState) \]<br />
 
-* **MMutable**<br />
+* **[MMutable](MMutable)**<br />
 	* **m** : [Transform](Transform)\<[Material](Material)\><br />
 
-* **MTooltip**<br />
+* **[MTooltip](MTooltip)**<br />
 	Tooltip, progress, misc<br />
 	[Material Guidelines | Tooltips](https://www.google.com/design/spec/components/tooltips.html)<br />
 	* **box** : [Material](Material)<br />
@@ -376,7 +377,7 @@
 		Content of the popup<br />
 	* **style** : \[ [MTooltipStyle](MTooltipStyle) \]<br />
 
-* **MToolbar**<br />
+* **[MToolbar](MToolbar)**<br />
 	[Material Guidelines | Toolbars](https://www.google.com/design/spec/layout/structure.html#structure-toolbars)<br />
 	You can add FAB to toolbar just passing it to style. Size of the toolbar stays same.<br />
 	You can extend size of the toolbar or change its content by passing your Material to MToolbarContent.<br />
@@ -385,28 +386,28 @@
 	* **right** : \[ [Material](Material) \]<br />
 	* **style** : \[ [MToolbarStyle](MToolbarStyle) \]<br />
 
-* **MAppStructure**<br />
+* **[MAppStructure](MAppStructure)**<br />
 	Inspects animation progress<br />
 	Application structure<br />
 	[Material Guidelines | Structure UI Regions](https://www.google.com/design/spec/layout/structure.html#structure-ui-regions)<br />
 	* **parts** : \[ [MLayoutPart](MLayoutPart) \]<br />
 	* **style** : \[ [MAppStyle](MAppStyle) \]<br />
 
-* **MSideNav**<br />
+* **[MSideNav](MSideNav)**<br />
 	Helper for a common kind of left-hand side nav bar<br />
 	* **head** : [MSNHead](MSNHead)<br />
 	* **list** : [Material](Material)<br />
 	* **expander** : [Transform](Transform)\<bool\><br />
 	* **style** : \[ [MSideNavStyle](MSideNavStyle) \]<br />
 
-* **MCard**<br />
+* **[MCard](MCard)**<br />
 	Cards<br />
 	[Material Guidelines | Cards](https://www.google.com/design/spec/components/cards.html)<br />
 	* **blocks** : \[ [MCardBlock](MCardBlock) \]<br />
 	* **style** : \[ [MCardStyle](MCardStyle) \]<br />
 	* **state** : \[ [MButtonState](MButtonState) \]<br />
 
-* **MExpander**<br />
+* **[MExpander](MExpander)**<br />
 	Displays the header. When expanded, displays the details<br />
 	[Material Guidelines | Expansion Panels](https://www.google.com/design/spec/components/expansion-panels.html#)<br />
 	* **header** : [Material](Material)<br />
@@ -414,12 +415,12 @@
 	* **expander** : DynamicBehaviour\<bool\><br />
 	* **style** : \[ [MExpanderStyle](MExpanderStyle) \]<br />
 
-* **MAnimatedExpander**<br />
+* **[MAnimatedExpander](MAnimatedExpander)**<br />
 	* **content** : [Material](Material)<br />
 	* **expanded** : [Transform](Transform)\<bool\><br />
 	* **style** : \[ [MAnimatedExpanderStyle](MAnimatedExpanderStyle) \]<br />
 
-* **MMenu**<br />
+* **[MMenu](MMenu)**<br />
 	Menu<br />
 	[Material Guidelines | Menus](https://www.google.com/design/spec/components/menus.html)<br />
 	When button is MTextButton or MIconButton MOpenMenu is created automatically, in other cases<br />
@@ -430,23 +431,23 @@
 	* **items** : \[ [MMenuLine](MMenuLine) \]<br />
 	* **style** : \[ [MMenuStyle](MMenuStyle) \]<br />
 
-* **MDynamicMenu**<br />
+* **[MDynamicMenu](MDynamicMenu)**<br />
 	* **button** : [Material](Material)<br />
 	* **items** : [Transform](Transform)\<\[ [MMenuLine](MMenuLine) \]\><br />
 	* **style** : \[ [MMenuStyle](MMenuStyle) \]<br />
 
-* **MDropDownMenu**<br />
+* **[MDropDownMenu](MDropDownMenu)**<br />
 	Helper for dropdown like MMenu<br />
 	* **items** : \[ [MDropDownMenuLine](MDropDownMenuLine) \]<br />
 	* **current** : DynamicBehaviour\<int\><br />
 	* **style** : \[ [MDropDownMenuStyle](MDropDownMenuStyle) \]<br />
 
-* **MMenuPanel**<br />
+* **[MMenuPanel](MMenuPanel)**<br />
 	Menu panel that takes full width.<br />
 	* **items** : \[ [Material](Material) \]<br />
 	* **style** : \[ [MMenuPanelStyle](MMenuPanelStyle) \]<br />
 
-* **MGridList**<br />
+* **[MGridList](MGridList)**<br />
 	Grid List<br />
 	[Material Guidelines | Grid List](https://material.io/guidelines/components/grid-lists.html)<br />
 	A grid list consists of a repeated pattern of cells arrayed in a vertical and horizontal layout.<br />
@@ -454,29 +455,29 @@
 	* **cells** : [Transform](Transform)\<\[ MGridListCell \]\><br />
 	* **style** : \[ [MGridListStyle](MGridListStyle) \]<br />
 
-* **MFlexibleGrid**<br />
+* **[MFlexibleGrid](MFlexibleGrid)**<br />
 	* **items** : [Transform](Transform)\<\[ [Material](Material) \]\><br />
 	* **style** : \[ [MFlexibleGridStyle](MFlexibleGridStyle) \]<br />
 
-* **MDynamicGrid**<br />
+* **[MDynamicGrid](MDynamicGrid)**<br />
 	* **items** : [Transform](Transform)\<\[ [Material](Material) \]\><br />
 	* **style** : \[ [MDynamicGridStyle](MDynamicGridStyle) \]<br />
 
-* **MTree**<br />
+* **[MTree](MTree)**<br />
 	* **children** : [Transform](Transform)\<\[ MTreeNode\<?\> \]\><br />
 	* **style** : \[ [MTreeStyle](MTreeStyle) \]<br />
 
-* **MEllipsis**<br />
+* **[MEllipsis](MEllipsis)**<br />
 	* **full** : [Material](Material)<br />
 	* **size** : [Material](Material)<br />
 	* **style** : \[ [MEllipsisStyle](MEllipsisStyle) \]<br />
 
-* **MEllipsisText**<br />
+* **[MEllipsisText](MEllipsisText)**<br />
 	Displays the given text in the available area<br />
 	* **text** : string<br />
 	* **style** : \[ [MEllipsisTextStyle](MEllipsisTextStyle) \]<br />
 
-* **MSplitter**<br />
+* **[MSplitter](MSplitter)**<br />
 	Splitter<br />
 	[Material Guidelines | Split Screen](https://www.google.com/design/spec/layout/split-screen.html)<br />
 	* **m1** : [Material](Material)<br />
@@ -484,179 +485,179 @@
 	* **size** : [Material](Material)<br />
 	* **style** : \[ [MSplitterStyle](MSplitterStyle) \]<br />
 
-* **MShadow**<br />
+* **[MShadow](MShadow)**<br />
 	Adds a shadow to reflect the z-order as specified in<br />
 	[Material Guidelines | Elevation Shadows](https://www.google.com/design/spec/what-is-material/elevation-shadows.html)<br />
 	z is between 0.0 (no shade) to 24.0<br />
 	* **z** : [Transform](Transform)\<double\><br />
 	* **m** : [Material](Material)<br />
 
-* **MShadowShape**<br />
+* **[MShadowShape](MShadowShape)**<br />
 	* **z** : [Transform](Transform)\<double\><br />
 	* **m** : [Material](Material)<br />
 	* **shape** : [ShadowShape](ShadowShape)<br />
 
-* **MZoom**<br />
+* **[MZoom](MZoom)**<br />
 	* **content** : [Material](Material)<br />
 	* **container** : [Material](Material)<br />
 	* **keepAspect** : bool<br />
 
-* **MZoomToFill**<br />
+* **[MZoomToFill](MZoomToFill)**<br />
 	* **content** : [Material](Material)<br />
 	* **container** : [Material](Material)<br />
 	* **crop** : bool<br />
 
-* **MScale**<br />
+* **[MScale](MScale)**<br />
 	* **factor** : [Transform](Transform)\<Factor\><br />
 	* **m** : [Material](Material)<br />
 
-* **MDebug**<br />
+* **[MDebug](MDebug)**<br />
 	Draws rectangles : actual size - given color, minimum size - blue, maximum size - green, available space from parent - red, baseline - black line<br />
 	For special cases see MDebug* into material_gui.flow<br />
 	* **c** : int<br />
 	* **box** : [Material](Material)<br />
 
-* **MSize**<br />
+* **[MSize](MSize)**<br />
 	Deprecated. Use MFixSize instead of MSize.<br />
 	* **size** : [Material](Material)<br />
 	* **m** : [Material](Material)<br />
 
-* **MSizeOf**<br />
+* **[MSizeOf](MSizeOf)**<br />
 	* **m** : [Material](Material)<br />
 
-* **MMovable**<br />
+* **[MMovable](MMovable)**<br />
 	* **target** : [Material](Material)<br />
 	* **movableArea** : [Material](Material)<br />
 	* **style** : \[ [MMovableStyle](MMovableStyle) \]<br />
 
-* **MResizable**<br />
+* **[MResizable](MResizable)**<br />
 	Scales to available area for WidthHeight(-1., -1.)<br />
 	* **content** : [Material](Material)<br />
 	* **style** : \[ [MResizableStyle](MResizableStyle) \]<br />
 
-* **MDraggable**<br />
+* **[MDraggable](MDraggable)**<br />
 	Use MDragDrop instead of MDraggable and MDropSpot<br />
 	MDraggable and MDropSpot are left here for backward compatibility<br />
 	* **id** : int<br />
 	* **stationary** : [Material](Material)<br />
 	* **style** : \[ [MDragStyle](MDragStyle) \]<br />
 
-* **MDropSpot**<br />
+* **[MDropSpot](MDropSpot)**<br />
 	* **onHover** : DynamicBehaviour\<int\><br />
 	* **onDrop** : DynamicBehaviour\<int\><br />
 	* **dropTropic** : [Material](Material)<br />
 
-* **MDropSpot2**<br />
+* **[MDropSpot2](MDropSpot2)**<br />
 	* **onHover** : DynamicBehaviour\<int\><br />
 	* **onDrop** : DynamicBehaviour\<int\><br />
 	* **dropTropic** : [Material](Material)<br />
 	* **handle** : bool<br />
 
-* **MNavigation**<br />
+* **[MNavigation](MNavigation)**<br />
 	* **list** : \[ [MNavigationM](MNavigationM) \]<br />
 	* **style** : \[ [MNavigationStyle](MNavigationStyle) \]<br />
 
-* **MImageMap**<br />
+* **[MImageMap](MImageMap)**<br />
 	Similar to HTML imagemap: Polygons defining areas. Click to change to the current one<br />
 	* **picture** : [Tropic](Tropic)<br />
 	* **areas** : \[ MArea \]<br />
 	* **current** : DynamicBehaviour\<int\><br />
 	* **style** : \[ [MImageMapStyle](MImageMapStyle) \]<br />
 
-* **MMask**<br />
+* **[MMask](MMask)**<br />
 	* **content** : [Material](Material)<br />
 	* **mask** : [Material](Material)<br />
 
-* **MPicture**<br />
+* **[MPicture](MPicture)**<br />
 	* **picURL** : string<br />
 	* **style** : \[ [MPictureStyle](MPictureStyle) \]<br />
 
-* **MExplicitTheme**<br />
+* **[MExplicitTheme](MExplicitTheme)**<br />
 	Set a specific theme for the target<br />
 	* **target** : [Material](Material)<br />
 	* **light** : [Transform](Transform)\<bool\><br />
 	* **state** : \[ [MComponentGroupState](MComponentGroupState) \]<br />
 
-* **MChip**<br />
+* **[MChip](MChip)**<br />
 	true by default for actions <= 3<br />
 	Chips<br />
 	[Material Guidelines | Chips](https://material.google.com/components/chips.html)<br />
 	* **title** : string<br />
 	* **style** : \[ [MChipStyle](MChipStyle) \]<br />
 
-* **MScaleAvailable**<br />
+* **[MScaleAvailable](MScaleAvailable)**<br />
 	Scales available space<br />
 	* **factor** : [Transform](Transform)\<Factor\><br />
 	* **m** : [Material](Material)<br />
 
-* **MShift**<br />
+* **[MShift](MShift)**<br />
 	* **m** : [Material](Material)<br />
 	* **distance** : [Material](Material)<br />
 
-* **MComponentGroup**<br />
+* **[MComponentGroup](MComponentGroup)**<br />
 	* **content** : [Material](Material)<br />
 	* **state** : \[ [MComponentGroupState](MComponentGroupState) \]<br />
 
-* **MComponentGroupMutable**<br />
+* **[MComponentGroupMutable](MComponentGroupMutable)**<br />
 	* **content** : [Transform](Transform)\<[Material](Material)\><br />
 	* **state** : \[ [MComponentGroupState](MComponentGroupState) \]<br />
 
-* **MDynamicList**<br />
+* **[MDynamicList](MDynamicList)**<br />
 	* **items** : [Transform](Transform)\<\[ [MListLine](MListLine) \]\><br />
 	* **style** : \[ [MDynamicListStyle](MDynamicListStyle) \]<br />
 	* **state** : \[ [MDynamicListState](MDynamicListState) \]<br />
 
-* **MDynamicTabs**<br />
+* **[MDynamicTabs](MDynamicTabs)**<br />
 	* **tabs** : [Transform](Transform)\<\[ MTab \]\><br />
 	* **selected** : DynamicBehaviour\<int\><br />
 		Id of the currently selected tab<br />
 	* **style** : \[ [MTabsStyle](MTabsStyle) \]<br />
 
-* **MFullWindow**<br />
+* **[MFullWindow](MFullWindow)**<br />
 	* **fw** : DynamicBehaviour\<bool\><br />
 	* **m** : [Material](Material)<br />
 
-* **MFullScreen**<br />
+* **[MFullScreen](MFullScreen)**<br />
 	* **fs** : DynamicBehaviour\<bool\><br />
 	* **m** : [Material](Material)<br />
 
-* **MSwipe**<br />
+* **[MSwipe](MSwipe)**<br />
 	* **content** : [Material](Material)<br />
 	* **state** : \[ [MSwipeState](MSwipeState) \]<br />
 
-* **MGetManager**<br />
+* **[MGetManager](MGetManager)**<br />
 	* **fn** : (MaterialManager) -> [Material](Material)<br />
 
-* **MGetFocusGroup**<br />
+* **[MGetFocusGroup](MGetFocusGroup)**<br />
 	* **fn** : (MFocusGroup) -> [Material](Material)<br />
 
-* **MGetMaterial2Tropic**<br />
+* **[MGetMaterial2Tropic](MGetMaterial2Tropic)**<br />
 	* **fn** : (([Material](Material), MFocusGroup) -> [Tropic](Tropic)) -> [Material](Material)<br />
 
-* **MAccess**<br />
+* **[MAccess](MAccess)**<br />
 	* **prop** : \[ [FAccessProperty](FAccessProperty) \]<br />
 	* **m** : [Material](Material)<br />
 
-* **MPositionScale**<br />
+* **[MPositionScale](MPositionScale)**<br />
 	* **positionScale** : DynamicBehaviour\<PositionScale\><br />
 	* **m** : [Material](Material)<br />
 
-* **MRealHTML**<br />
+* **[MRealHTML](MRealHTML)**<br />
 	* **url** : string<br />
 	* **wh** : [Transform](Transform)\<WidthHeight\><br />
 	* **style** : \[ RealHTMLStyle \]<br />
 
-* **MVideoPlayer**<br />
+* **[MVideoPlayer](MVideoPlayer)**<br />
 	Supports YouTube and Vimeo links (creates iframe instead of video)<br />
 	* **filename** : string<br />
 	* **wh** : [Transform](Transform)\<WidthHeight\><br />
 	* **style** : \[ [MVideoPlayerStyle](MVideoPlayerStyle) \]<br />
 
-* **MFilter**<br />
+* **[MFilter](MFilter)**<br />
 	* **filters** : \[ Filters \]<br />
 	* **m** : [Material](Material)<br />
 
-* **MBottomNav**<br />
+* **[MBottomNav](MBottomNav)**<br />
 	Bottom Navigation<br />
 	[Material Guidelines | Bottom Navigation](https://www.google.com/design/spec/components/bottom-navigation.html)<br />
 	* **actions** : \[ MBottomNavAction \]<br />
@@ -664,18 +665,18 @@
 	* **selected** : DynamicBehaviour\<int\><br />
 	* **expander** : DynamicBehaviour\<bool\><br />
 
-* **MDragDrop**<br />
+* **[MDragDrop](MDragDrop)**<br />
 	3px by default<br />
 	Draggable and DropSpot in one<br />
 	* **id** : [Transform](Transform)\<int\><br />
 	* **content** : [Material](Material)<br />
 	* **style** : \[ [MDragDropStyle](MDragDropStyle) \]<br />
 
-* **MTransformTAcc**<br />
+* **[MTransformTAcc](MTransformTAcc)**<br />
 	Helpers for implementing custom elements<br />
 	* **fn** : (**tropic2acc** : (**mat** : [Material](Material), **parentInfo** : TParentInfo, **sheet** : Stylesheet, **metricsOnly** : bool) -> TAcc, **parentInfo** : TParentInfo, **sheet** : Stylesheet, **metricsOnly** : bool) -> TAcc<br />
 
-* **MStepper**<br />
+* **[MStepper](MStepper)**<br />
 	A wizard-like stepper<br />
 	[Material Guidelines | Steppers](https://www.google.com/design/spec/components/steppers.html#)<br />
 	* **steps** : \[ MStep \]<br />
@@ -683,19 +684,19 @@
 	* **type** : [MStepperType](MStepperType)<br />
 	* **style** : \[ [MStepperStyle](MStepperStyle) \]<br />
 
-* **MCarousel**<br />
+* **[MCarousel](MCarousel)**<br />
 	Carousel<br />
 	* **contents** : \[ MCarouselContent \]<br />
 	* **activeIdx** : DynamicBehaviour\<int\><br />
 	* **style** : \[ [MCarouselStyle](MCarouselStyle) \]<br />
 
-* **MFrame**<br />
+* **[MFrame](MFrame)**<br />
 	* **margin** : double<br />
 	* **radius** : double<br />
 	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
 	* **box** : [Material](Material)<br />
 
-* **MRawButton**<br />
+* **[MRawButton](MRawButton)**<br />
 	Use MComponent instead of MRawButton<br />
 	MRawButton is left here for backward compatibility<br />
 	* **normal** : [Material](Material)<br />
@@ -706,112 +707,112 @@
 	* **style** : \[ TButtonStyle \]<br />
 	* **state** : \[ [MRawButtonState](MRawButtonState) \]<br />
 
-* **MDynamicParagraph**<br />
+* **[MDynamicParagraph](MDynamicParagraph)**<br />
 	MParagraphDynamic has unlimited width and behaves like filler. You can restrict width by MWidth style.<br />
 	* **text** : [Transform](Transform)\<string\><br />
 	* **style** : \[ [MParagraphStyle](MParagraphStyle) \]<br />
 
-* **MTextInput**<br />
+* **[MTextInput](MTextInput)**<br />
 	Be sure to make the width a multiple of 8<br />
 	If width < 0, takes all available width<br />
 	* **content** : DynamicBehaviour\<string\><br />
 	* **style** : \[ [MTextInputStyle](MTextInputStyle) \]<br />
 	* **state** : \[ [MTextInputState](MTextInputState) \]<br />
 
-* **MSmallEditDialog**<br />
+* **[MSmallEditDialog](MSmallEditDialog)**<br />
 	[Material Guidelines | Data Table Interactions](https://material.io/guidelines/components/data-tables.html#data-tables-interaction)<br />
 	Text input with edit popup. Intended for usage inside MDataTable.<br />
 	* **content** : DynamicBehaviour\<string\><br />
 	* **style** : \[ [MTextInputStyle](MTextInputStyle) \]<br />
 	* **state** : \[ [MTextInputState](MTextInputState) \]<br />
 
-* **MDynamicDataTable**<br />
+* **[MDynamicDataTable](MDynamicDataTable)**<br />
 	* **columns** : \[ MColumnDynamic \]<br />
 	* **rows** : [Transform](Transform)\<\[\[ [Material](Material) \]\]\><br />
 	* **style** : \[ [MDataTableStyle](MDataTableStyle) \]<br />
 
-* **MAutoComplete**<br />
+* **[MAutoComplete](MAutoComplete)**<br />
 	[Material Guidelines | Auto Complete Text Field](https://www.google.com/design/spec/components/text-fields.html#text-fields-auto-complete-text-field)<br />
 	* **content** : DynamicBehaviour\<string\><br />
 	* **dictionaries** : \[ string \]<br />
 	* **style** : \[ [MAutoCompleteStyle](MAutoCompleteStyle) \]<br />
 	* **state** : \[ [MTextInputState](MTextInputState) \]<br />
 
-* **MTweak**<br />
+* **[MTweak](MTweak)**<br />
 	* **style** : \[ [TTweakStyle](TTweakStyle) \]<br />
 	* **content** : [Material](Material)<br />
 	* **size** : [Material](Material)<br />
 
-* **MMouseDownAround**<br />
+* **[MMouseDownAround](MMouseDownAround)**<br />
 	* **point** : Maybe\<DynamicBehaviour\<Point\>\><br />
 	* **down** : DynamicBehaviour\<bool\><br />
 	* **hover** : DynamicBehaviour\<bool\><br />
 	* **onClick** : () -> void<br />
 	* **m** : [Material](Material)<br />
 
-* **MClickable**<br />
+* **[MClickable](MClickable)**<br />
 	Click helpers<br />
 	Sends down events to lower z-order elements.<br />
 	* **m** : [Material](Material)<br />
 	* **onClick** : () -> void<br />
 
-* **MComponent**<br />
+* **[MComponent](MComponent)**<br />
 	* **state** : \[ [MButtonState](MButtonState) \]<br />
 	* **fn** : (**focus** : MFocus) -> [Material](Material)<br />
 
-* **MReorderGrids**<br />
+* **[MReorderGrids](MReorderGrids)**<br />
 	* **items** : \[\[ MReorderItem \]\]<br />
 	* **order** : DynamicBehaviour\<\[\[ int \]\]\><br />
 	* **style** : \[\[ [MReorderGridStyle](MReorderGridStyle) \]\]<br />
 	* **fn** : (\[ [Material](Material) \]) -> [Material](Material)<br />
 
-* **MReorderGrid**<br />
+* **[MReorderGrid](MReorderGrid)**<br />
 	Drop spot is always above the hovered line. Intended for using into MList to prevent "gluing" of lines<br />
 	* **items** : \[ MReorderItem \]<br />
 	* **order** : DynamicBehaviour\<\[ int \]\><br />
 	* **style** : \[ [MReorderGridStyle](MReorderGridStyle) \]<br />
 
-* **MDynamicGroup2**<br />
+* **[MDynamicGroup2](MDynamicGroup2)**<br />
 	* **stackChanges** : DynamicBehaviour\<\[ [MGroupChange](MGroupChange) \]\><br />
 	* **currentStack** : ref \[ [Material](Material) \]<br />
 	* **combiner** : [TCombiner](TCombiner)<br />
 
-* **MInspect**<br />
+* **[MInspect](MInspect)**<br />
 	Inspects metrics of m. See MAttach* helpers into material_gui also.<br />
 	* **inspectors** : \[ [TInspector](TInspector) \]<br />
 	* **m** : [Material](Material)<br />
 
-* **MBackdrop**<br />
+* **[MBackdrop](MBackdrop)**<br />
 	* **header** : [Material](Material)<br />
 	* **content** : [Material](Material)<br />
 	* **style** : \[ [MBackdropStyle](MBackdropStyle) \]<br />
 
 * **[Tropic](Tropic)**<br />
 	Tropic types<br />
-	* **TPositionScale**<br />
+	* **[TPositionScale](TPositionScale)**<br />
 		* **positionScale** : DynamicBehaviour\<PositionScale\><br />
 		* **t** : [Tropic](Tropic)<br />
 
-	* **TEmpty**<br />
+	* **[TEmpty](TEmpty)**<br />
 		Practically exact copies of Form<br />
 
-	* **TText**<br />
+	* **[TText](TText)**<br />
 		* **text** : string<br />
 		* **style** : \[ [TCharacterStyle](TCharacterStyle) \]<br />
 
-	* **TParagraph**<br />
+	* **[TParagraph](TParagraph)**<br />
 		* **text** : [Transform](Transform)\<string\><br />
 		* **style** : \[ [TParagraphStyle](TParagraphStyle) \]<br />
 
-	* **TGraphics**<br />
+	* **[TGraphics](TGraphics)**<br />
 		* **path** : \[ StaticGraphicOp \]<br />
 		* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
 
-	* **TPicture**<br />
+	* **[TPicture](TPicture)**<br />
 		* **url** : string<br />
 		* **style** : \[ [TPictureStyle](TPictureStyle) \]<br />
 
-	* **TRealHTML**<br />
+	* **[TRealHTML](TRealHTML)**<br />
 		Keep aspect ratio while scaling to TPictureSize<br />
 		TODO: Consider to restructure these:<br />
 		TCamera(filename : string, parameters : [RecordParameter], listeners: [RecordStreamEvent], controls: [RecordControl]);<br />
@@ -820,12 +821,12 @@
 		* **wh** : [Transform](Transform)\<WidthHeight\><br />
 		* **style** : \[ RealHTMLStyle \]<br />
 
-	* **TVideo**<br />
+	* **[TVideo](TVideo)**<br />
 		* **filename** : string<br />
 		* **wh** : DynamicBehaviour\<WidthHeight\><br />
 		* **style** : \[ [FVideoStyle](FVideoStyle) \]<br />
 
-	* **TBorder**<br />
+	* **[TBorder](TBorder)**<br />
 		Recursive Forms, modelled after Form with small adjustments<br />
 		* **left** : double<br />
 		* **top** : double<br />
@@ -833,54 +834,54 @@
 		* **bottom** : double<br />
 		* **form** : [Tropic](Tropic)<br />
 
-	* **TTranslate**<br />
+	* **[TTranslate](TTranslate)**<br />
 		* **point** : [Transform](Transform)\<Point\><br />
 		* **form** : [Tropic](Tropic)<br />
 
-	* **TScale**<br />
+	* **[TScale](TScale)**<br />
 		* **factor** : [Transform](Transform)\<Factor\><br />
 		* **form** : [Tropic](Tropic)<br />
 
-	* **TRotate**<br />
+	* **[TRotate](TRotate)**<br />
 		* **degree** : [Transform](Transform)\<double\><br />
 		* **form** : [Tropic](Tropic)<br />
 
-	* **TAlpha**<br />
+	* **[TAlpha](TAlpha)**<br />
 		* **alpha** : [Transform](Transform)\<double\><br />
 		* **form** : [Tropic](Tropic)<br />
 
-	* **TVisible**<br />
+	* **[TVisible](TVisible)**<br />
 		The tropic is NOT destroyed/reconstructed when 'visible' becomes false/true for performance, only hidden.<br />
 		See TShow in tropic_gui.flow if you want it to be destroyed and reconstructed.<br />
 		* **visible** : [Transform](Transform)\<bool\><br />
 		* **tropic** : [Tropic](Tropic)<br />
 
-	* **TMask**<br />
+	* **[TMask](TMask)**<br />
 		* **main** : [Tropic](Tropic)<br />
 		* **mask** : [Tropic](Tropic)<br />
 
-	* **TFilter**<br />
+	* **[TFilter](TFilter)**<br />
 		* **filters** : \[ Filters \]<br />
 		* **form** : [Tropic](Tropic)<br />
 
-	* **TCursor**<br />
+	* **[TCursor](TCursor)**<br />
 		* **kind** : CursorShape2<br />
 		* **form** : [Tropic](Tropic)<br />
 
-	* **TCrop**<br />
+	* **[TCrop](TCrop)**<br />
 		* **topleft** : [Transform](Transform)\<Point\><br />
 		* **widthHeight** : [Transform](Transform)\<WidthHeight\><br />
 		* **form** : [Tropic](Tropic)<br />
 
-	* **TAccess**<br />
+	* **[TAccess](TAccess)**<br />
 		* **properties** : \[ [FAccessProperty](FAccessProperty) \]<br />
 		* **form** : [Tropic](Tropic)<br />
 
-	* **TInteractive**<br />
+	* **[TInteractive](TInteractive)**<br />
 		* **interactivity** : \[ [TInteractivity](TInteractivity) \]<br />
 		* **form** : [Tropic](Tropic)<br />
 
-	* **TBaselineOffset**<br />
+	* **[TBaselineOffset](TBaselineOffset)**<br />
 		TODO: Introduce more events here<br />
 		MouseWheel, FineGrainMouseWheel - join these to one<br />
 		PinchGesture - We have some wrappers for these gestures to make them more robust. See ui/gestures.flow<br />
@@ -889,43 +890,43 @@
 		* **offset** : [Transform](Transform)\<double\><br />
 		* **tropic** : [Tropic](Tropic)<br />
 
-	* **TFullWindow**<br />
+	* **[TFullWindow](TFullWindow)**<br />
 		Provides a way to get a Tropic as full window<br />
 		You cannot start with fullscreen on<br />
 		* **fullwindow** : DynamicBehaviour\<bool\><br />
 		* **tropic** : [Tropic](Tropic)<br />
 
-	* **TForm**<br />
+	* **[TForm](TForm)**<br />
 		An escape hatch to include a Form in Tropic, which gets 0 available. The size is defined by Form.<br />
 		* **form** : Form<br />
 
-	* **TFormIn**<br />
+	* **[TFormIn](TFormIn)**<br />
 		An escape hatch to include a Form in Tropic. Will get available as defined by the box. Size is defined by the box.<br />
 		* **form** : Form<br />
 		* **box** : [Tropic](Tropic)<br />
 
-	* **TFormAvailable**<br />
+	* **[TFormAvailable](TFormAvailable)**<br />
 		An escape hatch to include a Form in Tropic. Will get available as defined by the box. Size is defined by the form.<br />
 		* **form** : Form<br />
 		* **box** : [Tropic](Tropic)<br />
 
-	* **TFForm**<br />
+	* **[TFForm](TFForm)**<br />
 		* **fform** : [FForm](FForm)<br />
 		* **metrics** : TFormMetrics<br />
 
-	* **TSFForm**<br />
+	* **[TSFForm](TSFForm)**<br />
 		* **fform** : SFForm<br />
 		* **metrics** : TFormMetrics<br />
 
-	* **TMutable**<br />
+	* **[TMutable](TMutable)**<br />
 		* **tropic** : [Transform](Transform)\<[Tropic](Tropic)\><br />
 
-	* **TIf**<br />
+	* **[TIf](TIf)**<br />
 		* **condition** : [Transform](Transform)\<bool\><br />
 		* **then** : [Tropic](Tropic)<br />
 		* **elset** : [Tropic](Tropic)<br />
 
-	* **TCase**<br />
+	* **[TCase](TCase)**<br />
 		Picks the best case based on how much space is available.<br />
 		The sizes define the ideal size range for the correspond case.<br />
 		The length of the sizes has to match the cases.<br />
@@ -937,66 +938,66 @@
 		* **sizes** : \[ [Tropic](Tropic) \]<br />
 		* **cases** : \[ [Tropic](Tropic) \]<br />
 
-	* **TConstruct**<br />
+	* **[TConstruct](TConstruct)**<br />
 		* **constructors** : \[ () -> () -> void \]<br />
 		* **tropic** : [Tropic](Tropic)<br />
 
-	* **TCreate2**<br />
+	* **[TCreate2](TCreate2)**<br />
 		* **current** : ref [Tropic](Tropic)<br />
 		* **fn** : () -> [Tropic](Tropic)<br />
 
-	* **TDispose**<br />
+	* **[TDispose](TDispose)**<br />
 		* **disposers** : \[ () -> void \]<br />
 		* **tropic** : [Tropic](Tropic)<br />
 
-	* **TGroup2**<br />
+	* **[TGroup2](TGroup2)**<br />
 		Place boxes on top of each other at the top, left corner<br />
 		* **box1** : [Tropic](Tropic)<br />
 		* **box2** : [Tropic](Tropic)<br />
 
-	* **TCols2**<br />
+	* **[TCols2](TCols2)**<br />
 		Place boxes next to each other such that they are top aligned<br />
 		* **box1** : [Tropic](Tropic)<br />
 		* **box2** : [Tropic](Tropic)<br />
 
-	* **TBaselineCols2**<br />
+	* **[TBaselineCols2](TBaselineCols2)**<br />
 		Place boxes next to each other, aligning their baselines<br />
 		* **box1** : [Tropic](Tropic)<br />
 		* **baseline** : [Tropic](Tropic)<br />
 
-	* **TLines2**<br />
+	* **[TLines2](TLines2)**<br />
 		Place boxes on top of each others such that they are left aligned<br />
 		* **box1** : [Tropic](Tropic)<br />
 		* **box2** : [Tropic](Tropic)<br />
 
-	* **TBaselineLines2**<br />
+	* **[TBaselineLines2](TBaselineLines2)**<br />
 		Place boxes on top of each others such that they are left aligned and keeps baseline of the first box<br />
 		* **box1** : [Tropic](Tropic)<br />
 		* **box2** : [Tropic](Tropic)<br />
 
-	* **TAvailable**<br />
+	* **[TAvailable](TAvailable)**<br />
 		Define how much space fillers have to work with in this box. If the box is physically larger than maxsize, the box will win.<br />
 		* **content** : [Tropic](Tropic)<br />
 		* **maxsize** : [Tropic](Tropic)<br />
 
-	* **TTweak**<br />
+	* **[TTweak](TTweak)**<br />
 		Powerful manipulation with resizing, cropping, alignment.<br />
 		Pass TEmpty to size if you want to align content to its metrics (useful for content snapping without any other form).<br />
 		* **style** : \[ [TTweakStyle](TTweakStyle) \]<br />
 		* **content** : [Tropic](Tropic)<br />
 		* **size** : [Tropic](Tropic)<br />
 
-	* **TZoomFill**<br />
+	* **[TZoomFill](TZoomFill)**<br />
 		Do not use directly - this part is handled by trender.<br />
 		* **box** : [Tropic](Tropic)<br />
 
-	* **TFillX**<br />
+	* **[TFillX](TFillX)**<br />
 		Grow maximally in the width<br />
 
-	* **TFillY**<br />
+	* **[TFillY](TFillY)**<br />
 		Grow maximally in the height<br />
 
-	* **TRounded**<br />
+	* **[TRounded](TRounded)**<br />
 		A rounded rectangle that is as big as the size metrics<br />
 		* **nw** : double<br />
 		* **ne** : double<br />
@@ -1005,7 +1006,7 @@
 		* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
 		* **size** : [Tropic](Tropic)<br />
 
-	* **TScrollable**<br />
+	* **[TScrollable](TScrollable)**<br />
 		If content is smaller than maxbox, the content size wins. The content gets the fill size from maxbox<br />
 		[--Explain--] Could we remove this, as we already have tscroll.flow? Or probably just mark this as DEPRECATED or something like that<br />
 		* **content** : [Tropic](Tropic)<br />
@@ -1013,107 +1014,107 @@
 		* **style** : ScrollableStyle<br />
 		* **state** : \[ [TScrollableState](TScrollableState) \]<br />
 
-	* **TAttach**<br />
+	* **[TAttach](TAttach)**<br />
 		Given a ghost, that defines resizing behaviour, construct a tropic with access to the metrics of the ghost.<br />
 		The size is given by the maximum of the ghost and the result.<br />
 		* **ghost** : [Tropic](Tropic)<br />
 		* **fn** : (TFormMetrics) -> [Tropic](Tropic)<br />
 
-	* **TSize**<br />
+	* **[TSize](TSize)**<br />
 		Overrides the size<br />
 		* **size** : [Tropic](Tropic)<br />
 		* **form** : [Tropic](Tropic)<br />
 
-	* **TSizeOf**<br />
+	* **[TSizeOf](TSizeOf)**<br />
 		Retrieves size of trpoic<br />
 		* **content** : [Tropic](Tropic)<br />
 
-	* **TCropSize**<br />
+	* **[TCropSize](TCropSize)**<br />
 		Like Crop, except it only crops the size, and not any position<br />
 		* **size** : [Tropic](Tropic)<br />
 		* **form** : [Tropic](Tropic)<br />
 
-	* **TShift**<br />
+	* **[TShift](TShift)**<br />
 		Moves a tropic the distance, so that the size of the distance is placed at 0,0 in the form.<br />
 		The size comes from the form. Size is taken from form as is.<br />
 		* **form** : [Tropic](Tropic)<br />
 		* **distance** : [Tropic](Tropic)<br />
 
-	* **TMinimumGroup2**<br />
+	* **[TMinimumGroup2](TMinimumGroup2)**<br />
 		The smallest of two tropics<br />
 		* **t1** : [Tropic](Tropic)<br />
 		* **t2** : [Tropic](Tropic)<br />
 
-	* **TSubtractGroup2**<br />
+	* **[TSubtractGroup2](TSubtractGroup2)**<br />
 		Size is t1 - t2<br />
 		* **t1** : [Tropic](Tropic)<br />
 		* **t2** : [Tropic](Tropic)<br />
 
-	* **TDebug**<br />
+	* **[TDebug](TDebug)**<br />
 		Debug a tropic - size is the given color, minimum size is blue rectangle, maximum size is green rectangle<br />
 		how much space do we get from the parent - red<br />
 		* **color** : int<br />
 		* **b** : [Tropic](Tropic)<br />
 
-	* **TLet**<br />
+	* **[TLet](TLet)**<br />
 		Define a named value in the given scope. This can be used with TDisplay and TGhost.<br />
 		Notice TGhost only works if the named thing is displayed.<br />
 		* **name** : string<br />
 		* **value** : [Tropic](Tropic)<br />
 		* **scope** : [Tropic](Tropic)<br />
 
-	* **TLetAvailable**<br />
+	* **[TLetAvailable](TLetAvailable)**<br />
 		Works the same as TLet, only takes available as its value.<br />
 		* **name** : string<br />
 		* **scope** : [Tropic](Tropic)<br />
 
-	* **TNamespace**<br />
+	* **[TNamespace](TNamespace)**<br />
 		Use clean namespace. Inner TLet names won't override any outer TLet and vice versa.<br />
 		Inner TDisplay, TGhost, TGhostMin won't see any outer TLet and vice versa.<br />
 		* **tropic** : [Tropic](Tropic)<br />
 
-	* **TDisplay**<br />
+	* **[TDisplay](TDisplay)**<br />
 		Displays the named value as defined by TLet.<br />
 		* **name** : string<br />
 
-	* **TGhost**<br />
+	* **[TGhost](TGhost)**<br />
 		Constructs an empty box with the same metrics as the named value. Notice this only works if the named value is TDisplayed<br />
 		* **name** : string<br />
 
-	* **TGhostMin**<br />
+	* **[TGhostMin](TGhostMin)**<br />
 		Constructs an empty box with the same minimum metrics as the named value. Notice this only works if the named value is TDisplayed<br />
 		* **name** : string<br />
 
-	* **TTag**<br />
+	* **[TTag](TTag)**<br />
 		Tag this Tropic so that we can find the position with trenderManager later<br />
 		* **tag** : int<br />
 		* **t** : [Tropic](Tropic)<br />
 
-	* **TTag2**<br />
+	* **[TTag2](TTag2)**<br />
 		* **setfn** : (**fn** : () -> TransformMatrix) -> void<br />
 		* **t** : [Tropic](Tropic)<br />
 
-	* **TInspect**<br />
+	* **[TInspect](TInspect)**<br />
 		Inspects metrics of t. See TAttach* helpers into tropic_gui also.<br />
 		* **inspectors** : \[ [TInspector](TInspector) \]<br />
 		* **t** : [Tropic](Tropic)<br />
 
-	* **TOverride**<br />
+	* **[TOverride](TOverride)**<br />
 		Overrides metrics of t.<br />
 		* **overriders** : \[ [TOverrider](TOverrider) \]<br />
 		* **t** : [Tropic](Tropic)<br />
 
-	* **TCssBlock**<br />
+	* **[TCssBlock](TCssBlock)**<br />
 		* **style** : \[ [TCssStyle](TCssStyle) \]<br />
 		* **tropic** : [Tropic](Tropic)<br />
 
-	* **TNative**<br />
+	* **[TNative](TNative)**<br />
 		* **fn** : (**maxX** : [Transform](Transform)\<double\>, **maxY** : [Transform](Transform)\<double\>) -> TAcc<br />
 
-	* **TransformTAcc**<br />
+	* **[TransformTAcc](TransformTAcc)**<br />
 		* **fn** : (**tropic2acc** : (**t** : [Tropic](Tropic), **parentInfo** : TParentInfo, **sheet** : Stylesheet, **metricsOnly** : bool) -> TAcc, **parentInfo** : TParentInfo, **sheet** : Stylesheet, **metricsOnly** : bool) -> TAcc<br />
 
-	* **TDynamicGroup2**<br />
+	* **[TDynamicGroup2](TDynamicGroup2)**<br />
 		* **stackChanges** : DynamicBehaviour\<\[ [TGroupChange](TGroupChange) \]\><br />
 		* **currentStack** : ref \[ [Tropic](Tropic) \]<br />
 		* **combiner** : [TCombiner](TCombiner)<br />
