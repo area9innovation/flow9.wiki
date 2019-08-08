@@ -1,7 +1,6 @@
 ## Flow Wiki<br />
 
-### **MCols** <br />
+### **MCols**<br />
 
-
-* **m** : \[[Material](Material)\]<br />
+* **m** : \[ [Material](Material) \]<br />
 

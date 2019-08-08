@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **MSeparator** <br />
+### **MSeparator**<br />
 
 1dp separator<br />
-
 * **horizontal** : bool<br />
 

@@ -3,203 +3,144 @@
 ### **Tropic**<br />
 
 Tropic types<br />
+* **[TPositionScale](TPositionScale)**<br />
+	* **positionScale** : DynamicBehaviour\<PositionScale\><br />
+	* **t** : [Tropic](Tropic)<br />
 
-* **TPositionScale**<br />
-
-	* **positionScale** - DynamicBehaviour\<PositionScale\> <br />
-	* **t** - [Tropic](Tropic) <br />
-
-
-* **TEmpty**<br />
+* **[TEmpty](TEmpty)**<br />
 	Practically exact copies of Form<br />
 
+* **[TText](TText)**<br />
+	* **text** : string<br />
+	* **style** : \[ [TCharacterStyle](TCharacterStyle) \]<br />
 
+* **[TParagraph](TParagraph)**<br />
+	* **text** : [Transform](Transform)\<string\><br />
+	* **style** : \[ [TParagraphStyle](TParagraphStyle) \]<br />
 
-* **TText**<br />
+* **[TGraphics](TGraphics)**<br />
+	* **path** : \[ StaticGraphicOp \]<br />
+	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
 
-	* **text** - string <br />
-	* **style** - \[[TCharacterStyle](TCharacterStyle)\] <br />
+* **[TPicture](TPicture)**<br />
+	* **url** : string<br />
+	* **style** : \[ [TPictureStyle](TPictureStyle) \]<br />
 
-
-* **TParagraph**<br />
-
-	* **text** - [Transform](Transform)\<string\> <br />
-	* **style** - \[[TParagraphStyle](TParagraphStyle)\] <br />
-
-
-* **TGraphics**<br />
-
-	* **path** - \[StaticGraphicOp\] <br />
-	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
-
-
-* **TPicture**<br />
-
-	* **url** - string <br />
-	* **style** - \[[TPictureStyle](TPictureStyle)\] <br />
-
-
-* **TRealHTML**<br />
+* **[TRealHTML](TRealHTML)**<br />
 	Keep aspect ratio while scaling to TPictureSize<br />
 	TODO: Consider to restructure these:<br />
 	TCamera(filename : string, parameters : [RecordParameter], listeners: [RecordStreamEvent], controls: [RecordControl]);<br />
 	TVideo(filename : string, parameters : [VideoParameter], listeners: [VideoStreamEvent], controls: [VideoControl]);<br />
+	* **url** : string<br />
+	* **wh** : [Transform](Transform)\<WidthHeight\><br />
+	* **style** : \[ RealHTMLStyle \]<br />
 
-	* **url** - string <br />
-	* **wh** - [Transform](Transform)\<WidthHeight\> <br />
-	* **style** - \[RealHTMLStyle\] <br />
+* **[TVideo](TVideo)**<br />
+	* **filename** : string<br />
+	* **wh** : DynamicBehaviour\<WidthHeight\><br />
+	* **style** : \[ [FVideoStyle](FVideoStyle) \]<br />
 
-
-* **TVideo**<br />
-
-	* **filename** - string <br />
-	* **wh** - DynamicBehaviour\<WidthHeight\> <br />
-	* **style** - \[[FVideoStyle](FVideoStyle)\] <br />
-
-
-* **TBorder**<br />
+* **[TBorder](TBorder)**<br />
 	Recursive Forms, modelled after Form with small adjustments<br />
+	* **left** : double<br />
+	* **top** : double<br />
+	* **right** : double<br />
+	* **bottom** : double<br />
+	* **form** : [Tropic](Tropic)<br />
 
-	* **left** - double <br />
-	* **top** - double <br />
-	* **right** - double <br />
-	* **bottom** - double <br />
-	* **form** - [Tropic](Tropic) <br />
+* **[TTranslate](TTranslate)**<br />
+	* **point** : [Transform](Transform)\<Point\><br />
+	* **form** : [Tropic](Tropic)<br />
 
+* **[TScale](TScale)**<br />
+	* **factor** : [Transform](Transform)\<Factor\><br />
+	* **form** : [Tropic](Tropic)<br />
 
-* **TTranslate**<br />
+* **[TRotate](TRotate)**<br />
+	* **degree** : [Transform](Transform)\<double\><br />
+	* **form** : [Tropic](Tropic)<br />
 
-	* **point** - [Transform](Transform)\<Point\> <br />
-	* **form** - [Tropic](Tropic) <br />
+* **[TAlpha](TAlpha)**<br />
+	* **alpha** : [Transform](Transform)\<double\><br />
+	* **form** : [Tropic](Tropic)<br />
 
-
-* **TScale**<br />
-
-	* **factor** - [Transform](Transform)\<Factor\> <br />
-	* **form** - [Tropic](Tropic) <br />
-
-
-* **TRotate**<br />
-
-	* **degree** - [Transform](Transform)\<double\> <br />
-	* **form** - [Tropic](Tropic) <br />
-
-
-* **TAlpha**<br />
-
-	* **alpha** - [Transform](Transform)\<double\> <br />
-	* **form** - [Tropic](Tropic) <br />
-
-
-* **TVisible**<br />
+* **[TVisible](TVisible)**<br />
 	The tropic is NOT destroyed/reconstructed when 'visible' becomes false/true for performance, only hidden.<br />
 	See TShow in tropic_gui.flow if you want it to be destroyed and reconstructed.<br />
+	* **visible** : [Transform](Transform)\<bool\><br />
+	* **tropic** : [Tropic](Tropic)<br />
 
-	* **visible** - [Transform](Transform)\<bool\> <br />
-	* **tropic** - [Tropic](Tropic) <br />
+* **[TMask](TMask)**<br />
+	* **main** : [Tropic](Tropic)<br />
+	* **mask** : [Tropic](Tropic)<br />
 
+* **[TFilter](TFilter)**<br />
+	* **filters** : \[ Filters \]<br />
+	* **form** : [Tropic](Tropic)<br />
 
-* **TMask**<br />
+* **[TCursor](TCursor)**<br />
+	* **kind** : CursorShape2<br />
+	* **form** : [Tropic](Tropic)<br />
 
-	* **main** - [Tropic](Tropic) <br />
-	* **mask** - [Tropic](Tropic) <br />
+* **[TCrop](TCrop)**<br />
+	* **topleft** : [Transform](Transform)\<Point\><br />
+	* **widthHeight** : [Transform](Transform)\<WidthHeight\><br />
+	* **form** : [Tropic](Tropic)<br />
 
+* **[TAccess](TAccess)**<br />
+	* **properties** : \[ [FAccessProperty](FAccessProperty) \]<br />
+	* **form** : [Tropic](Tropic)<br />
 
-* **TFilter**<br />
+* **[TInteractive](TInteractive)**<br />
+	* **interactivity** : \[ [TInteractivity](TInteractivity) \]<br />
+	* **form** : [Tropic](Tropic)<br />
 
-	* **filters** - \[Filters\] <br />
-	* **form** - [Tropic](Tropic) <br />
-
-
-* **TCursor**<br />
-
-	* **kind** - CursorShape2 <br />
-	* **form** - [Tropic](Tropic) <br />
-
-
-* **TCrop**<br />
-
-	* **topleft** - [Transform](Transform)\<Point\> <br />
-	* **widthHeight** - [Transform](Transform)\<WidthHeight\> <br />
-	* **form** - [Tropic](Tropic) <br />
-
-
-* **TAccess**<br />
-
-	* **properties** - \[[FAccessProperty](FAccessProperty)\] <br />
-	* **form** - [Tropic](Tropic) <br />
-
-
-* **TInteractive**<br />
-
-	* **interactivity** - \[[TInteractivity](TInteractivity)\] <br />
-	* **form** - [Tropic](Tropic) <br />
-
-
-* **TBaselineOffset**<br />
+* **[TBaselineOffset](TBaselineOffset)**<br />
 	TODO: Introduce more events here<br />
 	MouseWheel, FineGrainMouseWheel - join these to one<br />
 	PinchGesture - We have some wrappers for these gestures to make them more robust. See ui/gestures.flow<br />
 	SwipeGesture,<br />
 	Add the offset to the baseline<br />
+	* **offset** : [Transform](Transform)\<double\><br />
+	* **tropic** : [Tropic](Tropic)<br />
 
-	* **offset** - [Transform](Transform)\<double\> <br />
-	* **tropic** - [Tropic](Tropic) <br />
-
-
-* **TFullWindow**<br />
+* **[TFullWindow](TFullWindow)**<br />
 	Provides a way to get a Tropic as full window<br />
 	You cannot start with fullscreen on<br />
+	* **fullwindow** : DynamicBehaviour\<bool\><br />
+	* **tropic** : [Tropic](Tropic)<br />
 
-	* **fullwindow** - DynamicBehaviour\<bool\> <br />
-	* **tropic** - [Tropic](Tropic) <br />
-
-
-* **TForm**<br />
+* **[TForm](TForm)**<br />
 	An escape hatch to include a Form in Tropic, which gets 0 available. The size is defined by Form.<br />
+	* **form** : Form<br />
 
-	* **form** - Form <br />
-
-
-* **TFormIn**<br />
+* **[TFormIn](TFormIn)**<br />
 	An escape hatch to include a Form in Tropic. Will get available as defined by the box. Size is defined by the box.<br />
+	* **form** : Form<br />
+	* **box** : [Tropic](Tropic)<br />
 
-	* **form** - Form <br />
-	* **box** - [Tropic](Tropic) <br />
-
-
-* **TFormAvailable**<br />
+* **[TFormAvailable](TFormAvailable)**<br />
 	An escape hatch to include a Form in Tropic. Will get available as defined by the box. Size is defined by the form.<br />
+	* **form** : Form<br />
+	* **box** : [Tropic](Tropic)<br />
 
-	* **form** - Form <br />
-	* **box** - [Tropic](Tropic) <br />
+* **[TFForm](TFForm)**<br />
+	* **fform** : [FForm](FForm)<br />
+	* **metrics** : TFormMetrics<br />
 
+* **[TSFForm](TSFForm)**<br />
+	* **fform** : SFForm<br />
+	* **metrics** : TFormMetrics<br />
 
-* **TFForm**<br />
+* **[TMutable](TMutable)**<br />
+	* **tropic** : [Transform](Transform)\<[Tropic](Tropic)\><br />
 
-	* **fform** - [FForm](FForm) <br />
-	* **metrics** - TFormMetrics <br />
+* **[TIf](TIf)**<br />
+	* **condition** : [Transform](Transform)\<bool\><br />
+	* **then** : [Tropic](Tropic)<br />
+	* **elset** : [Tropic](Tropic)<br />
 
-
-* **TSFForm**<br />
-
-	* **fform** - SFForm <br />
-	* **metrics** - TFormMetrics <br />
-
-
-* **TMutable**<br />
-
-	* **tropic** - [Transform](Transform)\<[Tropic](Tropic)\> <br />
-
-
-* **TIf**<br />
-
-	* **condition** - [Transform](Transform)\<bool\> <br />
-	* **then** - [Tropic](Tropic) <br />
-	* **elset** - [Tropic](Tropic) <br />
-
-
-* **TCase**<br />
+* **[TCase](TCase)**<br />
 	Picks the best case based on how much space is available.<br />
 	The sizes define the ideal size range for the correspond case.<br />
 	The length of the sizes has to match the cases.<br />
@@ -208,263 +149,891 @@ Tropic types<br />
 	and then a bigger one, we can do this to automatically choose the best one based on the<br />
 	available space:<br />
 	TCase( [ TFixed(100.0, 100.), TGroup2(TFixed(100.0, 100.0), TFillXY())], [ small, big ] )<br />
+	* **sizes** : \[ [Tropic](Tropic) \]<br />
+	* **cases** : \[ [Tropic](Tropic) \]<br />
 
-	* **sizes** - \[[Tropic](Tropic)\] <br />
-	* **cases** - \[[Tropic](Tropic)\] <br />
+* **[TConstruct](TConstruct)**<br />
+	* **constructors** : \[ () -> () -> void \]<br />
+	* **tropic** : [Tropic](Tropic)<br />
 
+* **[TCreate2](TCreate2)**<br />
+	* **current** : ref [Tropic](Tropic)<br />
+	* **fn** : () -> [Tropic](Tropic)<br />
 
-* **TConstruct**<br />
+* **[TDispose](TDispose)**<br />
+	* **disposers** : \[ () -> void \]<br />
+	* **tropic** : [Tropic](Tropic)<br />
 
-	* **constructors** - \[() -> () -> void\] <br />
-	* **tropic** - [Tropic](Tropic) <br />
-
-
-* **TCreate2**<br />
-
-	* **current** - ref [Tropic](Tropic) <br />
-	* **fn** - () -> [Tropic](Tropic) <br />
-
-
-* **TDispose**<br />
-
-	* **disposers** - \[() -> void\] <br />
-	* **tropic** - [Tropic](Tropic) <br />
-
-
-* **TGroup2**<br />
+* **[TGroup2](TGroup2)**<br />
 	Place boxes on top of each other at the top, left corner<br />
+	* **box1** : [Tropic](Tropic)<br />
+	* **box2** : [Tropic](Tropic)<br />
 
-	* **box1** - [Tropic](Tropic) <br />
-	* **box2** - [Tropic](Tropic) <br />
-
-
-* **TCols2**<br />
+* **[TCols2](TCols2)**<br />
 	Place boxes next to each other such that they are top aligned<br />
+	* **box1** : [Tropic](Tropic)<br />
+	* **box2** : [Tropic](Tropic)<br />
 
-	* **box1** - [Tropic](Tropic) <br />
-	* **box2** - [Tropic](Tropic) <br />
-
-
-* **TBaselineCols2**<br />
+* **[TBaselineCols2](TBaselineCols2)**<br />
 	Place boxes next to each other, aligning their baselines<br />
+	* **box1** : [Tropic](Tropic)<br />
+	* **baseline** : [Tropic](Tropic)<br />
 
-	* **box1** - [Tropic](Tropic) <br />
-	* **baseline** - [Tropic](Tropic) <br />
-
-
-* **TLines2**<br />
+* **[TLines2](TLines2)**<br />
 	Place boxes on top of each others such that they are left aligned<br />
+	* **box1** : [Tropic](Tropic)<br />
+	* **box2** : [Tropic](Tropic)<br />
 
-	* **box1** - [Tropic](Tropic) <br />
-	* **box2** - [Tropic](Tropic) <br />
-
-
-* **TBaselineLines2**<br />
+* **[TBaselineLines2](TBaselineLines2)**<br />
 	Place boxes on top of each others such that they are left aligned and keeps baseline of the first box<br />
+	* **box1** : [Tropic](Tropic)<br />
+	* **box2** : [Tropic](Tropic)<br />
 
-	* **box1** - [Tropic](Tropic) <br />
-	* **box2** - [Tropic](Tropic) <br />
-
-
-* **TAvailable**<br />
+* **[TAvailable](TAvailable)**<br />
 	Define how much space fillers have to work with in this box. If the box is physically larger than maxsize, the box will win.<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **maxsize** : [Tropic](Tropic)<br />
 
-	* **content** - [Tropic](Tropic) <br />
-	* **maxsize** - [Tropic](Tropic) <br />
-
-
-* **TTweak**<br />
+* **[TTweak](TTweak)**<br />
 	Powerful manipulation with resizing, cropping, alignment.<br />
 	Pass TEmpty to size if you want to align content to its metrics (useful for content snapping without any other form).<br />
+	* **style** : \[ [TTweakStyle](TTweakStyle) \]<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **size** : [Tropic](Tropic)<br />
 
-	* **style** - \[[TTweakStyle](TTweakStyle)\] <br />
-	* **content** - [Tropic](Tropic) <br />
-	* **size** - [Tropic](Tropic) <br />
-
-
-* **TZoomFill**<br />
+* **[TZoomFill](TZoomFill)**<br />
 	Do not use directly - this part is handled by trender.<br />
+	* **box** : [Tropic](Tropic)<br />
 
-	* **box** - [Tropic](Tropic) <br />
-
-
-* **TFillX**<br />
+* **[TFillX](TFillX)**<br />
 	Grow maximally in the width<br />
 
-
-
-* **TFillY**<br />
+* **[TFillY](TFillY)**<br />
 	Grow maximally in the height<br />
 
-
-
-* **TRounded**<br />
+* **[TRounded](TRounded)**<br />
 	A rounded rectangle that is as big as the size metrics<br />
+	* **nw** : double<br />
+	* **ne** : double<br />
+	* **lw** : double<br />
+	* **le** : double<br />
+	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+	* **size** : [Tropic](Tropic)<br />
 
-	* **nw** - double <br />
-	* **ne** - double <br />
-	* **lw** - double <br />
-	* **le** - double <br />
-	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
-	* **size** - [Tropic](Tropic) <br />
-
-
-* **TScrollable**<br />
+* **[TScrollable](TScrollable)**<br />
 	If content is smaller than maxbox, the content size wins. The content gets the fill size from maxbox<br />
 	[--Explain--] Could we remove this, as we already have tscroll.flow? Or probably just mark this as DEPRECATED or something like that<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **maxbox** : [Tropic](Tropic)<br />
+	* **style** : ScrollableStyle<br />
+	* **state** : \[ [TScrollableState](TScrollableState) \]<br />
 
-	* **content** - [Tropic](Tropic) <br />
-	* **maxbox** - [Tropic](Tropic) <br />
-	* **style** - ScrollableStyle <br />
-	* **state** - \[[TScrollableState](TScrollableState)\] <br />
-
-
-* **TAttach**<br />
+* **[TAttach](TAttach)**<br />
 	Given a ghost, that defines resizing behaviour, construct a tropic with access to the metrics of the ghost.<br />
 	The size is given by the maximum of the ghost and the result.<br />
+	* **ghost** : [Tropic](Tropic)<br />
+	* **fn** : (TFormMetrics) -> [Tropic](Tropic)<br />
 
-	* **ghost** - [Tropic](Tropic) <br />
-	* **fn** - (TFormMetrics) -> [Tropic](Tropic) <br />
-
-
-* **TSize**<br />
+* **[TSize](TSize)**<br />
 	Overrides the size<br />
+	* **size** : [Tropic](Tropic)<br />
+	* **form** : [Tropic](Tropic)<br />
 
-	* **size** - [Tropic](Tropic) <br />
-	* **form** - [Tropic](Tropic) <br />
-
-
-* **TSizeOf**<br />
+* **[TSizeOf](TSizeOf)**<br />
 	Retrieves size of trpoic<br />
+	* **content** : [Tropic](Tropic)<br />
 
-	* **content** - [Tropic](Tropic) <br />
-
-
-* **TCropSize**<br />
+* **[TCropSize](TCropSize)**<br />
 	Like Crop, except it only crops the size, and not any position<br />
+	* **size** : [Tropic](Tropic)<br />
+	* **form** : [Tropic](Tropic)<br />
 
-	* **size** - [Tropic](Tropic) <br />
-	* **form** - [Tropic](Tropic) <br />
-
-
-* **TShift**<br />
+* **[TShift](TShift)**<br />
 	Moves a tropic the distance, so that the size of the distance is placed at 0,0 in the form.<br />
 	The size comes from the form. Size is taken from form as is.<br />
+	* **form** : [Tropic](Tropic)<br />
+	* **distance** : [Tropic](Tropic)<br />
 
-	* **form** - [Tropic](Tropic) <br />
-	* **distance** - [Tropic](Tropic) <br />
-
-
-* **TMinimumGroup2**<br />
+* **[TMinimumGroup2](TMinimumGroup2)**<br />
 	The smallest of two tropics<br />
+	* **t1** : [Tropic](Tropic)<br />
+	* **t2** : [Tropic](Tropic)<br />
 
-	* **t1** - [Tropic](Tropic) <br />
-	* **t2** - [Tropic](Tropic) <br />
-
-
-* **TSubtractGroup2**<br />
+* **[TSubtractGroup2](TSubtractGroup2)**<br />
 	Size is t1 - t2<br />
+	* **t1** : [Tropic](Tropic)<br />
+	* **t2** : [Tropic](Tropic)<br />
 
-	* **t1** - [Tropic](Tropic) <br />
-	* **t2** - [Tropic](Tropic) <br />
-
-
-* **TDebug**<br />
+* **[TDebug](TDebug)**<br />
 	Debug a tropic - size is the given color, minimum size is blue rectangle, maximum size is green rectangle<br />
 	how much space do we get from the parent - red<br />
+	* **color** : int<br />
+	* **b** : [Tropic](Tropic)<br />
 
-	* **color** - int <br />
-	* **b** - [Tropic](Tropic) <br />
-
-
-* **TLet**<br />
+* **[TLet](TLet)**<br />
 	Define a named value in the given scope. This can be used with TDisplay and TGhost.<br />
 	Notice TGhost only works if the named thing is displayed.<br />
+	* **name** : string<br />
+	* **value** : [Tropic](Tropic)<br />
+	* **scope** : [Tropic](Tropic)<br />
 
-	* **name** - string <br />
-	* **value** - [Tropic](Tropic) <br />
-	* **scope** - [Tropic](Tropic) <br />
-
-
-* **TLetAvailable**<br />
+* **[TLetAvailable](TLetAvailable)**<br />
 	Works the same as TLet, only takes available as its value.<br />
+	* **name** : string<br />
+	* **scope** : [Tropic](Tropic)<br />
 
-	* **name** - string <br />
-	* **scope** - [Tropic](Tropic) <br />
-
-
-* **TNamespace**<br />
+* **[TNamespace](TNamespace)**<br />
 	Use clean namespace. Inner TLet names won't override any outer TLet and vice versa.<br />
 	Inner TDisplay, TGhost, TGhostMin won't see any outer TLet and vice versa.<br />
+	* **tropic** : [Tropic](Tropic)<br />
 
-	* **tropic** - [Tropic](Tropic) <br />
-
-
-* **TDisplay**<br />
+* **[TDisplay](TDisplay)**<br />
 	Displays the named value as defined by TLet.<br />
+	* **name** : string<br />
 
-	* **name** - string <br />
-
-
-* **TGhost**<br />
+* **[TGhost](TGhost)**<br />
 	Constructs an empty box with the same metrics as the named value. Notice this only works if the named value is TDisplayed<br />
+	* **name** : string<br />
 
-	* **name** - string <br />
-
-
-* **TGhostMin**<br />
+* **[TGhostMin](TGhostMin)**<br />
 	Constructs an empty box with the same minimum metrics as the named value. Notice this only works if the named value is TDisplayed<br />
+	* **name** : string<br />
 
-	* **name** - string <br />
-
-
-* **TTag**<br />
+* **[TTag](TTag)**<br />
 	Tag this Tropic so that we can find the position with trenderManager later<br />
+	* **tag** : int<br />
+	* **t** : [Tropic](Tropic)<br />
 
-	* **tag** - int <br />
-	* **t** - [Tropic](Tropic) <br />
+* **[TTag2](TTag2)**<br />
+	* **setfn** : (**fn** : () -> TransformMatrix) -> void<br />
+	* **t** : [Tropic](Tropic)<br />
 
-
-* **TTag2**<br />
-
-	* **setfn** - (**fn** - () -> TransformMatrix) -> void <br />
-	* **t** - [Tropic](Tropic) <br />
-
-
-* **TInspect**<br />
+* **[TInspect](TInspect)**<br />
 	Inspects metrics of t. See TAttach* helpers into tropic_gui also.<br />
+	* **inspectors** : \[ [TInspector](TInspector) \]<br />
+	* **t** : [Tropic](Tropic)<br />
 
-	* **inspectors** - \[[TInspector](TInspector)\] <br />
-	* **t** - [Tropic](Tropic) <br />
-
-
-* **TOverride**<br />
+* **[TOverride](TOverride)**<br />
 	Overrides metrics of t.<br />
+	* **overriders** : \[ [TOverrider](TOverrider) \]<br />
+	* **t** : [Tropic](Tropic)<br />
 
-	* **overriders** - \[[TOverrider](TOverrider)\] <br />
-	* **t** - [Tropic](Tropic) <br />
+* **[TCssBlock](TCssBlock)**<br />
+	* **style** : \[ [TCssStyle](TCssStyle) \]<br />
+	* **tropic** : [Tropic](Tropic)<br />
 
+* **[TNative](TNative)**<br />
+	* **fn** : (**maxX** : [Transform](Transform)\<double\>, **maxY** : [Transform](Transform)\<double\>) -> TAcc<br />
 
-* **TCssBlock**<br />
+* **[TransformTAcc](TransformTAcc)**<br />
+	* **fn** : (**tropic2acc** : (**t** : [Tropic](Tropic), **parentInfo** : TParentInfo, **sheet** : Stylesheet, **metricsOnly** : bool) -> TAcc, **parentInfo** : TParentInfo, **sheet** : Stylesheet, **metricsOnly** : bool) -> TAcc<br />
 
-	* **style** - \[[TCssStyle](TCssStyle)\] <br />
-	* **tropic** - [Tropic](Tropic) <br />
+* **[TDynamicGroup2](TDynamicGroup2)**<br />
+	* **stackChanges** : DynamicBehaviour\<\[ [TGroupChange](TGroupChange) \]\><br />
+	* **currentStack** : ref \[ [Tropic](Tropic) \]<br />
+	* **combiner** : [TCombiner](TCombiner)<br />
 
+* **TFixed** -> Tropic<br />
+	A fixed size, empty block<br />
+	* **width** : double<br />
+	* **height** : double<br />
 
-* **TNative**<br />
+* **TBorder4** -> Tropic<br />
+	TBorder with equal borders on all 4 sides<br />
+	* **border** : double<br />
+	* **t** : [Tropic](Tropic)<br />
 
-	* **fn** - (**maxX** - [Transform](Transform)\<double\>, **maxY** - [Transform](Transform)\<double\>) -> TAcc <br />
+* **TSized** -> Tropic<br />
+	A block of given size<br />
+	* **size** : [Transform](Transform)\<WidthHeight\><br />
 
+* **TSizedWidth** -> Tropic<br />
+	A block of given size with constant height or width<br />
+	* **width** : [Transform](Transform)\<double\><br />
+	* **height** : double<br />
 
-* **TransformTAcc**<br />
+* **TSizedHeight** -> Tropic<br />
+	* **width** : double<br />
+	* **height** : [Transform](Transform)\<double\><br />
 
-	* **fn** - (**tropic2acc** - (**t** - [Tropic](Tropic), **parentInfo** - TParentInfo, **sheet** - Stylesheet, **metricsOnly** - bool) -> TAcc, **parentInfo** - TParentInfo, **sheet** - Stylesheet, **metricsOnly** - bool) -> TAcc <br />
+* **TSizedWidthHeight** -> Tropic<br />
+	* **width** : [Transform](Transform)\<double\><br />
+	* **height** : [Transform](Transform)\<double\><br />
 
+* **TAttachBox** -> Tropic<br />
+	Bunch of helpers to inspect sizes. Consider using TInspect also.<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **box** : DynamicBehaviour\<WidthHeight\><br />
 
-* **TDynamicGroup2**<br />
+* **TAttachWidth** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **width** : DynamicBehaviour\<double\><br />
 
-	* **stackChanges** - DynamicBehaviour\<\[[TGroupChange](TGroupChange)\]\> <br />
-	* **currentStack** - ref \[[Tropic](Tropic)\] <br />
-	* **combiner** - [TCombiner](TCombiner) <br />
+* **TAttachHeight** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **height** : DynamicBehaviour\<double\><br />
 
+* **TAttachWidthHeight** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **width** : DynamicBehaviour\<double\><br />
+	* **height** : DynamicBehaviour\<double\><br />
+
+* **TAttachAvailable** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **box** : DynamicBehaviour\<WidthHeight\><br />
+
+* **TAttachAvailableWidth** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **width** : DynamicBehaviour\<double\><br />
+
+* **TAttachAvailableHeight** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **height** : DynamicBehaviour\<double\><br />
+
+* **TAttachAvailableWidthHeight** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **width** : DynamicBehaviour\<double\><br />
+	* **height** : DynamicBehaviour\<double\><br />
+
+* **TAttachBox2** -> Tropic<br />
+	Inspects t, draws content<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **box** : DynamicBehaviour\<WidthHeight\><br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **TAttachWidth2** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **width** : DynamicBehaviour\<double\><br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **TAttachHeight2** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **height** : DynamicBehaviour\<double\><br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **TAttachMinWidth** -> Tropic<br />
+	Special cases to inspect<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **minWidth** : DynamicBehaviour\<double\><br />
+
+* **TAttachBoxThrottle** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **box** : DynamicBehaviour\<WidthHeight\><br />
+	* **maxDelta** : int<br />
+
+* **TAttachHeightTrigger** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **height** : DynamicBehaviour\<double\><br />
+	* **trigger** : [Transform](Transform)\<bool\><br />
+
+* **TThrottleMetrics** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **maxDelta** : int<br />
+
+* **TRectangle** -> Tropic<br />
+	A rectangle that expands to the given size<br />
+	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+	* **size** : [Tropic](Tropic)<br />
+
+* **TCircle** -> Tropic<br />
+	* **radius** : double<br />
+	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+
+* **TGroup** -> Tropic<br />
+	* **c** : \[ [Tropic](Tropic) \]<br />
+
+* **TCols** -> Tropic<br />
+	* **c** : \[ [Tropic](Tropic) \]<br />
+
+* **TBaselineCols** -> Tropic<br />
+	* **c** : \[ [Tropic](Tropic) \]<br />
+
+* **TBaselineLines** -> Tropic<br />
+	* **c** : \[ [Tropic](Tropic) \]<br />
+
+* **TLines** -> Tropic<br />
+	* **c** : \[ [Tropic](Tropic) \]<br />
+
+* **TGrid** -> Tropic<br />
+	* **c** : \[\[ [Tropic](Tropic) \]\]<br />
+
+* **TColsA** -> Tropic<br />
+	Arabic(RTL) versions<br />
+	* **t** : \[ [Tropic](Tropic) \]<br />
+
+* **TCols2A** -> Tropic<br />
+	* **t1** : [Tropic](Tropic)<br />
+	* **t2** : [Tropic](Tropic)<br />
+
+* **TBaselineColsA** -> Tropic<br />
+	* **t** : \[ [Tropic](Tropic) \]<br />
+
+* **TBaselineCols2A** -> Tropic<br />
+	* **t1** : [Tropic](Tropic)<br />
+	* **t2** : [Tropic](Tropic)<br />
+
+* **TLinesA** -> Tropic<br />
+	* **arr** : \[ [Tropic](Tropic) \]<br />
+
+* **TLines2A** -> Tropic<br />
+	* **t1** : [Tropic](Tropic)<br />
+	* **t2** : [Tropic](Tropic)<br />
+
+* **TBaselineLinesA** -> Tropic<br />
+	* **t** : \[ [Tropic](Tropic) \]<br />
+
+* **TBaselineLines2A** -> Tropic<br />
+	* **t1** : [Tropic](Tropic)<br />
+	* **t2** : [Tropic](Tropic)<br />
+
+* **TBorderA** -> Tropic<br />
+	* **start** : double<br />
+	* **top** : double<br />
+	* **end** : double<br />
+	* **bottom** : double<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TPadA** -> Tropic<br />
+	* **x** : double<br />
+	* **y** : double<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TGroupWithoutMetrics** -> Tropic<br />
+	TGroup with zero metrics<br />
+	Useful inside complicated components with lots of layers, metrics of which aren't used<br />
+	* **g** : \[ [Tropic](Tropic) \]<br />
+
+* **TGroup2WithoutMetrics** -> Tropic<br />
+	* **g1** : [Tropic](Tropic)<br />
+	* **g2** : [Tropic](Tropic)<br />
+
+* **TGroupSameMetrics** -> Tropic<br />
+	* **g** : \[ [Tropic](Tropic) \]<br />
+
+* **TGroup2SameMetrics** -> Tropic<br />
+	* **g1** : [Tropic](Tropic)<br />
+	* **g2** : [Tropic](Tropic)<br />
+
+* **TColsXCenter** -> Tropic<br />
+	* **cols** : \[ [Tropic](Tropic) \]<br />
+
+* **TColsYCenter** -> Tropic<br />
+	* **cols** : \[ [Tropic](Tropic) \]<br />
+
+* **TBaselineColsXCenter** -> Tropic<br />
+	* **cols** : \[ [Tropic](Tropic) \]<br />
+
+* **TBaselineColsYCenter** -> Tropic<br />
+	* **cols** : \[ [Tropic](Tropic) \]<br />
+
+* **TColsYCenterA** -> Tropic<br />
+	* **cols** : \[ [Tropic](Tropic) \]<br />
+
+* **TLinesXCenter** -> Tropic<br />
+	* **lines** : \[ [Tropic](Tropic) \]<br />
+
+* **TLinesYCenter** -> Tropic<br />
+	* **lines** : \[ [Tropic](Tropic) \]<br />
+
+* **TBaselineLinesXCenter** -> Tropic<br />
+	* **lines** : \[ [Tropic](Tropic) \]<br />
+
+* **TBaselineLinesYCenter** -> Tropic<br />
+	* **lines** : \[ [Tropic](Tropic) \]<br />
+
+* **TColsSameWidth** -> Tropic<br />
+	Common helpers for creating groups of elements with the same available width or height<br />
+	* **cols** : \[ [Tropic](Tropic) \]<br />
+
+* **TColsSameHeight** -> Tropic<br />
+	* **cols** : \[ [Tropic](Tropic) \]<br />
+
+* **TLinesSameWidth** -> Tropic<br />
+	* **lines** : \[ [Tropic](Tropic) \]<br />
+
+* **TLinesSameHeight** -> Tropic<br />
+	* **lines** : \[ [Tropic](Tropic) \]<br />
+
+* **TPad** -> Tropic<br />
+	Move the box x, y pixels, changing the size<br />
+	* **x** : double<br />
+	* **y** : double<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TFrame** -> Tropic<br />
+	Add a rounded frame behind the given box<br />
+	* **margin** : double<br />
+	* **radius** : double<br />
+	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+	* **box** : [Tropic](Tropic)<br />
+
+* **TFrameT** -> Tropic<br />
+	* **margin** : [Transform](Transform)\<double\><br />
+	* **radius** : [Transform](Transform)\<double\><br />
+	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+	* **box** : [Tropic](Tropic)<br />
+
+* **TFrameCustom** -> Tropic<br />
+	* **l** : double<br />
+	* **tl** : double<br />
+	* **tlRounded** : bool<br />
+	* **t** : double<br />
+	* **tr** : double<br />
+	* **trRounded** : bool<br />
+	* **r** : double<br />
+	* **br** : double<br />
+	* **brRounded** : bool<br />
+	* **b** : double<br />
+	* **bl** : double<br />
+	* **blRounded** : bool<br />
+	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+	* **box** : [Tropic](Tropic)<br />
+
+* **TRoundedFull** -> Tropic<br />
+	Round rectangle corners to maximum possible radius<br />
+	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+	* **size** : [Tropic](Tropic)<br />
+
+* **TRounded4** -> Tropic<br />
+	* **radius** : double<br />
+	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+	* **size** : [Tropic](Tropic)<br />
+
+* **TZoom** -> Tropic<br />
+	Resizes the form to fill the target metrics<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **container** : [Tropic](Tropic)<br />
+	* **keepAspect** : bool<br />
+
+* **TZoomToFill** -> Tropic<br />
+	Resizes the form to fill the target metrics croping borders that don't fit, always keeps aspect ratio.<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **container** : [Tropic](Tropic)<br />
+	* **crop** : bool<br />
+
+* **TZoomOnOverflow** -> Tropic<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **container** : [Tropic](Tropic)<br />
+	* **keepAspect** : bool<br />
+
+* **TCenterX** -> Tropic<br />
+	Horizontal centering<br />
+	* **b** : [Tropic](Tropic)<br />
+
+* **TCenterXIn** -> Tropic<br />
+	Horizontal centering inside the box<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **box** : [Tropic](Tropic)<br />
+
+* **TCenterY** -> Tropic<br />
+	Vertical centering<br />
+	* **b** : [Tropic](Tropic)<br />
+
+* **TCenterYIn** -> Tropic<br />
+	Vertical centering inside the box<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **box** : [Tropic](Tropic)<br />
+
+* **TCenter** -> Tropic<br />
+	Center in both directions<br />
+	* **b** : [Tropic](Tropic)<br />
+
+* **TCenterIn** -> Tropic<br />
+	Center inside the given box<br />
+	* **b** : [Tropic](Tropic)<br />
+	* **frame** : [Tropic](Tropic)<br />
+
+* **TCenterScale** -> Tropic<br />
+	Center and scale with variable fill percentage, use 1.0/3.0 for centering<br />
+	* **tropic** : [Tropic](Tropic)<br />
+	* **xscale** : double<br />
+	* **yscale** : double<br />
+
+* **TMinimumMetrics** -> Tropic<br />
+	Returns tropic with its minimum metrics<br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **TFillXY** -> Tropic<br />
+	Grows in both direction<br />
+
+* **TFillMax** -> Tropic<br />
+	Defines a filler which grows from 0,0 up to the maximum size, without preserving aspect ratio<br />
+	* **maxWidth** : double<br />
+	* **maxHeight** : double<br />
+
+* **TFillMaxWY** -> Tropic<br />
+	* **maxWidth** : double<br />
+
+* **TFillMin** -> Tropic<br />
+	* **minWidth** : double<br />
+	* **minHeight** : double<br />
+
+* **TFillXH** -> Tropic<br />
+	Define a maximum expanding fill, and a given height/width<br />
+	* **height** : double<br />
+
+* **TFillXW** -> Tropic<br />
+	* **minWidth** : double<br />
+
+* **TFillWY** -> Tropic<br />
+	* **width** : double<br />
+
+* **TFillYH** -> Tropic<br />
+	* **minHeight** : double<br />
+
+* **TFillXHT** -> Tropic<br />
+	* **height** : [Transform](Transform)\<double\><br />
+
+* **TFillXWT** -> Tropic<br />
+	* **minWidth** : [Transform](Transform)\<double\><br />
+
+* **TFillWYT** -> Tropic<br />
+	* **width** : [Transform](Transform)\<double\><br />
+
+* **TFillYHT** -> Tropic<br />
+	* **minHeight** : [Transform](Transform)\<double\><br />
+
+* **TFillXYXY** -> Tropic<br />
+	Define an expanding rectangle from minimum size to maximum size, without preserving aspect ratios in between.<br />
+	* **minWidth** : double<br />
+	* **minHeight** : double<br />
+	* **maxWidth** : double<br />
+	* **maxHeight** : double<br />
+
+* **THeight** -> Tropic<br />
+	Crunch the tropic down to just the height. Notice if it has any interactivity, those are still active.<br />
+	* **tropic** : [Tropic](Tropic)<br />
+
+* **TWidth** -> Tropic<br />
+	Crunch the tropic flat to just the width. Notice if it has any interactivity, those are still active.<br />
+	* **tropic** : [Tropic](Tropic)<br />
+
+* **TFixSize** -> Tropic<br />
+	Override the size of this given tropic to the child<br />
+	* **tropic** : [Tropic](Tropic)<br />
+	* **size** : [Tropic](Tropic)<br />
+
+* **TFormWH** -> Tropic<br />
+	Similar to TFormIn, but gets truthful wh available<br />
+	* **form** : Form<br />
+	* **wh** : WidthHeight<br />
+
+* **TIfLazy** -> Tropic<br />
+	A lazy version of TIf. Notice that TIf allows significant optimizations, so normally, that is the<br />
+	right choice.<br />
+	* **value** : [Transform](Transform)\<bool\><br />
+	* **f** : (bool) -> [Tropic](Tropic)<br />
+
+* **TSelect** -> Tropic<br />
+	Normal interface to TSelect<br />
+	* **value** : [Transform](Transform)\<?\><br />
+	* **fn** : (?) -> [Tropic](Tropic)<br />
+
+* **TSelect2** -> Tropic<br />
+	* **v1** : [Transform](Transform)\<?\><br />
+	* **v2** : [Transform](Transform)\<??\><br />
+	* **fn** : (?, ??) -> [Tropic](Tropic)<br />
+
+* **TSelect3** -> Tropic<br />
+	* **v1** : [Transform](Transform)\<?\><br />
+	* **v2** : [Transform](Transform)\<??\><br />
+	* **v3** : [Transform](Transform)\<???\><br />
+	* **fn** : (?, ??, ???) -> [Tropic](Tropic)<br />
+
+* **TSelect4** -> Tropic<br />
+	* **v1** : [Transform](Transform)\<?\><br />
+	* **v2** : [Transform](Transform)\<??\><br />
+	* **v3** : [Transform](Transform)\<???\><br />
+	* **v4** : [Transform](Transform)\<????\><br />
+	* **fn** : (?, ??, ???, ????) -> [Tropic](Tropic)<br />
+
+* **TMutableMaybe** -> Tropic<br />
+	* **v** : [Transform](Transform)\<Maybe\<[Tropic](Tropic)\>\><br />
+
+* **TSelectMaybe** -> Tropic<br />
+	* **v** : [Transform](Transform)\<Maybe\<?\>\><br />
+	* **fn** : (?) -> [Tropic](Tropic)<br />
+
+* **TFSelect** -> Tropic<br />
+	TSelect supporting fusion, which can help with managing disposing<br />
+	* **value** : [Transform](Transform)\<?\><br />
+	* **fn** : [FFn](FFn)\<?, [Tropic](Tropic)\><br />
+
+* **TLetMany** -> Tropic<br />
+	Shorthand to define a bunch of named tropics<br />
+	* **items** : \[ Pair\<string, [Tropic](Tropic)\> \]<br />
+	* **scope** : [Tropic](Tropic)<br />
+
+* **TRotate90** -> Tropic<br />
+	Rotate 90 degrees, including the sizes<br />
+	* **tropic** : [Tropic](Tropic)<br />
+
+* **TRotate90Left** -> Tropic<br />
+	Rotate 90 degrees counter-clockwise, including the sizes<br />
+	* **tropic** : [Tropic](Tropic)<br />
+
+* **TShow** -> Tropic<br />
+	The tropic is actually destroyed/reconstructed when 'show' becomes false/true, in contrast<br />
+	to TVisible. This is an exact alias to the common TIf(show, tropic, TEmpty) construct.<br />
+	See TVisible for an optimized version that only hides the tropic.<br />
+	* **show** : [Transform](Transform)\<bool\><br />
+	* **tropic** : [Tropic](Tropic)<br />
+
+* **TShowLazy** -> Tropic<br />
+	The tropic is destroyed/reconstructed when 'show' becomes false/true but tr fn called only once<br />
+	and only when show becomes true<br />
+	* **show** : [Transform](Transform)\<bool\><br />
+	* **tr** : () -> [Tropic](Tropic)<br />
+
+* **TVisibleLazy** -> Tropic<br />
+	Similar to TShowLazy<br />
+	Constructs tr when show is true and just hides it when show is false<br />
+	If show is false initially tr function isn't called until show is true<br />
+	* **show** : [Transform](Transform)\<bool\><br />
+	* **tr** : () -> [Tropic](Tropic)<br />
+
+* **TCropSizeX** -> Tropic<br />
+	Crops only in X dimension<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **width** : [Tropic](Tropic)<br />
+
+* **TCropSizeY** -> Tropic<br />
+	Crops only in Y dimension<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **height** : [Tropic](Tropic)<br />
+
+* **TScrollableWithBars** -> Tropic<br />
+	TScrollable with extra margins for scroll bars at the right and bottom<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **maxbox** : [Tropic](Tropic)<br />
+	* **style** : ScrollableStyle<br />
+	* **state** : \[ [TScrollableState](TScrollableState) \]<br />
+
+* **TScrollableEdged** -> Tropic<br />
+	Another approach to make scrollable with bars, but now the space for the scrollbars isn't reserved all the time:<br />
+	they appear only when needed. Also, scrollbars drawn by this function are always visible on the screen<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **maxbox** : [Tropic](Tropic)<br />
+	* **style** : ScrollableStyle<br />
+	* **state** : \[ [TScrollableState](TScrollableState) \]<br />
+	* **background** : Maybe\<([Tropic](Tropic)) -> [Tropic](Tropic)\><br />
+	* **foreground** : Maybe\<([Tropic](Tropic)) -> [Tropic](Tropic)\><br />
+
+* **TAcc2Size** -> Tropic<br />
+	Converts TAcc to Tropic with empty form and same size<br />
+	Doesn't dispose TAcc disposers<br />
+	* **acc** : TAcc<br />
+
+* **TCopySize** -> Tropic<br />
+	Copies size of content to copyFn, copyFn result has no effect on overall metrics<br />
+	If above is true result of copyFn is placed on top of content<br />
+	Useful when you need to place TInteractive above or below another one<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **copyFn** : (**size** : [Tropic](Tropic)) -> [Tropic](Tropic)<br />
+	* **above** : bool<br />
+
+* **TCopySize2** -> Tropic<br />
+	Similar to TCopySize, only resulting tropic has metrics of copyFn<br />
+	copyFn has two parameters: size of the content, and content itself<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **copyFn** : (**size** : [Tropic](Tropic), **content** : [Tropic](Tropic)) -> [Tropic](Tropic)<br />
+
+* **TBaseline** -> Tropic<br />
+	Set tropic baseline from top of it<br />
+	* **baseline** : [Transform](Transform)\<double\><br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **TFullScreen** -> Tropic<br />
+	Display form in fullscreen<br />
+	Similar to TFullWindow<br />
+	* **fs** : DynamicBehaviour\<bool\><br />
+	* **tr** : [Tropic](Tropic)<br />
+
+* **TLongTouch** -> Tropic<br />
+	Handling long tapping<br />
+	* **duration** : int<br />
+	* **fn** : () -> void<br />
+	* **handle** : bool<br />
+	* **tropic** : [Tropic](Tropic)<br />
+
+* **TransformTAcc2** -> Tropic<br />
+	Simplified version of TransformTAcc<br />
+	* **fn** : (([Tropic](Tropic)) -> TAcc) -> TAcc<br />
+
+* **TProportionGrid** -> Tropic<br />
+	without Fill doesn't work in flash<br />
+	with Fill doesn't work on  Windows Phone (text input loses focus on touch up)<br />
+	* **c** : \[\[ Pair\<[Transform](Transform)\<Factor\>, [Tropic](Tropic)\> \]\]<br />
+
+* **TProportionLines** -> Tropic<br />
+	* **c** : \[ Pair\<[Transform](Transform)\<double\>, [Tropic](Tropic)\> \]<br />
+
+* **TProportionCols** -> Tropic<br />
+	* **c** : \[ Pair\<[Transform](Transform)\<double\>, [Tropic](Tropic)\> \]<br />
+
+* **TProportionBaselineCols** -> Tropic<br />
+	* **c** : \[ Pair\<[Transform](Transform)\<double\>, [Tropic](Tropic)\> \]<br />
+
+* **TProportionColsA** -> Tropic<br />
+	* **c** : \[ Pair\<[Transform](Transform)\<double\>, [Tropic](Tropic)\> \]<br />
+
+* **TAvailableWidth** -> Tropic<br />
+	Helpers to set available for only width or only height<br />
+	* **tr** : [Tropic](Tropic)<br />
+	* **available** : [Transform](Transform)\<double\><br />
+
+* **TAvailableHeight** -> Tropic<br />
+	* **tr** : [Tropic](Tropic)<br />
+	* **available** : [Transform](Transform)\<double\><br />
+
+* **TAvailableWidthHeight** -> Tropic<br />
+	* **tr** : [Tropic](Tropic)<br />
+	* **availableW** : [Transform](Transform)\<double\><br />
+	* **availableH** : [Transform](Transform)\<double\><br />
+
+* **TAlignStart** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignEnd** -> Tropic<br />
+	Align left if LTR, align right if RTL<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignLeft** -> Tropic<br />
+	Align right if LTR, align left if RTL<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignTop** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignRight** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignBottom** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignTopLeft** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignTopCenter** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignTopRight** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignCenterRight** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignBottomRight** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignBottomCenter** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignBottomLeft** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignCenterLeft** -> Tropic<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TBorderT** -> Tropic<br />
+	Dynamic version of TBorder<br />
+	* **left** : [Transform](Transform)\<double\><br />
+	* **top** : [Transform](Transform)\<double\><br />
+	* **right** : [Transform](Transform)\<double\><br />
+	* **bottom** : [Transform](Transform)\<double\><br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TDecorator** -> Tropic<br />
+	* **tr** : [Tropic](Tropic)<br />
+	* **decorators** : \[ Pair\<[Transform](Transform)\<bool\>, ([Transform](Transform)\<WidthHeight\>) -> [Tropic](Tropic)\> \]<br />
+	* **above** : bool<br />
+
+* **TDynamicText** -> Tropic<br />
+	Helper for dynamic text<br />
+	* **text** : [Transform](Transform)\<string\><br />
+	* **style** : \[ [TParagraphStyle](TParagraphStyle) \]<br />
+
+* **TDebugMetrics** -> Tropic<br />
+	TDebug that shows metrics on top of the tropic<br />
+	* **c** : int<br />
+	* **tr** : [Tropic](Tropic)<br />
+
+* **TDebugPositionScale** -> Tropic<br />
+	* **c** : int<br />
+	* **tr** : [Tropic](Tropic)<br />
+
+* **TDebugViewBounds** -> Tropic<br />
+	* **c** : int<br />
+	* **tr** : [Tropic](Tropic)<br />
+
+* **TDebugConstruct** -> Tropic<br />
+	* **tag** : string<br />
+	* **tr** : [Tropic](Tropic)<br />
+
+* **TIfFits** -> Tropic<br />
+	Hide tropic if available size is less than tropic metrics<br />
+	* **tr** : [Tropic](Tropic)<br />
+
+* **TEvenGrid** -> Tropic<br />
+	* **content** : \[\[ [Tropic](Tropic) \]\]<br />
+
+* **TConstructRenderable** -> Tropic<br />
+	* **constructors** : \[ () -> () -> void \]<br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **wh2Tropic** -> Tropic<br />
+	* **wh** : WidthHeight<br />
+
+* **TZoomMax** -> Tropic<br />
+	Zoom tropic if its metrics are bigger than maxWH<br />
+	* **tr** : [Tropic](Tropic)<br />
+	* **maxWH** : [Transform](Transform)\<WidthHeight\><br />
+
+* **TZoomMaxWidth** -> Tropic<br />
+	Zoom tropic if its width is bigger than maxWidth<br />
+	* **tr** : [Tropic](Tropic)<br />
+	* **maxWidth** : [Transform](Transform)\<double\><br />
+
+* **TZoomMaxHeight** -> Tropic<br />
+	Zoom tropic if its height is bigger than maxHeight<br />
+	* **tr** : [Tropic](Tropic)<br />
+	* **maxHeight** : [Transform](Transform)\<double\><br />
+
+* **disableMouseWheelBelow** -> Tropic<br />
+	Helpers to make Tropic not transparent for events<br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **disableInteractivesBelow** -> Tropic<br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **TCheckeredRectangle** -> Tropic<br />
+	Helpers to make checkered graphics<br />
+	* **style1** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+	* **style2** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **TCheckeredRounded** -> Tropic<br />
+	* **nw** : double<br />
+	* **ne** : double<br />
+	* **lw** : double<br />
+	* **le** : double<br />
+	* **style1** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+	* **style2** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **TMouseWheelInteractive** -> Tropic<br />
+	* **manager** : TManager<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **deltaX** : (double) -> bool<br />
+	* **deltaY** : (double) -> bool<br />
+
+* **T3DStage** -> Tropic<br />
+	* **scene** : F3DObject<br />
+	* **camera** : F3DObject<br />
+	* **size** : [Tropic](Tropic)<br />
+	* **style** : \[ F3DStageStyle \]<br />
+
+* **THTMLStage** -> Tropic<br />
+	* **wh** : [Transform](Transform)\<WidthHeight\><br />
+	* **constructor** : (**stage** : native) -> () -> void<br />
 

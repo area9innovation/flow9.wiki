@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **TText** <br />
-
+### **TText**<br />
 
 * **text** : string<br />
-* **style** : \[[TCharacterStyle](TCharacterStyle)\]<br />
+* **style** : \[ [TCharacterStyle](TCharacterStyle) \]<br />
 

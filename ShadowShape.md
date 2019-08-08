@@ -2,22 +2,13 @@
 
 ### **ShadowShape**<br />
 
-
 * **RoundShape**<br />
 
-
-
 * **TropicShape**<br />
-
-	* **t** - [Tropic](Tropic) <br />
-
+	* **t** : [Tropic](Tropic)<br />
 
 * **RectangleShape**<br />
-
-	* **component** - string <br />
-
+	* **component** : string<br />
 
 * **BottomRectangleShape**<br />
-
-
 

@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **FAccess** <br />
+### **FAccess**<br />
 
-
-* **properties** : \[[FAccessProperty](FAccessProperty)\]<br />
+* **properties** : \[ [FAccessProperty](FAccessProperty) \]<br />
 * **form** : [FForm](FForm)<br />
 

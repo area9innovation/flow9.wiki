@@ -2,19 +2,12 @@
 
 ### **MStepType**<br />
 
-
 * **MEditableStep**<br />
-
-	* **editable** - bool <br />
-
+	* **editable** : bool<br />
 
 * **MClickableStep**<br />
-
-	* **clickable** - [Transform](Transform)\<bool\> <br />
-
+	* **clickable** : [Transform](Transform)\<bool\><br />
 
 * **MOptionalStep**<br />
-
-	* **text** - [Transform](Transform)\<string\> <br />
-
+	* **text** : [Transform](Transform)\<string\><br />
 

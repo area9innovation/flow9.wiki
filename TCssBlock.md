@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **TCssBlock** <br />
+### **TCssBlock**<br />
 
-
-* **style** : \[[TCssStyle](TCssStyle)\]<br />
+* **style** : \[ [TCssStyle](TCssStyle) \]<br />
 * **tropic** : [Tropic](Tropic)<br />
 

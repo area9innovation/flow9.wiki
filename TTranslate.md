@@ -1,7 +1,6 @@
 ## Flow Wiki<br />
 
-### **TTranslate** <br />
-
+### **TTranslate**<br />
 
 * **point** : [Transform](Transform)\<Point\><br />
 * **form** : [Tropic](Tropic)<br />

@@ -2,7 +2,6 @@
 
 ### **FAccessProperty**<br />
 
-
 * **AccessRole**<br />
 
 * **AccessDescription**<br />
@@ -20,33 +19,25 @@
 * **AccessState**<br />
 
 * **FAccessTabindex**<br />
-
-	* **tabindex** - [Transform](Transform)\<int\> <br />
-
+	* **tabindex** : [Transform](Transform)\<int\><br />
 
 * **FAccessEnabled**<br />
-
-	* **enabled** - [Transform](Transform)\<bool\> <br />
-
+	* **enabled** : [Transform](Transform)\<bool\><br />
 
 * **FAccessAttribute**<br />
-
-	* **name** - string <br />
-	* **value** - [Transform](Transform)\<string\> <br />
-
+	* **name** : string<br />
+	* **value** : [Transform](Transform)\<string\><br />
 
 * **FAccessTabOrder**<br />
-
-	* **tabOrder** - [Transform](Transform)\<\[int\]\> <br />
-
+	* **tabOrder** : [Transform](Transform)\<\[ int \]\><br />
 
 * **FAccessZorder**<br />
-
-	* **zOrder** - [Transform](Transform)\<int\> <br />
-
+	* **zOrder** : [Transform](Transform)\<int\><br />
 
 * **FAccessVisible**<br />
+	* **visible** : [Transform](Transform)\<bool\><br />
 
-	* **visible** - [Transform](Transform)\<bool\> <br />
-
+* **FAccessStyle** -> FAccessProperty<br />
+	* **name** : string<br />
+	* **value** : [Transform](Transform)\<string\><br />
 

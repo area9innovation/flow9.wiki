@@ -2,52 +2,37 @@
 
 ### **MIconStyle**<br />
 
-
 * **[MColor](MColor)**<br />
 	https://www.google.com/design/spec/style/color.html#color-color-palette<br />
 	To construct a color, use one of the functions below<br />
-
-	* **color** - [MColorName](MColorName) <br />
-	* **shade** - int <br />
-	* **accent** - bool <br />
-
+	* **color** : [MColorName](MColorName)<br />
+	* **shade** : int<br />
+	* **accent** : bool<br />
 
 * **FillOpacity**<br />
 
 * **MIconSize**<br />
 	Width and height of the icon<br />
 	24px by default<br />
-
-	* **size** - double <br />
-
+	* **size** : double<br />
 
 * **MIconDisabled**<br />
 
-
-
 * **MCircleBackground**<br />
-
-	* **color** - [MColor](MColor) <br />
-	* **size** - double <br />
-
+	* **color** : [MColor](MColor)<br />
+	* **size** : double<br />
 
 * **MElevation**<br />
 	Elevation on focus (8. by default)<br />
-
-	* **elevation** - [Transform](Transform)\<double\> <br />
-
+	* **elevation** : [Transform](Transform)\<double\><br />
 
 * **MIconCounter**<br />
-
-	* **value** - [Transform](Transform)\<int\> <br />
-	* **style** - \[[MIconCounterStyle](MIconCounterStyle)\] <br />
-
+	* **value** : [Transform](Transform)\<int\><br />
+	* **style** : \[ [MIconCounterStyle](MIconCounterStyle) \]<br />
 
 * **FontFamily**<br />
 
 * **MIconicFont**<br />
 	Used to display not yet fully loaded iconic font in the editor<br />
-
-	* **font** - IconicFont <br />
-
+	* **font** : IconicFont<br />
 

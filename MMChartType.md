@@ -2,12 +2,7 @@
 
 ### **MMChartType**<br />
 
-
 * **MBarChart**<br />
 
-
-
 * **MLineChart**<br />
-
-
 

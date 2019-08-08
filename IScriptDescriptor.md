@@ -2,16 +2,11 @@
 
 ### **IScriptDescriptor**<br />
 
-
 * **IScriptBehaviourDescriptor**<br />
-
-	* **component** - IScriptComponentDescriptor <br />
-	* **name** - string <br />
-
+	* **component** : IScriptComponentDescriptor<br />
+	* **name** : string<br />
 
 * **IScriptComponentDescriptor**<br />
-
-	* **name** - string <br />
-	* **id** - List\<[IScriptIdentifier](IScriptIdentifier)\> <br />
-
+	* **name** : string<br />
+	* **id** : List\<[IScriptIdentifier](IScriptIdentifier)\><br />
 

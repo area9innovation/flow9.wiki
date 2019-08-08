@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **TConstruct** <br />
+### **TConstruct**<br />
 
-
-* **constructors** : \[() -> () -> void\]<br />
+* **constructors** : \[ () -> () -> void \]<br />
 * **tropic** : [Tropic](Tropic)<br />
 

@@ -1,10 +1,9 @@
 ## Flow Wiki<br />
 
-### **MDropDownMenu** <br />
+### **MDropDownMenu**<br />
 
 Helper for dropdown like MMenu<br />
-
-* **items** : \[[MDropDownMenuLine](MDropDownMenuLine)\]<br />
+* **items** : \[ [MDropDownMenuLine](MDropDownMenuLine) \]<br />
 * **current** : DynamicBehaviour\<int\><br />
-* **style** : \[[MDropDownMenuStyle](MDropDownMenuStyle)\]<br />
+* **style** : \[ [MDropDownMenuStyle](MDropDownMenuStyle) \]<br />
 

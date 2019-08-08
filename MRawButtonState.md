@@ -2,7 +2,6 @@
 
 ### **MRawButtonState**<br />
 
-
 * **[MButtonState](MButtonState)**<br />
 
 * **TButtonState**<br />

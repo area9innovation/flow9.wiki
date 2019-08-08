@@ -2,20 +2,11 @@
 
 ### **TCombiner**<br />
 
-
 * **TGroupCombiner**<br />
-
-
 
 * **TLinesCombiner**<br />
 
-
-
 * **TColsCombiner**<br />
 
-
-
 * **TColsACombiner**<br />
-
-
 

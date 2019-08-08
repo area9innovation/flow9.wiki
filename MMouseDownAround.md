@@ -1,7 +1,6 @@
 ## Flow Wiki<br />
 
-### **MMouseDownAround** <br />
-
+### **MMouseDownAround**<br />
 
 * **point** : Maybe\<DynamicBehaviour\<Point\>\><br />
 * **down** : DynamicBehaviour\<bool\><br />

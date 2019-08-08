@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **TParagraph** <br />
-
+### **TParagraph**<br />
 
 * **text** : [Transform](Transform)\<string\><br />
-* **style** : \[[TParagraphStyle](TParagraphStyle)\]<br />
+* **style** : \[ [TParagraphStyle](TParagraphStyle) \]<br />
 

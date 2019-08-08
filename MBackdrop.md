@@ -1,9 +1,8 @@
 ## Flow Wiki<br />
 
-### **MBackdrop** <br />
-
+### **MBackdrop**<br />
 
 * **header** : [Material](Material)<br />
 * **content** : [Material](Material)<br />
-* **style** : \[[MBackdropStyle](MBackdropStyle)\]<br />
+* **style** : \[ [MBackdropStyle](MBackdropStyle) \]<br />
 

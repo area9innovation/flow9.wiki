@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **TInteractive** <br />
+### **TInteractive**<br />
 
-
-* **interactivity** : \[[TInteractivity](TInteractivity)\]<br />
+* **interactivity** : \[ [TInteractivity](TInteractivity) \]<br />
 * **form** : [Tropic](Tropic)<br />
 

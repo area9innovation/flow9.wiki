@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **MInteractive** <br />
+### **MInteractive**<br />
 
-
-* **interactivity** : \[[TInteractivity](TInteractivity)\]<br />
+* **interactivity** : \[ [TInteractivity](TInteractivity) \]<br />
 * **form** : [Material](Material)<br />
 

@@ -3,7 +3,6 @@
 ### **MPlayerControl**<br />
 
 [VolumeControl()] by default<br />
-
 * **VolumeControl**<br />
 
 * **FullScreenPlayer**<br />

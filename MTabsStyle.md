@@ -2,142 +2,93 @@
 
 ### **MTabsStyle**<br />
 
-
 * **MFontStyle**<br />
 
 * **MItemsColor**<br />
-
-	* **color** - [MColor](MColor) <br />
-
+	* **color** : [MColor](MColor)<br />
 
 * **MBackgroundStyle**<br />
 	Background style of the popup<br />
-
-	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
-
+	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
 
 * **MTabsBackgroundStyle**<br />
 	Background style of the tabs<br />
-
-	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
-
+	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
 
 * **MTabsContentBackgroundStyle**<br />
 	Background style of the tabs content<br />
-
-	* **style** - \[[TGraphicsStyle](TGraphicsStyle)\] <br />
-
+	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
 
 * **MTabsIndicatorColor**<br />
 	The color of the line under the selected tab<br />
-
-	* **color** - [MColor](MColor) <br />
-
+	* **color** : [MColor](MColor)<br />
 
 * **MTabIndicatorOnTop**<br />
 	Sets tab indicator line above the tab label. By default it is situated below.<br />
 
-
-
 * **MLargeView**<br />
 	For 320dp max width (256dp by default)<br />
-
-
 
 * **[MColor](MColor)**<br />
 	https://www.google.com/design/spec/style/color.html#color-color-palette<br />
 	To construct a color, use one of the functions below<br />
-
-	* **color** - [MColorName](MColorName) <br />
-	* **shade** - int <br />
-	* **accent** - bool <br />
-
+	* **color** : [MColorName](MColorName)<br />
+	* **shade** : int<br />
+	* **accent** : bool<br />
 
 * **FillOpacity**<br />
 
 * **MElevation**<br />
 	Elevation on focus (8. by default)<br />
-
-	* **elevation** - [Transform](Transform)\<double\> <br />
-
+	* **elevation** : [Transform](Transform)\<double\><br />
 
 * **MNoDispose**<br />
-
-
 
 * **MPreRender**<br />
 	Pre render content of the tabs and don't dispose it while switching tabs<br />
 
-
-
 * **MCustomWidth**<br />
-
-	* **minWidth** - double <br />
-	* **maxWidth** - double <br />
-
+	* **minWidth** : double<br />
+	* **maxWidth** : double<br />
 
 * **MShowTooltip**<br />
-
-	* **show** - [Transform](Transform)\<bool\> <br />
-
+	* **show** : [Transform](Transform)\<bool\><br />
 
 * **MTabsPanelButton**<br />
-
-	* **button** - [Material](Material) <br />
-
+	* **button** : [Material](Material)<br />
 
 * **MTabsAddAction**<br />
-
-	* **action** - (int) -> [Material](Material) <br />
-
+	* **action** : (int) -> [Material](Material)<br />
 
 * **MMaxHeight**<br />
-
-	* **height** - double <br />
-
+	* **height** : double<br />
 
 * **MListReorder**<br />
-
-	* **order** - DynamicBehaviour\<\[int\]\> <br />
-	* **enabled** - [Transform](Transform)\<bool\> <br />
-
+	* **order** : DynamicBehaviour\<\[ int \]\><br />
+	* **enabled** : [Transform](Transform)\<bool\><br />
 
 * **MGrabDelay**<br />
-
-	* **delay** - int <br />
-
+	* **delay** : int<br />
 
 * **MNoScroll**<br />
 	Do not add a scroller for the content area<br />
 
-
-
 * **TScrollInspectVisible**<br />
 
 * **MWidth**<br />
-
-	* **width** - double <br />
-
+	* **width** : double<br />
 
 * **MTabsNoDimming**<br />
 	Do not dim tabs without focus<br />
 
-
-
 * **MTabsVerticalSeparators**<br />
-
-	* **width** - double <br />
-	* **color** - [MColor](MColor) <br />
-
+	* **width** : double<br />
+	* **color** : [MColor](MColor)<br />
 
 * **MTabsHorizontalSeparator**<br />
-
-	* **height** - double <br />
-	* **selectedColor** - [MColor](MColor) <br />
-	* **notSelectedColor** - [MColor](MColor) <br />
-
+	* **height** : double<br />
+	* **selectedColor** : [MColor](MColor)<br />
+	* **notSelectedColor** : [MColor](MColor)<br />
 
 * **MTabsIconLeftAlign**<br />
-
-
 

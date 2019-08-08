@@ -2,15 +2,10 @@
 
 ### **MResizableStyle**<br />
 
-
 * **MResizableMinMax**<br />
-
-	* **min** - [Material](Material) <br />
-	* **max** - [Material](Material) <br />
-
+	* **min** : [Material](Material)<br />
+	* **max** : [Material](Material)<br />
 
 * **MResizableOnCreate**<br />
-
-	* **size** - [Material](Material) <br />
-
+	* **size** : [Material](Material)<br />
 

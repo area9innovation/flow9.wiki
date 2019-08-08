@@ -1,12 +1,9 @@
 ## Flow Wiki<br />
 
-### **MCarousel** <br />
+### **MCarousel**<br />
 
-<br />
 Carousel<br />
-<br />
-
-* **contents** : \[MCarouselContent\]<br />
+* **contents** : \[ MCarouselContent \]<br />
 * **activeIdx** : DynamicBehaviour\<int\><br />
-* **style** : \[[MCarouselStyle](MCarouselStyle)\]<br />
+* **style** : \[ [MCarouselStyle](MCarouselStyle) \]<br />
 

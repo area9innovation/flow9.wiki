@@ -2,30 +2,19 @@
 
 ### **MBackdropStyle**<br />
 
-
 * **MBackdropTitle**<br />
-
-	* **title** - [Transform](Transform)\<string\> <br />
-
+	* **title** : [Transform](Transform)\<string\><br />
 
 * **MBackdropSubtitle**<br />
-
-	* **subtitle** - [Transform](Transform)\<string\> <br />
-
+	* **subtitle** : [Transform](Transform)\<string\><br />
 
 * **MBackdropOpened**<br />
-
-	* **opened** - DynamicBehaviour\<bool\> <br />
-
+	* **opened** : DynamicBehaviour\<bool\><br />
 
 * **MBackdropItems**<br />
-
-	* **items** - \[[Material](Material)\] <br />
-
+	* **items** : \[ [Material](Material) \]<br />
 
 * **MBackdropLeftIcon**<br />
-
-	* **opened** - string <br />
-	* **closed** - string <br />
-
+	* **opened** : string<br />
+	* **closed** : string<br />
 

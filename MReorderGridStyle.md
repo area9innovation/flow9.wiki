@@ -2,47 +2,30 @@
 
 ### **MReorderGridStyle**<br />
 
-
 * **TFlexibleGridStyle**<br />
 
 * **MDraggingItem**<br />
-
-	* **item** - DynamicBehaviour\<int\> <br />
-
+	* **item** : DynamicBehaviour\<int\><br />
 
 * **MHoveringItem**<br />
-
-	* **item** - DynamicBehaviour\<int\> <br />
-
+	* **item** : DynamicBehaviour\<int\><br />
 
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
-
-	* **enabled** - [Transform](Transform)\<bool\> <br />
-
+	* **enabled** : [Transform](Transform)\<bool\><br />
 
 * **MGrabDelay**<br />
-
-	* **delay** - int <br />
-
+	* **delay** : int<br />
 
 * **MBorders**<br />
-
-	* **borders** - double <br />
-
+	* **borders** : double<br />
 
 * **MAnimationEnabled**<br />
-
-	* **enabled** - bool <br />
-
+	* **enabled** : bool<br />
 
 * **MReorderDropSpot**<br />
-
-	* **spot** - [Material](Material) <br />
-
+	* **spot** : [Material](Material)<br />
 
 * **MReorderCustomDraggingOrder**<br />
 	Custom drop spot for items<br />
-
-
 

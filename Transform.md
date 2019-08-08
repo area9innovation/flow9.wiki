@@ -3,18 +3,13 @@
 ### **Transform**<br />
 
 Do not construct FSelect and friends directly - use the functions above instead.<br />
-
 * **ConstBehaviour**<br />
-
-	* **constv** - typevariable ? <br />
-
+	* **constv** : ?<br />
 
 * **DynamicBehaviour**<br />
 	The runtime representation of a behaviour<br />
-
-	* **value** - ref typevariable ? <br />
-	* **subscribers** - DList\<(typevariable ?) -> void\> <br />
-
+	* **value** : ref ?<br />
+	* **subscribers** : DList\<(?) -> void\><br />
 
 * **FSelect**<br />
 
@@ -25,4 +20,309 @@ Do not construct FSelect and friends directly - use the functions above instead.
 * **[Behaviour](Behaviour)**<br />
 
 * **FDisposable**<br />
+
+* **fselect** -> Transform<br />
+	Example: fselect(b, FLift(\bv -> whatever));<br />
+	fselect and friends are distinct.<br />
+	* **b** : [Transform](Transform)\<??\><br />
+	* **fn** : [FFn](FFn)\<??, ?\><br />
+
+* **fselect2** -> Transform<br />
+	* **b1** : [Transform](Transform)\<??\><br />
+	* **b2** : [Transform](Transform)\<???\><br />
+	* **fn** : [FFn2](FFn2)\<??, ???, ?\><br />
+
+* **fselect3** -> Transform<br />
+	* **v1** : [Transform](Transform)\<??\><br />
+	* **v2** : [Transform](Transform)\<???\><br />
+	* **v3** : [Transform](Transform)\<????\><br />
+	* **fn** : (??, ???, ????) -> ?<br />
+
+* **fselect4** -> Transform<br />
+	* **v1** : [Transform](Transform)\<??\><br />
+	* **v2** : [Transform](Transform)\<???\><br />
+	* **v3** : [Transform](Transform)\<????\><br />
+	* **v4** : [Transform](Transform)\<?????\><br />
+	* **fn** : (??, ???, ????, ?????) -> ?<br />
+
+* **fselect5** -> Transform<br />
+	* **v1** : [Transform](Transform)\<??\><br />
+	* **v2** : [Transform](Transform)\<???\><br />
+	* **v3** : [Transform](Transform)\<????\><br />
+	* **v4** : [Transform](Transform)\<?????\><br />
+	* **v5** : [Transform](Transform)\<??????\><br />
+	* **fn** : (??, ???, ????, ?????, ??????) -> ?<br />
+
+* **fselect6** -> Transform<br />
+	* **v1** : [Transform](Transform)\<??\><br />
+	* **v2** : [Transform](Transform)\<???\><br />
+	* **v3** : [Transform](Transform)\<????\><br />
+	* **v4** : [Transform](Transform)\<?????\><br />
+	* **v5** : [Transform](Transform)\<??????\><br />
+	* **v6** : [Transform](Transform)\<???????\><br />
+	* **fn** : (??, ???, ????, ?????, ??????, ???????) -> ?<br />
+
+* **fselect7** -> Transform<br />
+	* **v1** : [Transform](Transform)\<??\><br />
+	* **v2** : [Transform](Transform)\<???\><br />
+	* **v3** : [Transform](Transform)\<????\><br />
+	* **v4** : [Transform](Transform)\<?????\><br />
+	* **v5** : [Transform](Transform)\<??????\><br />
+	* **v6** : [Transform](Transform)\<???????\><br />
+	* **v7** : [Transform](Transform)\<????????\><br />
+	* **fn** : (??, ???, ????, ?????, ??????, ???????, ????????) -> ?<br />
+
+* **fselect8** -> Transform<br />
+	* **v1** : [Transform](Transform)\<??\><br />
+	* **v2** : [Transform](Transform)\<???\><br />
+	* **v3** : [Transform](Transform)\<????\><br />
+	* **v4** : [Transform](Transform)\<?????\><br />
+	* **v5** : [Transform](Transform)\<??????\><br />
+	* **v6** : [Transform](Transform)\<???????\><br />
+	* **v7** : [Transform](Transform)\<????????\><br />
+	* **v8** : [Transform](Transform)\<?????????\><br />
+	* **fn** : (??, ???, ????, ?????, ??????, ???????, ????????, ?????????) -> ?<br />
+
+* **fselect9** -> Transform<br />
+	* **v1** : [Transform](Transform)\<??\><br />
+	* **v2** : [Transform](Transform)\<???\><br />
+	* **v3** : [Transform](Transform)\<????\><br />
+	* **v4** : [Transform](Transform)\<?????\><br />
+	* **v5** : [Transform](Transform)\<??????\><br />
+	* **v6** : [Transform](Transform)\<???????\><br />
+	* **v7** : [Transform](Transform)\<????????\><br />
+	* **v8** : [Transform](Transform)\<?????????\><br />
+	* **v9** : [Transform](Transform)\<??????????\><br />
+	* **fn** : (??, ???, ????, ?????, ??????, ???????, ????????, ?????????, ??????????) -> ?<br />
+
+* **fsubselect** -> Transform<br />
+	* **b** : [Transform](Transform)\<??\><br />
+	* **fn** : [FFn](FFn)\<??, [Transform](Transform)\<?\>\><br />
+
+* **fsubselect2** -> Transform<br />
+	* **b1** : [Transform](Transform)\<??\><br />
+	* **b2** : [Transform](Transform)\<???\><br />
+	* **fn** : (??, ???) -> [Transform](Transform)\<?\><br />
+
+* **fdisposable** -> Transform<br />
+	disp is called after last unsubcription from b Transform<br />
+	* **b** : [Transform](Transform)\<?\><br />
+	* **disp** : () -> void<br />
+
+* **faddition** -> Transform<br />
+	Common functions. Use FLift for other functions<br />
+	* **b1** : [Transform](Transform)\<double\><br />
+	* **b2** : [Transform](Transform)\<double\><br />
+
+* **fsubtract** -> Transform<br />
+	* **b1** : [Transform](Transform)\<double\><br />
+	* **b2** : [Transform](Transform)\<double\><br />
+
+* **fmultiply** -> Transform<br />
+	* **b1** : [Transform](Transform)\<double\><br />
+	* **b2** : [Transform](Transform)\<double\><br />
+
+* **fadditioni** -> Transform<br />
+	* **b1** : [Transform](Transform)\<int\><br />
+	* **b2** : [Transform](Transform)\<int\><br />
+
+* **fsubtracti** -> Transform<br />
+	* **b1** : [Transform](Transform)\<int\><br />
+	* **b2** : [Transform](Transform)\<int\><br />
+
+* **fmultiplyi** -> Transform<br />
+	* **b1** : [Transform](Transform)\<int\><br />
+	* **b2** : [Transform](Transform)\<int\><br />
+
+* **fgreater** -> Transform<br />
+	* **b1** : [Transform](Transform)\<double\><br />
+	* **b2** : [Transform](Transform)\<double\><br />
+
+* **fless** -> Transform<br />
+	* **b1** : [Transform](Transform)\<double\><br />
+	* **b2** : [Transform](Transform)\<double\><br />
+
+* **fgreateri** -> Transform<br />
+	* **b1** : [Transform](Transform)\<int\><br />
+	* **b2** : [Transform](Transform)\<int\><br />
+
+* **flessi** -> Transform<br />
+	* **b1** : [Transform](Transform)\<int\><br />
+	* **b2** : [Transform](Transform)\<int\><br />
+
+* **fdivide** -> Transform<br />
+	If b2 is 0, then the result is 0<br />
+	* **b1** : [Transform](Transform)\<double\><br />
+	* **b2** : [Transform](Transform)\<double\><br />
+
+* **fnegate** -> Transform<br />
+	* **b1** : [Transform](Transform)\<double\><br />
+
+* **fdividei** -> Transform<br />
+	* **b1** : [Transform](Transform)\<int\><br />
+	* **b2** : [Transform](Transform)\<int\><br />
+
+* **fnegatei** -> Transform<br />
+	* **b1** : [Transform](Transform)\<int\><br />
+
+* **fmax** -> Transform<br />
+	* **b1** : [Transform](Transform)\<?\><br />
+	* **b2** : [Transform](Transform)\<?\><br />
+
+* **fmin** -> Transform<br />
+	For bools, this is OR<br />
+	* **b1** : [Transform](Transform)\<?\><br />
+	* **b2** : [Transform](Transform)\<?\><br />
+
+* **fmax3** -> Transform<br />
+	For bools, this is AND<br />
+	* **b1** : [Transform](Transform)\<?\><br />
+	* **b2** : [Transform](Transform)\<?\><br />
+	* **b3** : [Transform](Transform)\<?\><br />
+
+* **fmin3** -> Transform<br />
+	For bools, this is OR<br />
+	* **b1** : [Transform](Transform)\<?\><br />
+	* **b2** : [Transform](Transform)\<?\><br />
+	* **b3** : [Transform](Transform)\<?\><br />
+
+* **fmaxA** -> Transform<br />
+	For bools, this is AND<br />
+	* **v** : \[ [Transform](Transform)\<?\> \]<br />
+	* **def** : ?<br />
+
+* **fminA** -> Transform<br />
+	* **v** : \[ [Transform](Transform)\<?\> \]<br />
+	* **def** : ?<br />
+
+* **farray** -> Transform<br />
+	* **v1** : [Transform](Transform)\<?\><br />
+
+* **fconcat** -> Transform<br />
+	* **v1** : [Transform](Transform)\<\[ ? \]\><br />
+	* **v2** : [Transform](Transform)\<\[ ? \]\><br />
+
+* **farrayPush** -> Transform<br />
+	* **v1** : [Transform](Transform)\<\[ ? \]\><br />
+	* **v2** : [Transform](Transform)\<?\><br />
+
+* **fconcatA** -> Transform<br />
+	* **v** : [Transform](Transform)\<\[\[ ? \]\]\><br />
+
+* **fcontains** -> Transform<br />
+	* **v1** : [Transform](Transform)\<\[ ? \]\><br />
+	* **v2** : [Transform](Transform)\<?\><br />
+
+* **fif** -> Transform<br />
+	* **b1** : [Transform](Transform)\<bool\><br />
+	* **then1** : [Transform](Transform)\<?\><br />
+	* **else1** : [Transform](Transform)\<?\><br />
+
+* **feq** -> Transform<br />
+	* **b** : [Transform](Transform)\<?\><br />
+	* **v** : ?<br />
+
+* **fneq** -> Transform<br />
+	* **a** : [Transform](Transform)\<?\><br />
+	* **v** : ?<br />
+
+* **fnot** -> Transform<br />
+	* **b** : [Transform](Transform)\<bool\><br />
+
+* **fand** -> Transform<br />
+	* **a** : [Transform](Transform)\<bool\><br />
+	* **b** : [Transform](Transform)\<bool\><br />
+
+* **fOr** -> Transform<br />
+	* **a** : [Transform](Transform)\<bool\><br />
+	* **b** : [Transform](Transform)\<bool\><br />
+
+* **fxor** -> Transform<br />
+	* **a** : [Transform](Transform)\<bool\><br />
+	* **b** : [Transform](Transform)\<bool\><br />
+
+* **fpair** -> Transform<br />
+	* **v1** : [Transform](Transform)\<?\><br />
+	* **v2** : [Transform](Transform)\<??\><br />
+
+* **fwidthheight** -> Transform<br />
+	ftriple -> see fusion_utils.flow<br />
+	fquadruple -> see fusion_utils.flow<br />
+	* **wd** : [Transform](Transform)\<double\><br />
+	* **hgt** : [Transform](Transform)\<double\><br />
+
+* **fwh** -> Transform<br />
+	* **wd** : [Transform](Transform)\<double\><br />
+	* **hgt** : [Transform](Transform)\<double\><br />
+
+* **fpoint** -> Transform<br />
+	* **x** : [Transform](Transform)\<double\><br />
+	* **y** : [Transform](Transform)\<double\><br />
+
+* **fpointX** -> Transform<br />
+	* **point** : [Transform](Transform)\<Point\><br />
+
+* **fpointY** -> Transform<br />
+	* **point** : [Transform](Transform)\<Point\><br />
+
+* **ffactor** -> Transform<br />
+	* **x** : [Transform](Transform)\<double\><br />
+	* **y** : [Transform](Transform)\<double\><br />
+
+* **ffactor2** -> Transform<br />
+	* **f** : [Transform](Transform)\<double\><br />
+
+* **ffactorX** -> Transform<br />
+	* **factor** : [Transform](Transform)\<Factor\><br />
+
+* **ffactorY** -> Transform<br />
+	* **factor** : [Transform](Transform)\<Factor\><br />
+
+* **fwidth** -> Transform<br />
+	* **wh** : [Transform](Transform)\<WidthHeight\><br />
+
+* **fheight** -> Transform<br />
+	* **wh** : [Transform](Transform)\<WidthHeight\><br />
+
+* **fmerge** -> Transform<br />
+	* **v** : \[ [Transform](Transform)\<?\> \]<br />
+
+* **fmergeTree** -> Transform<br />
+	* **v** : Tree\<??, [Transform](Transform)\<?\>\><br />
+
+* **fsum** -> Transform<br />
+	* **v** : \[ [Transform](Transform)\<double\> \]<br />
+
+* **fsumi** -> Transform<br />
+	* **v** : \[ [Transform](Transform)\<int\> \]<br />
+
+* **ftransistor** -> Transform<br />
+	* **g** : [Transform](Transform)\<bool\><br />
+	* **v** : [Transform](Transform)\<?\><br />
+
+* **fthrottle** -> Transform<br />
+	* **v** : [Transform](Transform)\<?\><br />
+	* **samplingRate** : int<br />
+
+* **fthrottle2** -> Transform<br />
+	* **v** : [Transform](Transform)\<?\><br />
+	* **maxDelta** : int<br />
+
+* **fthrottleNextFrame** -> Transform<br />
+	* **v** : [Transform](Transform)\<?\><br />
+
+* **fthrottle2NextFrame** -> Transform<br />
+	* **v** : [Transform](Transform)\<?\><br />
+
+* **fselectWithLast** -> Transform<br />
+	* **b** : [Transform](Transform)\<??\><br />
+	* **fn** : [FFn2](FFn2)\<??, ??, ?\><br />
+
+* **fdelay** -> Transform<br />
+	* **v** : [Transform](Transform)\<?\><br />
+	* **ms** : int<br />
+
+* **fstall** -> Transform<br />
+	* **v** : [Transform](Transform)\<?\><br />
+	* **ms** : int<br />
 

@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **FText** <br />
-
+### **FText**<br />
 
 * **text** : [Transform](Transform)\<string\><br />
-* **style** : \[CharacterStyle\]<br />
+* **style** : \[ CharacterStyle \]<br />
 

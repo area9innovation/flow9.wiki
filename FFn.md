@@ -3,57 +3,40 @@
 ### **FFn**<br />
 
 Builtin functions - use the functions above instead<br />
-
 * **FLift**<br />
 	This is for using any other transform function<br />
-
-	* **fn** - (typevariable ?) -> typevariable ?? <br />
-
+	* **fn** : (?) -> ??<br />
 
 * **FCompose**<br />
 	f1 o f2 == f1(f2(x))<br />
-
-	* **f1** - [FFn](FFn)\<flow, typevariable ??\> <br />
-	* **f2** - [FFn](FFn)\<typevariable ?, flow\> <br />
-
+	* **f1** : [FFn](FFn)\<flow, ??\><br />
+	* **f2** : [FFn](FFn)\<?, flow\><br />
 
 * **FIdentity**<br />
 	Trivial function<br />
 
-
-
 * **FNegate**<br />
 
-
-
 * **FAddConst**<br />
-
-	* **c** - double <br />
-
+	* **c** : double<br />
 
 * **FMulConst**<br />
-
-	* **c** - double <br />
-
+	* **c** : double<br />
 
 * **FMaxConst**<br />
-
-	* **c** - typevariable ? <br />
-
+	* **c** : ?<br />
 
 * **FMinConst**<br />
-
-	* **c** - typevariable ? <br />
-
+	* **c** : ?<br />
 
 * **FEqual**<br />
-
-	* **v** - typevariable ? <br />
-
+	* **v** : ?<br />
 
 * **FIf**<br />
+	* **then** : ?<br />
+	* **else_** : ?<br />
 
-	* **then** - typevariable ? <br />
-	* **else_** - typevariable ? <br />
-
+* **fcompose** -> FFn<br />
+	* **f1** : [FFn](FFn)\<flow, ??\><br />
+	* **f2** : [FFn](FFn)\<?, flow\><br />
 

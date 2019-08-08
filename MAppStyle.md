@@ -3,27 +3,20 @@
 ### **MAppStyle**<br />
 
 Bottom sheet, which is normally hidden. Works for mobile only.<br />
-
 * **[MComponentGroupState](MComponentGroupState)**<br />
 
 * **MNoScroll**<br />
 	Do not add a scroller for the content area<br />
 
-
-
 * **MSwipeLeft**<br />
 	gapLength - distance from the left or right of the screen where swipe is enabled<br />
 	enabled - for swipe disabling in some cases (dialog or loading screens for example)<br />
-
-	* **gapLength** - [Transform](Transform)\<double\> <br />
-	* **enabled** - [Transform](Transform)\<bool\> <br />
-
+	* **gapLength** : [Transform](Transform)\<double\><br />
+	* **enabled** : [Transform](Transform)\<bool\><br />
 
 * **MSwipeRight**<br />
-
-	* **gapLength** - [Transform](Transform)\<double\> <br />
-	* **enabled** - [Transform](Transform)\<bool\> <br />
-
+	* **gapLength** : [Transform](Transform)\<double\><br />
+	* **enabled** : [Transform](Transform)\<bool\><br />
 
 * **TScrollInspectVisible**<br />
 
@@ -35,31 +28,21 @@ Bottom sheet, which is normally hidden. Works for mobile only.<br />
 	MWidth - required width to make sidenav persistent (default: 1296.)<br />
 	MPersistent - monitor current sidenav state based on available width<br />
 	It is advised to use default values<br />
-
-	* **style** - \[[MAppStructureFlexibleStyle](MAppStructureFlexibleStyle)\] <br />
-
+	* **style** : \[ [MAppStructureFlexibleStyle](MAppStructureFlexibleStyle) \]<br />
 
 * **MFloatingToolbar**<br />
 	Hides toolbar on scrolling down and shows it on scrolling up. Works only for mobile.<br />
 
-
-
 * **MExtendedAppBar**<br />
 	Extends toolbar by swiping down, when you are on the top of the screen. Default max height is 128.<br />
-
-	* **style** - \[[MExtendedAppBarStyle](MExtendedAppBarStyle)\] <br />
-
+	* **style** : \[ [MExtendedAppBarStyle](MExtendedAppBarStyle) \]<br />
 
 * **MAppWH**<br />
 	Size of the MAppStructure<br />
-
-	* **wh** - DynamicBehaviour\<WidthHeight\> <br />
-
+	* **wh** : DynamicBehaviour\<WidthHeight\><br />
 
 * **MContentMaxWidth**<br />
 	Specify max width of the MContent after which it's scaled up<br />
 	See MZoomMaxWidth for more info<br />
-
-	* **maxWidth** - [Transform](Transform)\<double\> <br />
-
+	* **maxWidth** : [Transform](Transform)\<double\><br />
 

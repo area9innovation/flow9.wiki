@@ -1,9 +1,8 @@
 ## Flow Wiki<br />
 
-### **MTweak** <br />
+### **MTweak**<br />
 
-
-* **style** : \[[TTweakStyle](TTweakStyle)\]<br />
+* **style** : \[ [TTweakStyle](TTweakStyle) \]<br />
 * **content** : [Material](Material)<br />
 * **size** : [Material](Material)<br />
 

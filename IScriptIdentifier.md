@@ -2,19 +2,12 @@
 
 ### **IScriptIdentifier**<br />
 
-
 * **IScriptId**<br />
-
-	* **id** - string <br />
-
+	* **id** : string<br />
 
 * **IScriptFocusTreePosition**<br />
-
-	* **id** - int <br />
-
+	* **id** : int<br />
 
 * **IScriptFormPosition**<br />
-
-	* **id** - int <br />
-
+	* **id** : int<br />
 

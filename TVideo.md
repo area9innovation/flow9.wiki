@@ -1,9 +1,8 @@
 ## Flow Wiki<br />
 
-### **TVideo** <br />
-
+### **TVideo**<br />
 
 * **filename** : string<br />
 * **wh** : DynamicBehaviour\<WidthHeight\><br />
-* **style** : \[[FVideoStyle](FVideoStyle)\]<br />
+* **style** : \[ [FVideoStyle](FVideoStyle) \]<br />
 

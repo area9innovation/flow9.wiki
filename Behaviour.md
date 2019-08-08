@@ -2,16 +2,15 @@
 
 ### **Behaviour**<br />
 
-
 * **ConstBehaviour**<br />
-
-	* **constv** - typevariable ? <br />
-
+	* **constv** : ?<br />
 
 * **DynamicBehaviour**<br />
 	The runtime representation of a behaviour<br />
+	* **value** : ref ?<br />
+	* **subscribers** : DList\<(?) -> void\><br />
 
-	* **value** - ref typevariable ? <br />
-	* **subscribers** - DList\<(typevariable ?) -> void\> <br />
+* **getCurrentSubscribersCountBehaviour** -> Behaviour<br />
 
+* **getCurrentNextCountBehaviour** -> Behaviour<br />
 

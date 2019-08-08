@@ -1,7 +1,6 @@
 ## Flow Wiki<br />
 
-### **MDropSpot2** <br />
-
+### **MDropSpot2**<br />
 
 * **onHover** : DynamicBehaviour\<int\><br />
 * **onDrop** : DynamicBehaviour\<int\><br />

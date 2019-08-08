@@ -2,11 +2,8 @@
 
 ### **MAudioPlayerStyle**<br />
 
-
 * **[MVideoPlayerStyle](MVideoPlayerStyle)**<br />
 
 * **MWidth**<br />
-
-	* **width** - double <br />
-
+	* **width** : double<br />
 

@@ -1,7 +1,6 @@
 ## Flow Wiki<br />
 
-### **MBorder** <br />
-
+### **MBorder**<br />
 
 * **left** : double<br />
 * **top** : double<br />

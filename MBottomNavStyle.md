@@ -2,7 +2,6 @@
 
 ### **MBottomNavStyle**<br />
 
-
 * **Fill**<br />
 
 * **FillOpacity**<br />
@@ -15,15 +14,9 @@
 	Fill, FillOpacity, Blur - for background<br />
 	Can expand and hide with TScrollInspectVisible<br />
 
-
-
 * **MActiveIconColor**<br />
-
-	* **color** - [MColor](MColor) <br />
-
+	* **color** : [MColor](MColor)<br />
 
 * **MInactiveIconColor**<br />
-
-	* **color** - [MColor](MColor) <br />
-
+	* **color** : [MColor](MColor)<br />
 

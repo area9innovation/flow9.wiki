@@ -2,7 +2,6 @@
 
 ### **TCharacterStyle**<br />
 
-
 * **CharacterStyle**<br />
 
 * **[TCssStyle](TCssStyle)**<br />

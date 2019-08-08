@@ -1,7 +1,6 @@
 ## Flow Wiki<br />
 
-### **MSeparatorSize** <br />
-
+### **MSeparatorSize**<br />
 
 * **horizontal** : bool<br />
 * **minSize** : double<br />

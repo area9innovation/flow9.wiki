@@ -4,69 +4,48 @@
 
 MColor - background color<br />
 FillOpacity - background opacity<br />
-
 * **MBackgroundImage**<br />
 	Background image of card or block<br />
-
-	* **image** - string <br />
-	* **light** - bool <br />
-
+	* **image** : string<br />
+	* **light** : bool<br />
 
 * **MElevation**<br />
 	Elevation on focus (8. by default)<br />
-
-	* **elevation** - [Transform](Transform)\<double\> <br />
-
+	* **elevation** : [Transform](Transform)\<double\><br />
 
 * **[MColor](MColor)**<br />
 	https://www.google.com/design/spec/style/color.html#color-color-palette<br />
 	To construct a color, use one of the functions below<br />
-
-	* **color** - [MColorName](MColorName) <br />
-	* **shade** - int <br />
-	* **accent** - bool <br />
-
+	* **color** : [MColorName](MColorName)<br />
+	* **shade** : int<br />
+	* **accent** : bool<br />
 
 * **FillOpacity**<br />
 
 * **MCardWidth**<br />
 	Width of the card or block<br />
-
-	* **width** - double <br />
-
+	* **width** : double<br />
 
 * **MCardHeight**<br />
 	Height of the card or block<br />
-
-	* **height** - double <br />
-
+	* **height** : double<br />
 
 * **MCardAlignBottom**<br />
 	Force align to bottom inside block<br />
 
-
-
 * **MMoreMenu**<br />
 	Three dot menu at top right corner (see. MMenu for structure)<br />
-
-	* **items** - \[[MMenuLine](MMenuLine)\] <br />
-	* **state** - \[[MMenuStyle](MMenuStyle)\] <br />
-
+	* **items** : \[ [MMenuLine](MMenuLine) \]<br />
+	* **state** : \[ [MMenuStyle](MMenuStyle) \]<br />
 
 * **MCardTextColor**<br />
 	Force specific text color<br />
-
-	* **color** - [MColor](MColor) <br />
-
+	* **color** : [MColor](MColor)<br />
 
 * **MContentBorders**<br />
 	Enable or disable borders (applies to block inside too)<br />
-
-	* **borders** - bool <br />
-
+	* **borders** : bool<br />
 
 * **MCardNoOuterBorders**<br />
 	Disable outer borders (works only for card itself not blocks)<br />
-
-
 

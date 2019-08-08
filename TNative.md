@@ -1,7 +1,6 @@
 ## Flow Wiki<br />
 
-### **TNative** <br />
+### **TNative**<br />
 
-
-* **fn** : (**maxX** - [Transform](Transform)\<double\>, **maxY** - [Transform](Transform)\<double\>) -> TAcc<br />
+* **fn** : (**maxX** : [Transform](Transform)\<double\>, **maxY** : [Transform](Transform)\<double\>) -> TAcc<br />
 

@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **MDispose** <br />
+### **MDispose**<br />
 
-
-* **disposers** : \[() -> void\]<br />
+* **disposers** : \[ () -> void \]<br />
 * **m** : [Material](Material)<br />
 

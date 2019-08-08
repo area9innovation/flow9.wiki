@@ -1,7 +1,6 @@
 ## Flow Wiki<br />
 
-### **MGetFocusGroup** <br />
-
+### **MGetFocusGroup**<br />
 
 * **fn** : (MFocusGroup) -> [Material](Material)<br />
 

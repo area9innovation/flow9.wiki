@@ -2,7 +2,6 @@
 
 ### **TGraphicsStyle**<br />
 
-
 * **GraphicsStyle**<br />
 
 * **[TCssStyle](TCssStyle)**<br />

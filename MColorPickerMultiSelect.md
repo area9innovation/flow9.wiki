@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **MColorPickerMultiSelect** <br />
-
+### **MColorPickerMultiSelect**<br />
 
 * **colors** : DynamicBehaviour\<Set\<[MColor](MColor)\>\><br />
-* **style** : \[[MColorPickerMultiSelectStyle](MColorPickerMultiSelectStyle)\]<br />
+* **style** : \[ [MColorPickerMultiSelectStyle](MColorPickerMultiSelectStyle) \]<br />
 

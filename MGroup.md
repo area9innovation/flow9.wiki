@@ -1,7 +1,6 @@
 ## Flow Wiki<br />
 
-### **MGroup** <br />
+### **MGroup**<br />
 
-
-* **m** : \[[Material](Material)\]<br />
+* **m** : \[ [Material](Material) \]<br />
 

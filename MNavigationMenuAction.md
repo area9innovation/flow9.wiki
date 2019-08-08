@@ -2,33 +2,22 @@
 
 ### **MNavigationMenuAction**<br />
 
-
 * **MNavigationMenu**<br />
-
-	* **title** - string <br />
-	* **action** - \[[MNavigationMenuAction](MNavigationMenuAction)\] <br />
-
+	* **title** : string<br />
+	* **action** : \[ [MNavigationMenuAction](MNavigationMenuAction) \]<br />
 
 * **MNavigationMenuCustom**<br />
-
-	* **m** - [Material](Material) <br />
-	* **action** - \[[MNavigationMenuAction](MNavigationMenuAction)\] <br />
-
+	* **m** : [Material](Material)<br />
+	* **action** : \[ [MNavigationMenuAction](MNavigationMenuAction) \]<br />
 
 * **MNavigationAction**<br />
-
-	* **onClick** - () -> void <br />
-
+	* **onClick** : () -> void<br />
 
 * **MNavigationSubmenu**<br />
-
-	* **title** - string <br />
-	* **onClick** - () -> void <br />
-
+	* **title** : string<br />
+	* **onClick** : () -> void<br />
 
 * **MNavigationSubmenuCustom**<br />
-
-	* **m** - [Material](Material) <br />
-	* **onClick** - () -> void <br />
-
+	* **m** : [Material](Material)<br />
+	* **onClick** : () -> void<br />
 

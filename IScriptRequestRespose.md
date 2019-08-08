@@ -2,19 +2,12 @@
 
 ### **IScriptRequestRespose**<br />
 
-
 * **IScriptRequestOk**<br />
-
-	* **data** - string <br />
-
+	* **data** : string<br />
 
 * **IScriptRequestError**<br />
-
-	* **error** - string <br />
-
+	* **error** : string<br />
 
 * **IScriptRequestStatus**<br />
-
-	* **status** - int <br />
-
+	* **status** : int<br />
 

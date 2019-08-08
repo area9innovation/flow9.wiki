@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **MComponentGroupMutable** <br />
-
+### **MComponentGroupMutable**<br />
 
 * **content** : [Transform](Transform)\<[Material](Material)\><br />
-* **state** : \[[MComponentGroupState](MComponentGroupState)\]<br />
+* **state** : \[ [MComponentGroupState](MComponentGroupState) \]<br />
 

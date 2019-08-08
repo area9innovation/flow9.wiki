@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **MNavigation** <br />
+### **MNavigation**<br />
 
-
-* **list** : \[[MNavigationM](MNavigationM)\]<br />
-* **style** : \[[MNavigationStyle](MNavigationStyle)\]<br />
+* **list** : \[ [MNavigationM](MNavigationM) \]<br />
+* **style** : \[ [MNavigationStyle](MNavigationStyle) \]<br />
 

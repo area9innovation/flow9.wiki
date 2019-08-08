@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **TDispose** <br />
+### **TDispose**<br />
 
-
-* **disposers** : \[() -> void\]<br />
+* **disposers** : \[ () -> void \]<br />
 * **tropic** : [Tropic](Tropic)<br />
 

@@ -2,48 +2,34 @@
 
 ### **MGridListCellStyle**<br />
 
-
 * **MGridListHeader**<br />
 	The caption is placed at the top of the cell<br />
-
-
 
 * **MGridListFooter**<br />
 	The caption is placed at the bottom of the cell<br />
 
-
-
 * **MGridListTextColor**<br />
 	Header/footer text color<br />
-
-	* **color** - [MColor](MColor) <br />
-
+	* **color** : [MColor](MColor)<br />
 
 * **MGridListHeaderFooterColor**<br />
 	Header/footer background color<br />
-
-	* **color** - [MColor](MColor) <br />
-
+	* **color** : [MColor](MColor)<br />
 
 * **FillOpacity**<br />
 
 * **[MIconButton](MIconButton)**<br />
+	[[/images/MIconButton.png|MIconButton]]<br />
 	MIconButton by default has borders that are half of its size, to override this use MIconButtonBorder.<br />
-
-	* **name** - string <br />
+	* **name** : string<br />
 		Name of the icon from [Material Icons](https://www.google.com/design/icons/) <br />
-	* **onClick** - () -> void <br />
-	* **style** - \[[MIconButtonStyle](MIconButtonStyle)\] <br />
-	* **state** - \[[MButtonState](MButtonState)\] <br />
-
+	* **onClick** : () -> void<br />
+	* **style** : \[ [MIconButtonStyle](MIconButtonStyle) \]<br />
+	* **state** : \[ [MButtonState](MButtonState) \]<br />
 
 * **MGridListIconRight**<br />
 	Place the secondary action icon at the top/bottom right corner (default)<br />
 
-
-
 * **MGridListIconLeft**<br />
 	Place the secondary action icon at the top/bottom left corner<br />
-
-
 

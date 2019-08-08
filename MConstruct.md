@@ -1,8 +1,7 @@
 ## Flow Wiki<br />
 
-### **MConstruct** <br />
+### **MConstruct**<br />
 
-
-* **constructors** : \[() -> () -> void\]<br />
+* **constructors** : \[ () -> () -> void \]<br />
 * **m** : [Material](Material)<br />
 

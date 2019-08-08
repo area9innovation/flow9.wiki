@@ -2,8 +2,5 @@
 
 ### **MDataTableHeaderActionsStyle**<br />
 
-
 * **MReplaceHeader**<br />
-
-
 
