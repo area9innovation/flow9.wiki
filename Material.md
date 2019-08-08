@@ -126,6 +126,19 @@
 	* **state** : \[ [MListState](MListState) \]<br />
 
 * **[MDropDown](MDropDown)**<br />
+	[[/images/MDropDown.png|MDropDown]]<br />
+	```
+	MDropDown(
+		make(0),
+		"nonSpecified",
+		[
+			"First item",
+			"Second item"
+			"Third item"
+		],
+		[]
+	)
+	```
 	The non-specified string is used when the current item is outside the range of items<br />
 	[Material Guidelines | Dropdown Buttons](https://www.google.com/design/spec/components/buttons.html#buttons-dropdown-buttons)<br />
 	* **current** : DynamicBehaviour\<int\><br />
@@ -134,23 +147,56 @@
 	* **style** : \[ [MDropDownStyle](MDropDownStyle) \]<br />
 
 * **[MMultiSelectDropDown](MMultiSelectDropDown)**<br />
+	[[/images/MMultiSelectDropDown.png|MMultiSelectDropDown]]<br />
+	```
+	MMultiSelectDropDown(
+		make([0, 1]),
+		[
+			"First item",
+			"Second item"
+			"Third item"
+		],
+		[]
+	)
+	```
 	* **selected** : DynamicBehaviour\<\[ int \]\><br />
 	* **items** : \[ string \]<br />
 	* **style** : \[ [MMultiSelectDropDownStyle](MMultiSelectDropDownStyle) \]<br />
 
 * **[MDatePicker](MDatePicker)**<br />
+	[[/images/MDatePicker.png|MDatePicker]]<br />
+	```
+	MDatePicker(
+		make(stamp2date(timestamp())),
+		[]
+	)
+	```
 	Time and date picker<br />
 	[Material Guidelines | Date Picker](https://www.google.com/design/spec/components/pickers.html#pickers-date-pickers)<br />
 	* **date** : DynamicBehaviour\<Date\><br />
 	* **style** : \[ [MDatePickerStyle](MDatePickerStyle) \]<br />
 
 * **[MTimePicker](MTimePicker)**<br />
+	[[/images/MTimePicker.png|MTimePicker]]<br />
+	```
+	MTimePicker(
+		make(stamp2time(timestamp())),
+		[]
+	)
+	```
 	[Material Guidelines | Time Picker](https://www.google.com/design/spec/components/pickers.html#pickers-time-pickers)<br />
 	Only handles the time part of the time, on update sets seconds to 0<br />
 	* **time** : DynamicBehaviour\<Time\><br />
 	* **style** : \[ [MTimePickerStyle](MTimePickerStyle) \]<br />
 
 * **[MColorPicker](MColorPicker)**<br />
+	[[/images/MColorPicker.png|MColorPicker]]<br />
+	```
+	MColorPicker(
+		make(MBlue(500)),
+		[]
+	)
+	```
 	* **color** : DynamicBehaviour\<[MColor](MColor)\><br />
 	* **style** : \[ [MColorPickerStyle](MColorPickerStyle) \]<br />
 
