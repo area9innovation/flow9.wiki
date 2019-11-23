@@ -42,3 +42,12 @@
 * **MDropDownIconNearTitle**<br />
 	Intended for MDropDownMenu. Get rid ogf filler between title and icon.<br />
 
+* **MCroppedButton**<br />
+
+* **MLeftDecorations**<br />
+	Place next to item corresponding Material, length of extraItems should be equal length of items.<br />
+	* **extraItems** : \[ [Material](Material) \]<br />
+
+* **MRightDecorations**<br />
+	* **extraItems** : \[ [Material](Material) \]<br />
+

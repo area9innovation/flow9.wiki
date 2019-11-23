@@ -2,7 +2,12 @@
 
 ### **TCharacterStyle**<br />
 
+* **[FTextStyle](FTextStyle)**<br />
 * **CharacterStyle**<br />
+
+	* **FSetDirection**<br />
+		* **rtl** : bool<br />
+
 
 * **[TCssStyle](TCssStyle)**<br />
 	* **TStyle**<br />

@@ -20,3 +20,6 @@
 * **MInactiveIconColor**<br />
 	* **color** : [MColor](MColor)<br />
 
+* **MBottomNavStaticLabelSize**<br />
+	true by default for actions <= 3<br />
+

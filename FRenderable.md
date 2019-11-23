@@ -2,6 +2,7 @@
 
 ### **FRenderable**<br />
 
-* **renderable** : [Transform](Transform)\<bool\><br />
+Tells if clip is inside visible view bounds<br />
+* **renderable** : DynamicBehaviour\<bool\><br />
 * **form** : [FForm](FForm)<br />
 

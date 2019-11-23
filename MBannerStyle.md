@@ -9,4 +9,5 @@
 	Left icon<br />
 	See MShowLeftButton for action button<br />
 	* **icon** : string<br />
+	* **style** : \[ [MIconStyle](MIconStyle) \]<br />
 

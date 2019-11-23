@@ -29,3 +29,6 @@
 	Translate tooltip position<br />
 	* **point** : [Transform](Transform)\<Point\><br />
 
+* **MOpenMenu**<br />
+	* **opened** : DynamicBehaviour\<bool\><br />
+

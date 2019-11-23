@@ -88,6 +88,9 @@ Bottom sheet, which is normally hidden. Works for mobile only.<br />
 		Create new MaterialTheme from the parent's one<br />
 		* **fn** : (MaterialTheme) -> MaterialTheme<br />
 
+	* **MSetRTL**<br />
+		* **rtl** : bool<br />
+
 
 * **MNoScroll**<br />
 	Do not add a scroller for the content area<br />
@@ -129,4 +132,7 @@ Bottom sheet, which is normally hidden. Works for mobile only.<br />
 	Specify max width of the MContent after which it's scaled up<br />
 	See MZoomMaxWidth for more info<br />
 	* **maxWidth** : [Transform](Transform)\<double\><br />
+
+* **MAppBarEnabled**<br />
+	* **enabled** : [Transform](Transform)\<bool\><br />
 

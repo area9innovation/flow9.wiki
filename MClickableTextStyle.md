@@ -46,3 +46,13 @@
 	Elevation on focus (8. by default)<br />
 	* **elevation** : [Transform](Transform)\<double\><br />
 
+* **MLeftIcon**<br />
+	Left icon<br />
+	See MShowLeftButton for action button<br />
+	* **icon** : string<br />
+	* **style** : \[ [MIconStyle](MIconStyle) \]<br />
+
+* **MRightIcon**<br />
+	* **icon** : string<br />
+	* **style** : \[ [MIconStyle](MIconStyle) \]<br />
+

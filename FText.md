@@ -3,5 +3,5 @@
 ### **FText**<br />
 
 * **text** : [Transform](Transform)\<string\><br />
-* **style** : \[ CharacterStyle \]<br />
+* **style** : \[ [FTextStyle](FTextStyle) \]<br />
 

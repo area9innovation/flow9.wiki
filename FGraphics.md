@@ -2,6 +2,6 @@
 
 ### **FGraphics**<br />
 
-* **path** : \[ StaticGraphicOp \]<br />
-* **style** : \[ GraphicsStyle \]<br />
+* **path** : [Transform](Transform)\<\[ StaticGraphicOp \]\><br />
+* **style** : [Transform](Transform)\<\[ GraphicsStyle \]\><br />
 

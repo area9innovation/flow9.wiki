@@ -97,3 +97,8 @@
 * **FCharacterStyle**<br />
 	* **style** : [Transform](Transform)\<\[ CharacterStyle \]\><br />
 
+* **InterlineSpacing**<br />
+
+* **FSetDirection**<br />
+	* **rtl** : bool<br />
+

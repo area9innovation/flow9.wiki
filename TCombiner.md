@@ -10,3 +10,5 @@
 
 * **TColsACombiner**<br />
 
+* **TLinesACombiner**<br />
+

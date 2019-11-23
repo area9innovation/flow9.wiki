@@ -1,7 +1,6 @@
 ## Flow Wiki<br />
 
-### **MDebugViewBounds**<br />
+### **MDebugGreen**<br />
 
-* **c** : int<br />
 * **m** : [Material](Material)<br />
 

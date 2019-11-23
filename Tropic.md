@@ -22,6 +22,10 @@ Tropic types<br />
 	* **path** : \[ StaticGraphicOp \]<br />
 	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
 
+* **[TDynamicGraphics](TDynamicGraphics)**<br />
+	* **path** : [Transform](Transform)\<\[ StaticGraphicOp \]\><br />
+	* **style** : [Transform](Transform)\<\[ [TGraphicsStyle](TGraphicsStyle) \]\><br />
+
 * **[TPicture](TPicture)**<br />
 	* **url** : string<br />
 	* **style** : \[ [TPictureStyle](TPictureStyle) \]<br />
@@ -105,6 +109,12 @@ Tropic types<br />
 	Provides a way to get a Tropic as full window<br />
 	You cannot start with fullscreen on<br />
 	* **fullwindow** : DynamicBehaviour\<bool\><br />
+	* **tropic** : [Tropic](Tropic)<br />
+
+* **[TFullScreen](TFullScreen)**<br />
+	Provides a way to get a Tropic as full screen<br />
+	You cannot start with fullscreen on<br />
+	* **fullscreen** : DynamicBehaviour\<bool\><br />
 	* **tropic** : [Tropic](Tropic)<br />
 
 * **[TForm](TForm)**<br />
@@ -454,13 +464,31 @@ Tropic types<br />
 * **TGrid** -> [Tropic](Tropic)<br />
 	* **c** : \[\[ [Tropic](Tropic) \]\]<br />
 
+* **TColsDir** -> [Tropic](Tropic)<br />
+	Arabic(RTL) versions. T*Dir are intended to use into Material. Generally, T*A versions are preferable.<br />
+	* **t** : \[ [Tropic](Tropic) \]<br />
+	* **isRTL** : bool<br />
+
+* **TCols2Dir** -> [Tropic](Tropic)<br />
+	* **t1** : [Tropic](Tropic)<br />
+	* **t2** : [Tropic](Tropic)<br />
+	* **isRTL** : bool<br />
+
 * **TColsA** -> [Tropic](Tropic)<br />
-	Arabic(RTL) versions<br />
 	* **t** : \[ [Tropic](Tropic) \]<br />
 
 * **TCols2A** -> [Tropic](Tropic)<br />
 	* **t1** : [Tropic](Tropic)<br />
 	* **t2** : [Tropic](Tropic)<br />
+
+* **TBaselineColsDir** -> [Tropic](Tropic)<br />
+	* **t** : \[ [Tropic](Tropic) \]<br />
+	* **isRTL** : bool<br />
+
+* **TBaselineCols2Dir** -> [Tropic](Tropic)<br />
+	* **t1** : [Tropic](Tropic)<br />
+	* **t2** : [Tropic](Tropic)<br />
+	* **isRTL** : bool<br />
 
 * **TBaselineColsA** -> [Tropic](Tropic)<br />
 	* **t** : \[ [Tropic](Tropic) \]<br />
@@ -469,12 +497,25 @@ Tropic types<br />
 	* **t1** : [Tropic](Tropic)<br />
 	* **t2** : [Tropic](Tropic)<br />
 
+* **TLinesDir** -> [Tropic](Tropic)<br />
+	* **arr** : \[ [Tropic](Tropic) \]<br />
+	* **isRTL** : bool<br />
+
+* **TLines2Dir** -> [Tropic](Tropic)<br />
+	* **t1** : [Tropic](Tropic)<br />
+	* **t2** : [Tropic](Tropic)<br />
+	* **isRTL** : bool<br />
+
 * **TLinesA** -> [Tropic](Tropic)<br />
 	* **arr** : \[ [Tropic](Tropic) \]<br />
 
 * **TLines2A** -> [Tropic](Tropic)<br />
 	* **t1** : [Tropic](Tropic)<br />
 	* **t2** : [Tropic](Tropic)<br />
+
+* **TBaselineLinesDir** -> [Tropic](Tropic)<br />
+	* **arr** : \[ [Tropic](Tropic) \]<br />
+	* **isRTL** : bool<br />
 
 * **TBaselineLinesA** -> [Tropic](Tropic)<br />
 	* **t** : \[ [Tropic](Tropic) \]<br />
@@ -490,10 +531,24 @@ Tropic types<br />
 	* **bottom** : double<br />
 	* **t** : [Tropic](Tropic)<br />
 
+* **TBorderDir** -> [Tropic](Tropic)<br />
+	* **start** : double<br />
+	* **top** : double<br />
+	* **end** : double<br />
+	* **bottom** : double<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **isRTL** : bool<br />
+
 * **TPadA** -> [Tropic](Tropic)<br />
 	* **x** : double<br />
 	* **y** : double<br />
 	* **t** : [Tropic](Tropic)<br />
+
+* **TPadDir** -> [Tropic](Tropic)<br />
+	* **x** : double<br />
+	* **y** : double<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **isRTL** : bool<br />
 
 * **TGroupWithoutMetrics** -> [Tropic](Tropic)<br />
 	TGroup with zero metrics<br />
@@ -640,15 +695,15 @@ Tropic types<br />
 	* **b** : [Tropic](Tropic)<br />
 	* **frame** : [Tropic](Tropic)<br />
 
+* **TCenterInFixSize** -> [Tropic](Tropic)<br />
+	* **b** : [Tropic](Tropic)<br />
+	* **frame** : [Tropic](Tropic)<br />
+
 * **TCenterScale** -> [Tropic](Tropic)<br />
 	Center and scale with variable fill percentage, use 1.0/3.0 for centering<br />
 	* **tropic** : [Tropic](Tropic)<br />
 	* **xscale** : double<br />
 	* **yscale** : double<br />
-
-* **TMinimumMetrics** -> [Tropic](Tropic)<br />
-	Returns tropic with its minimum metrics<br />
-	* **content** : [Tropic](Tropic)<br />
 
 * **TFillXY** -> [Tropic](Tropic)<br />
 	Grows in both direction<br />
@@ -660,6 +715,9 @@ Tropic types<br />
 
 * **TFillMaxWY** -> [Tropic](Tropic)<br />
 	* **maxWidth** : double<br />
+
+* **TFillMaxHX** -> [Tropic](Tropic)<br />
+	* **maxHeight** : double<br />
 
 * **TFillMin** -> [Tropic](Tropic)<br />
 	* **minWidth** : double<br />
@@ -840,12 +898,6 @@ Tropic types<br />
 	* **baseline** : [Transform](Transform)\<double\><br />
 	* **content** : [Tropic](Tropic)<br />
 
-* **TFullScreen** -> [Tropic](Tropic)<br />
-	Display form in fullscreen<br />
-	Similar to TFullWindow<br />
-	* **fs** : DynamicBehaviour\<bool\><br />
-	* **tr** : [Tropic](Tropic)<br />
-
 * **TLongTouch** -> [Tropic](Tropic)<br />
 	Handling long tapping<br />
 	* **duration** : int<br />
@@ -873,6 +925,7 @@ Tropic types<br />
 
 * **TProportionColsA** -> [Tropic](Tropic)<br />
 	* **c** : \[ Pair\<[Transform](Transform)\<double\>, [Tropic](Tropic)\> \]<br />
+	* **isRTL** : bool<br />
 
 * **TAvailableWidth** -> [Tropic](Tropic)<br />
 	Helpers to set available for only width or only height<br />
@@ -888,15 +941,31 @@ Tropic types<br />
 	* **availableW** : [Transform](Transform)\<double\><br />
 	* **availableH** : [Transform](Transform)\<double\><br />
 
+* **TCropWidth** -> [Tropic](Tropic)<br />
+	* **tr** : [Tropic](Tropic)<br />
+	* **w** : [Transform](Transform)\<double\><br />
+
+* **TCropHeight** -> [Tropic](Tropic)<br />
+	* **tr** : [Tropic](Tropic)<br />
+	* **h** : [Transform](Transform)\<double\><br />
+
 * **TAlignStart** -> [Tropic](Tropic)<br />
 	* **t** : [Tropic](Tropic)<br />
 
-* **TAlignEnd** -> [Tropic](Tropic)<br />
+* **TAlignStartDir** -> [Tropic](Tropic)<br />
 	Align left if LTR, align right if RTL<br />
 	* **t** : [Tropic](Tropic)<br />
+	* **isRTL** : bool<br />
+
+* **TAlignEnd** -> [Tropic](Tropic)<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TAlignEndDir** -> [Tropic](Tropic)<br />
+	Align right if LTR, align left if RTL<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **isRTL** : bool<br />
 
 * **TAlignLeft** -> [Tropic](Tropic)<br />
-	Align right if LTR, align left if RTL<br />
 	* **t** : [Tropic](Tropic)<br />
 
 * **TAlignTop** -> [Tropic](Tropic)<br />
@@ -956,10 +1025,6 @@ Tropic types<br />
 	* **tr** : [Tropic](Tropic)<br />
 
 * **TDebugPositionScale** -> [Tropic](Tropic)<br />
-	* **c** : int<br />
-	* **tr** : [Tropic](Tropic)<br />
-
-* **TDebugViewBounds** -> [Tropic](Tropic)<br />
 	* **c** : int<br />
 	* **tr** : [Tropic](Tropic)<br />
 
@@ -1033,4 +1098,16 @@ Tropic types<br />
 * **THTMLStage** -> [Tropic](Tropic)<br />
 	* **wh** : [Transform](Transform)\<WidthHeight\><br />
 	* **constructor** : (**stage** : native) -> () -> void<br />
+
+* **TMoveClip** -> [Tropic](Tropic)<br />
+	Helper to move already rendered clip from one spot to another<br />
+	Automatically dettaches and reattaches to original clip if tropic passed to 'fn' is rendered anywhere<br />
+	* **t** : [Tropic](Tropic)<br />
+	* **fn** : ([Tropic](Tropic)) -> void<br />
+
+* **TCanvas** -> [Tropic](Tropic)<br />
+	Draws content with 'canvas' renderer<br />
+	Works only in js with 'html' renderer, for other targets identical to regular clip<br />
+	WARNING: Doesn't support native widgets making it applicable only to groups of graphical objects<br />
+	* **content** : [Tropic](Tropic)<br />
 

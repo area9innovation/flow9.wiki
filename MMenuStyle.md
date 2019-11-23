@@ -100,7 +100,11 @@
 		* **MOnLongTouch**<br />
 			* **touch** : () -> void<br />
 
+		* **MLongTouchDelay**<br />
+			* **delay** : int<br />
+
 		* **MOnTouch**<br />
+			ms, 500 by default<br />
 			* **delay** : int<br />
 			* **touch** : () -> void<br />
 
@@ -134,6 +138,12 @@
 
 		* **MInteractionsOnTop**<br />
 			Move interactions on top of the component<br />
+
+		* **MRightDown**<br />
+			* **down** : DynamicBehaviour\<bool\><br />
+
+		* **MMiddleDown**<br />
+			* **down** : DynamicBehaviour\<bool\><br />
 
 
 	* **MFocusEnabled**<br />
@@ -357,6 +367,7 @@
 	Left icon<br />
 	See MShowLeftButton for action button<br />
 	* **icon** : string<br />
+	* **style** : \[ [MIconStyle](MIconStyle) \]<br />
 
 * **MSameZorder**<br />
 	Don't change zorder on open menu<br />

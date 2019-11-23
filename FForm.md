@@ -4,15 +4,15 @@
 
 * **[FText](FText)**<br />
 	* **text** : [Transform](Transform)\<string\><br />
-	* **style** : \[ CharacterStyle \]<br />
+	* **style** : \[ [FTextStyle](FTextStyle) \]<br />
 
 * **[FParagraph](FParagraph)**<br />
 	* **text** : [Transform](Transform)\<string\><br />
 	* **style** : \[ [FParagraphStyle](FParagraphStyle) \]<br />
 
 * **[FGraphics](FGraphics)**<br />
-	* **path** : \[ StaticGraphicOp \]<br />
-	* **style** : \[ GraphicsStyle \]<br />
+	* **path** : [Transform](Transform)\<\[ StaticGraphicOp \]\><br />
+	* **style** : [Transform](Transform)\<\[ GraphicsStyle \]\><br />
 
 * **[FTranslate](FTranslate)**<br />
 	* **x** : [Transform](Transform)\<double\><br />
@@ -37,7 +37,8 @@
 	* **form** : [FForm](FForm)<br />
 
 * **[FRenderable](FRenderable)**<br />
-	* **renderable** : [Transform](Transform)\<bool\><br />
+	Tells if clip is inside visible view bounds<br />
+	* **renderable** : DynamicBehaviour\<bool\><br />
 	* **form** : [FForm](FForm)<br />
 
 * **[FGroup](FGroup)**<br />
@@ -122,6 +123,11 @@
 	* **available** : DynamicBehaviour\<WidthHeight\><br />
 	* **form** : [FForm](FForm)<br />
 
+* **[FFullScreen](FFullScreen)**<br />
+	* **fullscreen** : DynamicBehaviour\<bool\><br />
+	* **available** : DynamicBehaviour\<WidthHeight\><br />
+	* **form** : [FForm](FForm)<br />
+
 * **[FMForm](FMForm)**<br />
 	* **form** : Form<br />
 
@@ -171,4 +177,10 @@
 	* **metrics** : [Behaviour](Behaviour)\<FormMetrics\><br />
 	* **fform** : () -> [FForm](FForm)<br />
 	* **fn** : (**available** : [Behaviour](Behaviour)\<WidthHeight\>, **zorder** : \[ int \], **tabOrder** : \[ int \]) -> NativeRenderResult<br />
+
+* **[FCanvas](FCanvas)**<br />
+	Draws content with 'canvas' renderer<br />
+	Works only in js with 'html' renderer, for other targets identical to regular clip<br />
+	WARNING: Doesn't support native widgets making it applicable only to groups of graphical objects<br />
+	* **content** : [FForm](FForm)<br />
 

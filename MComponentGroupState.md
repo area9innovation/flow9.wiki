@@ -86,3 +86,6 @@
 	Create new MaterialTheme from the parent's one<br />
 	* **fn** : (MaterialTheme) -> MaterialTheme<br />
 
+* **MSetRTL**<br />
+	* **rtl** : bool<br />
+

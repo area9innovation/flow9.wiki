@@ -14,6 +14,9 @@
 * **MOnSwipeRight**<br />
 	* **onSwipe** : (**point** : Point, **delta** : Point) -> bool<br />
 
+* **MOnSwipe**<br />
+	* **fn** : (**swiping** : bool) -> void<br />
+
 * **TCurrentInteractive**<br />
 
 * **TPressed**<br />
@@ -24,4 +27,7 @@
 
 * **MSwipeGap**<br />
 	* **gap** : double<br />
+
+* **MInteractionsOnTop**<br />
+	Move interactions on top of the component<br />
 

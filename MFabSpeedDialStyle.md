@@ -20,3 +20,6 @@
 * **MOpenIcon**<br />
 	* **icon** : string<br />
 
+* **MOpenDialDirection**<br />
+	* **down** : bool<br />
+

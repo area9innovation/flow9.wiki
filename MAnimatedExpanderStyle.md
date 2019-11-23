@@ -10,7 +10,7 @@
 	* **progress** : DynamicBehaviour\<double\><br />
 
 * **MAnimationDuration**<br />
-	hide navigation buttons<br />
+	Disable first and last chevrons. Doesn`t work for loop scroll.<br />
 	* **seconds** : [Transform](Transform)\<double\><br />
 
 * **MNoCrop**<br />

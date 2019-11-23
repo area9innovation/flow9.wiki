@@ -58,6 +58,7 @@
 		Left icon<br />
 		See MShowLeftButton for action button<br />
 		* **icon** : string<br />
+		* **style** : \[ [MIconStyle](MIconStyle) \]<br />
 
 	* **MShowLeftButton**<br />
 		Show left button. Intended for MAutoComplete.<br />
@@ -148,6 +149,16 @@
 	* **MNumericStep**<br />
 		Sets step to increase/decrease value into numeric type textinput<br />
 		* **step** : [Transform](Transform)\<double\><br />
+
+	* **MIconSize**<br />
+		Width and height of the icon<br />
+		24px by default<br />
+		* **size** : double<br />
+
+	* **MIconButtonBorder**<br />
+		Inner borders of the button<br />
+		Half the size of the icon by default<br />
+		* **border** : double<br />
 
 	* **MFilled**<br />
 

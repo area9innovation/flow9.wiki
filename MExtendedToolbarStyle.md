@@ -9,3 +9,6 @@
 	Disables inner clickable materials in most of the components<br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
 
+* **MExpanderProgress**<br />
+	* **progress** : DynamicBehaviour\<double\><br />
+

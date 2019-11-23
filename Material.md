@@ -680,7 +680,6 @@
 	* **state** : \[ [MComponentGroupState](MComponentGroupState) \]<br />
 
 * **[MChip](MChip)**<br />
-	true by default for actions <= 3<br />
 	Chips<br />
 	[Material Guidelines | Chips](https://material.io/design/components/chips.html)<br />
 	* **title** : string<br />
@@ -757,6 +756,10 @@
 * **[MFilter](MFilter)**<br />
 	* **filters** : \[ Filters \]<br />
 	* **m** : [Material](Material)<br />
+
+* **[MGraphics](MGraphics)**<br />
+	* **shape** : [Transform](Transform)\<[GShape](GShape)\><br />
+	* **style** : [Transform](Transform)\<\[ [TGraphicsStyle](TGraphicsStyle) \]\><br />
 
 * **[MBottomNav](MBottomNav)**<br />
 	Bottom Navigation<br />
@@ -911,6 +914,10 @@
 		* **path** : \[ StaticGraphicOp \]<br />
 		* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
 
+	* **[TDynamicGraphics](TDynamicGraphics)**<br />
+		* **path** : [Transform](Transform)\<\[ StaticGraphicOp \]\><br />
+		* **style** : [Transform](Transform)\<\[ [TGraphicsStyle](TGraphicsStyle) \]\><br />
+
 	* **[TPicture](TPicture)**<br />
 		* **url** : string<br />
 		* **style** : \[ [TPictureStyle](TPictureStyle) \]<br />
@@ -994,6 +1001,12 @@
 		Provides a way to get a Tropic as full window<br />
 		You cannot start with fullscreen on<br />
 		* **fullwindow** : DynamicBehaviour\<bool\><br />
+		* **tropic** : [Tropic](Tropic)<br />
+
+	* **[TFullScreen](TFullScreen)**<br />
+		Provides a way to get a Tropic as full screen<br />
+		You cannot start with fullscreen on<br />
+		* **fullscreen** : DynamicBehaviour\<bool\><br />
 		* **tropic** : [Tropic](Tropic)<br />
 
 	* **[TForm](TForm)**<br />
@@ -1312,6 +1325,9 @@
 	* **m1** : [Material](Material)<br />
 	* **m2** : [Material](Material)<br />
 
+* **MGridA** -> [Material](Material)<br />
+	* **arr** : \[\[ [Material](Material) \]\]<br />
+
 * **MBorderA** -> [Material](Material)<br />
 	* **start** : double<br />
 	* **top** : double<br />
@@ -1619,17 +1635,23 @@
 	* **c** : int<br />
 	* **m** : [Material](Material)<br />
 
-* **MDebugViewBounds** -> [Material](Material)<br />
-	* **c** : int<br />
-	* **m** : [Material](Material)<br />
-
 * **MDebugConstruct** -> [Material](Material)<br />
 	* **tag** : string<br />
 	* **m** : [Material](Material)<br />
 
+* **MDebugRed** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
+* **MDebugGreen** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
+* **MDebugBlue** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
+* **MDebugPurple** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
 * **MGroupWithoutMetrics** -> [Material](Material)<br />
-	MGroup with zero metrics<br />
-	Useful inside complicated components with lots of layers, metrics of which aren't used<br />
 	* **g** : \[ [Material](Material) \]<br />
 
 * **MGroup2WithoutMetrics** -> [Material](Material)<br />
@@ -1801,13 +1823,6 @@
 * **MEvenGrid** -> [Material](Material)<br />
 	* **content** : \[\[ [Material](Material) \]\]<br />
 
-* **MMinimumMetrics** -> [Material](Material)<br />
-	Returns material with its minimum metrics<br />
-	* **content** : [Material](Material)<br />
-
-* **MRemoveMinMetrics** -> [Material](Material)<br />
-	* **content** : [Material](Material)<br />
-
 * **MFixSizeKeepBaseline** -> [Material](Material)<br />
 	* **m** : [Material](Material)<br />
 	* **size** : [Material](Material)<br />
@@ -1892,4 +1907,10 @@
 	* **camera** : F3DObject<br />
 	* **size** : [Material](Material)<br />
 	* **style** : \[ F3DStageStyle \]<br />
+
+* **MCanvas** -> [Material](Material)<br />
+	Draws content with 'canvas' renderer<br />
+	Works only in js with 'html' renderer, for other targets identical to regular clip<br />
+	WARNING: Doesn't support native widgets making it applicable only to groups of graphical objects<br />
+	* **content** : [Material](Material)<br />
 

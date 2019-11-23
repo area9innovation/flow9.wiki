@@ -18,3 +18,5 @@
 * **MListMinimizedWidth**<br />
 	* **width** : double<br />
 
+* **MFullHeight**<br />
+

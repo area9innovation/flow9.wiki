@@ -9,3 +9,7 @@
 	* **shade** : int<br />
 	* **accent** : bool<br />
 
+* **MEnabled**<br />
+	Disables inner clickable materials in most of the components<br />
+	* **enabled** : [Transform](Transform)\<bool\><br />
+

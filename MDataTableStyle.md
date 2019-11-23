@@ -92,6 +92,9 @@
 * **MNoFooter**<br />
 	Removes footer area. Ignored if pagination is on.<br />
 
+* **MHideAutoPaginationFooter**<br />
+	Hides footer in case of MPaginationAutoScaling and all rows are on one page.<br />
+
 * **MExpandRow**<br />
 	Enabled or disable row expansion<br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
@@ -146,4 +149,7 @@
 * **MUpdateSorting**<br />
 	Updates sorting every n ms<br />
 	* **delay** : int<br />
+
+* **MDataTableInnerScroll**<br />
+	* **mode** : [MDataTableScrollMode](MDataTableScrollMode)<br />
 

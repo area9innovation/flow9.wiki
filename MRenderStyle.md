@@ -63,3 +63,6 @@
 * **MFeedbackSnapshotEnabled**<br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
 
+* **MSetRTL**<br />
+	* **rtl** : bool<br />
+

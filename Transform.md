@@ -234,6 +234,14 @@ Do not construct FSelect and friends directly - use the functions above instead.
 	* **a** : [Transform](Transform)\<?\><br />
 	* **v** : ?<br />
 
+* **fequal** -> [Transform](Transform)<br />
+	* **a** : [Transform](Transform)\<?\><br />
+	* **b** : [Transform](Transform)\<?\><br />
+
+* **fnotequal** -> [Transform](Transform)<br />
+	* **a** : [Transform](Transform)\<?\><br />
+	* **b** : [Transform](Transform)\<?\><br />
+
 * **fnot** -> [Transform](Transform)<br />
 	* **b** : [Transform](Transform)\<bool\><br />
 

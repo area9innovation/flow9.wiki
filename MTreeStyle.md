@@ -37,3 +37,7 @@
 
 * **MTreeHideSeparators**<br />
 
+* **MTreeLazyLoad**<br />
+	* **loadCount** : int<br />
+	* **buildPanelFn** : Maybe\<(**onClick** : () -> void) -> [Material](Material)\><br />
+

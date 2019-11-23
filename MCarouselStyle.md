@@ -44,7 +44,7 @@
 	* **enabled** : [Transform](Transform)\<bool\><br />
 
 * **MAnimationDuration**<br />
-	hide navigation buttons<br />
+	Disable first and last chevrons. Doesn`t work for loop scroll.<br />
 	* **seconds** : [Transform](Transform)\<double\><br />
 
 * **MCarouselNoContentScaling**<br />
@@ -75,4 +75,10 @@
 	* **style** : \[ [MCarouselMaximizeStyle](MCarouselMaximizeStyle) \]<br />
 
 * **TCurrentInteractive**<br />
+
+* **MCarouselHeightByContent**<br />
+	Ignore golden ratio and available height, crop by maximum content height instead.<br />
+
+* **MCarouselDisableSideChevrons**<br />
+	hide navigation buttons<br />
 

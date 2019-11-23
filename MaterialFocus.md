@@ -27,6 +27,7 @@
 	* **active** : DynamicBehaviour\<bool\><br />
 	* **position** : [Transform](Transform)\<PositionScale\><br />
 	* **widthHeight** : [Transform](Transform)\<WidthHeight\><br />
+	* **rtl** : bool<br />
 	* **theme** : MaterialTheme<br />
 	* **behaviours** : Tree\<string, Pair\<DynamicBehaviour\<flow\>, [IScriptRecordType](IScriptRecordType)\>\><br />
 
@@ -40,6 +41,8 @@
 	* **parent** : MFocusGroup<br />
 	* **onClick** : Maybe\<() -> void\><br />
 	* **down** : DynamicBehaviour\<bool\><br />
+	* **rightDown** : DynamicBehaviour\<bool\><br />
+	* **middleDown** : DynamicBehaviour\<bool\><br />
 	* **hover** : DynamicBehaviour\<bool\><br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
 	* **focusEnabled** : [Transform](Transform)\<bool\><br />

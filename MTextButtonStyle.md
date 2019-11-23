@@ -29,9 +29,11 @@
 	Left icon<br />
 	See MShowLeftButton for action button<br />
 	* **icon** : string<br />
+	* **style** : \[ [MIconStyle](MIconStyle) \]<br />
 
 * **MRightIcon**<br />
 	* **icon** : string<br />
+	* **style** : \[ [MIconStyle](MIconStyle) \]<br />
 
 * **MCustomTextStyle**<br />
 	Custom size and color, use MCustomFont for custom fontfamilies and opacities.<br />
