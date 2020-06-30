@@ -31,3 +31,7 @@ MRequiredField, MLabel replace corresponding inner autocomplete styles<br />
 * **MChangeOnClick**<br />
 	Adds "Any" option. Doesn`t work with multi-selection.<br />
 
+* **MInputInspector**<br />
+	Changes selected only when click on autocomplete item.<br />
+	* **text** : DynamicBehaviour\<string\><br />
+

@@ -2,6 +2,47 @@
 
 ### **MComponentGroupState**<br />
 
+* **[FAccessProperty](FAccessProperty)**<br />
+* **AccessRole**<br />
+
+* **AccessDescription**<br />
+
+* **AccessKbdShortcutString**<br />
+
+* **AccessSelectable**<br />
+
+* **AccessCallback**<br />
+
+* **AccessChildSelected**<br />
+
+* **AccessFocused**<br />
+
+* **AccessState**<br />
+
+	* **FAccessTabindex**<br />
+		* **tabindex** : [Transform](Transform)\<int\><br />
+
+	* **FAccessEnabled**<br />
+		* **enabled** : [Transform](Transform)\<bool\><br />
+
+	* **FAccessAttribute**<br />
+		* **name** : string<br />
+		* **value** : [Transform](Transform)\<string\><br />
+
+	* **FAccessTabOrder**<br />
+		* **tabOrder** : [Transform](Transform)\<\[ int \]\><br />
+
+	* **FAccessZorder**<br />
+		* **zOrder** : [Transform](Transform)\<int\><br />
+
+	* **FAccessVisible**<br />
+		* **visible** : [Transform](Transform)\<bool\><br />
+
+* **TagName**<br />
+
+* **LangAttribute**<br />
+
+
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
@@ -12,6 +53,10 @@
 
 * **MClickEnabled**<br />
 	Disable any mouse interaction without making component disabled<br />
+	* **enabled** : [Transform](Transform)\<bool\><br />
+
+* **MKeysEnabled**<br />
+	Disable any keyboard interaction without making component disabled<br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
 
 * **IScriptBehaviour**<br />
@@ -39,12 +84,6 @@
 	Also allows to set focus<br />
 	* **focused** : DynamicBehaviour\<bool\><br />
 
-* **AccessRole**<br />
-
-* **FAccessAttribute**<br />
-	* **name** : string<br />
-	* **value** : [Transform](Transform)\<string\><br />
-
 * **IScriptId**<br />
 	* **id** : string<br />
 
@@ -61,9 +100,6 @@
 
 * **MZorder**<br />
 	* **zorder** : [Transform](Transform)\<int\><br />
-
-* **MAccessOneWayConnection**<br />
-	* **focusedPopup** : bool<br />
 
 * **MaterialTheme**<br />
 	* **palette** : MaterialPalette<br />
@@ -86,6 +122,11 @@
 	Create new MaterialTheme from the parent's one<br />
 	* **fn** : (MaterialTheme) -> MaterialTheme<br />
 
-* **MSetRTL**<br />
-	* **rtl** : bool<br />
+* **SetRTL**<br />
+
+* **MScrollInfo**<br />
+	* **position** : DynamicBehaviour\<Point\><br />
+	* **contentWH** : [Transform](Transform)\<WidthHeight\><br />
+	* **enabled** : [Transform](Transform)\<bool\><br />
+	* **scrollToFocusEnabled** : [Transform](Transform)\<bool\><br />
 

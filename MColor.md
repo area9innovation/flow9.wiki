@@ -153,3 +153,5 @@ To construct a color, use one of the functions below<br />
 * **invertMColorBrightness** -> [MColor](MColor)<br />
 	* **color** : [MColor](MColor)<br />
 
+* **randomMColor** -> [MColor](MColor)<br />
+

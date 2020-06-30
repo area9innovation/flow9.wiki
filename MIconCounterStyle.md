@@ -13,3 +13,10 @@
 	Disables inner clickable materials in most of the components<br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
 
+* **MIconCounterLimited**<br />
+
+* **MIconSize**<br />
+	Width and height of the icon<br />
+	24px by default<br />
+	* **size** : double<br />
+

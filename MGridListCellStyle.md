@@ -40,3 +40,7 @@
 * **MGridListIconLeft**<br />
 	Place the secondary action icon at the top/bottom left corner<br />
 
+* **MGridListZoomContainer**<br />
+	Container for TZoomToFill when making MGridListCell background<br />
+	* **container** : [Tropic](Tropic)<br />
+

@@ -9,9 +9,8 @@
 * **MExpanderProgress**<br />
 	* **progress** : DynamicBehaviour\<double\><br />
 
-* **MAnimationDuration**<br />
-	Disable first and last chevrons. Doesn`t work for loop scroll.<br />
-	* **seconds** : [Transform](Transform)\<double\><br />
+* **MDuration**<br />
+	* **duration** : [Transform](Transform)\<double\><br />
 
 * **MNoCrop**<br />
 

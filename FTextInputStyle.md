@@ -93,12 +93,15 @@
 	* **FAccessVisible**<br />
 		* **visible** : [Transform](Transform)\<bool\><br />
 
+* **TagName**<br />
+
+* **LangAttribute**<br />
+
 
 * **FCharacterStyle**<br />
 	* **style** : [Transform](Transform)\<\[ CharacterStyle \]\><br />
 
 * **InterlineSpacing**<br />
 
-* **FSetDirection**<br />
-	* **rtl** : bool<br />
+* **SetRTL**<br />
 

@@ -2,8 +2,48 @@
 
 ### **MAppStyle**<br />
 
-Bottom sheet, which is normally hidden. Works for mobile only.<br />
 * **[MComponentGroupState](MComponentGroupState)**<br />
+	* **[FAccessProperty](FAccessProperty)**<br />
+* **AccessRole**<br />
+
+* **AccessDescription**<br />
+
+* **AccessKbdShortcutString**<br />
+
+* **AccessSelectable**<br />
+
+* **AccessCallback**<br />
+
+* **AccessChildSelected**<br />
+
+* **AccessFocused**<br />
+
+* **AccessState**<br />
+
+		* **FAccessTabindex**<br />
+			* **tabindex** : [Transform](Transform)\<int\><br />
+
+		* **FAccessEnabled**<br />
+			* **enabled** : [Transform](Transform)\<bool\><br />
+
+		* **FAccessAttribute**<br />
+			* **name** : string<br />
+			* **value** : [Transform](Transform)\<string\><br />
+
+		* **FAccessTabOrder**<br />
+			* **tabOrder** : [Transform](Transform)\<\[ int \]\><br />
+
+		* **FAccessZorder**<br />
+			* **zOrder** : [Transform](Transform)\<int\><br />
+
+		* **FAccessVisible**<br />
+			* **visible** : [Transform](Transform)\<bool\><br />
+
+* **TagName**<br />
+
+* **LangAttribute**<br />
+
+
 	* **MEnabled**<br />
 		Disables inner clickable materials in most of the components<br />
 		* **enabled** : [Transform](Transform)\<bool\><br />
@@ -14,6 +54,10 @@ Bottom sheet, which is normally hidden. Works for mobile only.<br />
 
 	* **MClickEnabled**<br />
 		Disable any mouse interaction without making component disabled<br />
+		* **enabled** : [Transform](Transform)\<bool\><br />
+
+	* **MKeysEnabled**<br />
+		Disable any keyboard interaction without making component disabled<br />
 		* **enabled** : [Transform](Transform)\<bool\><br />
 
 	* **IScriptBehaviour**<br />
@@ -41,12 +85,6 @@ Bottom sheet, which is normally hidden. Works for mobile only.<br />
 		Also allows to set focus<br />
 		* **focused** : DynamicBehaviour\<bool\><br />
 
-* **AccessRole**<br />
-
-	* **FAccessAttribute**<br />
-		* **name** : string<br />
-		* **value** : [Transform](Transform)\<string\><br />
-
 	* **IScriptId**<br />
 		* **id** : string<br />
 
@@ -63,9 +101,6 @@ Bottom sheet, which is normally hidden. Works for mobile only.<br />
 
 	* **MZorder**<br />
 		* **zorder** : [Transform](Transform)\<int\><br />
-
-	* **MAccessOneWayConnection**<br />
-		* **focusedPopup** : bool<br />
 
 	* **MaterialTheme**<br />
 		* **palette** : MaterialPalette<br />
@@ -88,8 +123,13 @@ Bottom sheet, which is normally hidden. Works for mobile only.<br />
 		Create new MaterialTheme from the parent's one<br />
 		* **fn** : (MaterialTheme) -> MaterialTheme<br />
 
-	* **MSetRTL**<br />
-		* **rtl** : bool<br />
+* **SetRTL**<br />
+
+	* **MScrollInfo**<br />
+		* **position** : DynamicBehaviour\<Point\><br />
+		* **contentWH** : [Transform](Transform)\<WidthHeight\><br />
+		* **enabled** : [Transform](Transform)\<bool\><br />
+		* **scrollToFocusEnabled** : [Transform](Transform)\<bool\><br />
 
 
 * **MNoScroll**<br />
@@ -106,6 +146,9 @@ Bottom sheet, which is normally hidden. Works for mobile only.<br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
 
 * **TScrollInspectVisible**<br />
+	Provide insight into what is currently visible.<br />
+	* **topleft** : DynamicBehaviour\<Point\><br />
+	* **widthHeight** : DynamicBehaviour\<WidthHeight\><br />
 
 * **MAppStructureFlexible**<br />
 	Change sidenav position corresponding to available width<br />
@@ -135,4 +178,10 @@ Bottom sheet, which is normally hidden. Works for mobile only.<br />
 
 * **MAppBarEnabled**<br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
+
+* **MAddSafeArea**<br />
+	Adds safe area around app structure<br />
+	See MSafeArea for more info<br />
+	default: true<br />
+	* **add** : bool<br />
 

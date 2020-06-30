@@ -11,6 +11,10 @@
 
 * **MRight**<br />
 
+* **MStart**<br />
+
+* **MEnd**<br />
+
 * **MTop**<br />
 
 * **MBottom**<br />
@@ -33,6 +37,9 @@
 	* **color** : [MColor](MColor)<br />
 
 * **TScrollInspectVisible**<br />
+	Provide insight into what is currently visible.<br />
+	* **topleft** : DynamicBehaviour\<Point\><br />
+	* **widthHeight** : DynamicBehaviour\<WidthHeight\><br />
 
 * **MElevation**<br />
 	Elevation on focus (8. by default)<br />

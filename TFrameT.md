@@ -4,6 +4,6 @@
 
 * **margin** : [Transform](Transform)\<double\><br />
 * **radius** : [Transform](Transform)\<double\><br />
-* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+* **style** : [Transform](Transform)\<\[ [TGraphicsStyle](TGraphicsStyle) \]\><br />
 * **box** : [Tropic](Tropic)<br />
 

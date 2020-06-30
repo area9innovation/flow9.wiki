@@ -40,9 +40,12 @@
 	* **show** : [Transform](Transform)\<bool\><br />
 
 * **MDropDownIconNearTitle**<br />
-	Intended for MDropDownMenu. Get rid ogf filler between title and icon.<br />
+	Intended for MDropDownMenu. Get rid of filler between title and icon.<br />
 
 * **MCroppedButton**<br />
+
+* **MCustomButton**<br />
+	* **button** : [Material](Material)<br />
 
 * **MLeftDecorations**<br />
 	Place next to item corresponding Material, length of extraItems should be equal length of items.<br />
@@ -50,4 +53,11 @@
 
 * **MRightDecorations**<br />
 	* **extraItems** : \[ [Material](Material) \]<br />
+
+* **MDropDownMenuDisabledOpacity**<br />
+	* **opacity** : [Transform](Transform)\<double\><br />
+
+* **MMenuLineBorders**<br />
+	Left/right borders<br />
+	* **borders** : double<br />
 

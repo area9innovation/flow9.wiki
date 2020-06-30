@@ -27,6 +27,7 @@
 	```
 	MLetterIcon("M", [], [])
 	```
+	shows "99+" for value > 99<br />
 	Best with single-letter text<br />
 	* **text** : string<br />
 	* **iconStyle** : \[ [MIconStyle](MIconStyle) \]<br />
@@ -99,8 +100,9 @@
 * **[MBackground](MBackground)**<br />
 	[[/images/MBackground.png|MBackground]]<br />
 	```
-	MBackground(8, MFrame(8.0, 0.0, [MStroke(MBlue(500))], MText("m", [MBlue(500)])))
+	MBackground(8, contentMaterial)
 	```
+	MGrey(300) by default<br />
 	Low-level, Tropic-like<br />
 	Draws a white or dark background for the content with a margin, with a shadow according to the depth<br />
 	* **depth** : int<br />
@@ -210,21 +212,37 @@
 	* **style** : \[ [MAvatarStyle](MAvatarStyle) \]<br />
 
 * **[MProgressBar](MProgressBar)**<br />
+	[[/images/MProgressBar.png|MProgressBar]]<br />
+	```
+	MProgressBar([])
+	```
 	[Material Guidelines | Linear Progress Indicators](https://material.io/design/components/progress-indicators.html#linear-progress-indicators)<br />
 	indeterminate<br />
 	* **style** : \[ [MProgressBarStyle](MProgressBarStyle) \]<br />
 
 * **[MProgressCircle](MProgressCircle)**<br />
+	[[/images/MProgressCircle.png|MProgressCircle]]<br />
+	```
+	MProgressCircle([])
+	```
 	[Material Guidelines | Circular Progress Indicators](https://material.io/design/components/progress-indicators.html#circular-progress-indicators)<br />
 	* **style** : \[ [MProgressCircleStyle](MProgressCircleStyle) \]<br />
 
 * **[MProgressBarDeterm](MProgressBarDeterm)**<br />
+	[[/images/MProgressBarDeterm.png|MProgressBarDeterm]]<br />
+	```
+	MProgressBarDeterm(make(0.5), [])
+	```
 	determinate, percent should grow from 0.0 to 1.0<br />
 	If size.width < 0, fill x. If size.height < 0, use default height.<br />
 	* **percent** : [Transform](Transform)\<double\><br />
 	* **style** : \[ [MProgressBarStyle](MProgressBarStyle) \]<br />
 
 * **[MProgressCircleDeterm](MProgressCircleDeterm)**<br />
+	[[/images/MProgressCircleDeterm.png|MProgressCircleDeterm]]<br />
+	```
+	MProgressCircleDeterm(make(0.5), [])
+	```
 	* **percent** : [Transform](Transform)\<double\><br />
 	* **style** : \[ [MProgressCircleStyle](MProgressCircleStyle) \]<br />
 
@@ -236,30 +254,58 @@
 	* **m** : [Material](Material)<br />
 
 * **[MSeparator](MSeparator)**<br />
+	[[/images/MSeparator.png|MSeparator]]<br />
+	```
+	MSeparator(true)
+	```
 	1dp separator<br />
 	[Material Guidelines | Dividers](https://material.io/design/components/dividers.html)<br />
 	* **horizontal** : bool<br />
 
 * **[MSeparatorSize](MSeparatorSize)**<br />
+	[[/images/MSeparatorSize.png|MSeparatorSize]]<br />
+	```
+	MSeparatorSize(true, 4.0)
+	```
 	* **horizontal** : bool<br />
 	* **minSize** : double<br />
 
 * **[MBaselineCols](MBaselineCols)**<br />
+	[[/images/MBaselineCols.png|MBaselineCols]]<br />
+	```
+	MBaselineCols([contentMaterial, contentMaterial2])
+	```
 	* **m** : \[ [Material](Material) \]<br />
 
 * **[MBaselineLines](MBaselineLines)**<br />
+	[[/images/MBaselineLines.png|MBaselineLines]]<br />
+	```
+	MBaselineCols([MBaselineLines([contentMaterial, contentMaterial2]), MBaselineLines([contentMaterial2, contentMaterial])])
+	```
 	* **m** : \[ [Material](Material) \]<br />
 
 * **[MGrid](MGrid)**<br />
 	* **m** : \[\[ [Material](Material) \]\]<br />
 
 * **[MLines](MLines)**<br />
+	[[/images/MLines.png|MLines]]<br />
+	```
+	MLines([contentMaterial, contentMaterial2])
+	```
 	* **m** : \[ [Material](Material) \]<br />
 
 * **[MCols](MCols)**<br />
+	[[/images/MCols.png|MCols]]<br />
+	```
+	MCols([contentMaterial, contentMaterial2])
+	```
 	* **m** : \[ [Material](Material) \]<br />
 
 * **[MGroup](MGroup)**<br />
+	[[/images/MGroup.png|MGroup]]<br />
+	```
+	MGroup([contentMaterial2, contentMaterial])
+	```
 	* **m** : \[ [Material](Material) \]<br />
 
 * **[MLines2](MLines2)**<br />
@@ -355,6 +401,8 @@
 	* **sameSize** : bool<br />
 
 * **[MIfLazy](MIfLazy)**<br />
+	Be careful, f is called 2 times as a maximum, results of these calls are cached.<br />
+	Check out tests/test_mif_lazy.flow for illustration.<br />
 	* **condition** : [Transform](Transform)\<bool\><br />
 	* **f** : (bool) -> [Material](Material)<br />
 
@@ -434,6 +482,11 @@
 	Width of the chart is calculated with width of the legend which is 1/4 of the chart width<br />
 	* **data** : MChartData<br />
 	* **style** : \[ [MChartStyle](MChartStyle) \]<br />
+
+* **[MDynamicChart](MDynamicChart)**<br />
+	* **columns** : [Transform](Transform)\<\[ [MChartColumn](MChartColumn) \]\><br />
+	* **rows** : [Transform](Transform)\<\[ MChartRow \]\><br />
+	* **style** : \[ [MDynamicChartStyle](MDynamicChartStyle) \]<br />
 
 * **[MCheckBox](MCheckBox)**<br />
 	Switches, check boxes, sliders, text input<br />
@@ -568,7 +621,14 @@
 	* **items** : [Transform](Transform)\<\[ [Material](Material) \]\><br />
 	* **style** : \[ [MDynamicGridStyle](MDynamicGridStyle) \]<br />
 
+* **[MRecyclerGrid](MRecyclerGrid)**<br />
+	Arranges items as grid inside scroll view while rendering only elements visible inside view box<br />
+	Scroll view takes up whole available space<br />
+	* **items** : [Transform](Transform)\<\[\[ [Material](Material) \]\]\><br />
+	* **style** : \[ [MRecyclerGridStyle](MRecyclerGridStyle) \]<br />
+
 * **[MTree](MTree)**<br />
+	Replaces 'fn' with function that allows to scroll to an item on the specific row and column<br />
 	* **children** : [Transform](Transform)\<\[ MTreeNode\<?\> \]\><br />
 	* **style** : \[ [MTreeStyle](MTreeStyle) \]<br />
 
@@ -583,6 +643,7 @@
 	* **style** : \[ [MEllipsisTextStyle](MEllipsisTextStyle) \]<br />
 
 * **[MSplitter](MSplitter)**<br />
+	StartAlign() by default<br />
 	Splitter<br />
 	[Material Guidelines | Android Split-screen](https://material.io/design/platform-guidance/android-split-screen.html)<br />
 	* **m1** : [Material](Material)<br />
@@ -591,6 +652,7 @@
 	* **style** : \[ [MSplitterStyle](MSplitterStyle) \]<br />
 
 * **[MShadow](MShadow)**<br />
+	Please provide these in ascending of width order, and all shorter than MEllipsisText.text.<br />
 	Adds a shadow to reflect the z-order as specified in<br />
 	[Material Guidelines | Elevation](https://material.io/design/environment/elevation.html)<br />
 	z is between 0.0 (no shade) to 24.0<br />
@@ -712,6 +774,11 @@
 	* **state** : \[ [MDynamicListState](MDynamicListState) \]<br />
 
 * **[MDynamicTabs](MDynamicTabs)**<br />
+	Tabs<br />
+	[Material Guidelines | Tabs](https://material.io/design/components/tabs.html)<br />
+	Tabs enable content organization at a high level, such as switching between views, data sets, or functional aspects of an app.<br />
+	Present tabs as a single row above their associated content. Tab labels should succinctly describe the content within.<br />
+	Because swipe gestures are used for navigating between tabs, don't pair tabs with content that also supports swiping.<br />
 	* **tabs** : [Transform](Transform)\<\[ MTab \]\><br />
 	* **selected** : DynamicBehaviour\<int\><br />
 		Id of the currently selected tab<br />
@@ -781,7 +848,6 @@
 	* **style** : \[ [MDragDropStyle](MDragDropStyle) \]<br />
 
 * **[MTransformTAcc](MTransformTAcc)**<br />
-	Helpers for implementing custom elements<br />
 	* **fn** : (**tropic2acc** : (**mat** : [Material](Material), **parentInfo** : TParentInfo, **sheet** : Stylesheet, **metricsOnly** : bool) -> TAcc, **parentInfo** : TParentInfo, **sheet** : Stylesheet, **metricsOnly** : bool) -> TAcc<br />
 
 * **[MStepper](MStepper)**<br />
@@ -816,6 +882,7 @@
 	* **state** : \[ [MRawButtonState](MRawButtonState) \]<br />
 
 * **[MDynamicParagraph](MDynamicParagraph)**<br />
+	Overrides MColor<br />
 	MParagraphDynamic has unlimited width and behaves like filler. You can restrict width by MWidth style.<br />
 	* **text** : [Transform](Transform)\<string\><br />
 	* **style** : \[ [MParagraphStyle](MParagraphStyle) \]<br />
@@ -837,6 +904,8 @@
 	* **state** : \[ [MTextInputState](MTextInputState) \]<br />
 
 * **[MDynamicDataTable](MDynamicDataTable)**<br />
+	A table of information<br />
+	[Material Guidelines | Data Tables](https://material.io/design/components/data-tables.html)<br />
 	* **columns** : \[ MColumnDynamic \]<br />
 	* **rows** : [Transform](Transform)\<\[\[ [Material](Material) \]\]\><br />
 	* **style** : \[ [MDataTableStyle](MDataTableStyle) \]<br />
@@ -896,6 +965,13 @@
 	* **header** : [Material](Material)<br />
 	* **content** : [Material](Material)<br />
 	* **style** : \[ [MBackdropStyle](MBackdropStyle) \]<br />
+
+* **[MAnimator](MAnimator)**<br />
+	Helpers for implementing custom elements<br />
+	Helper to create simple animations. Try MMEasingAnimation for complicated ones.<br />
+	* **m** : [Material](Material)<br />
+	* **trigger** : [Transform](Transform)\<bool\><br />
+	* **style** : \[ [MAnimatorStyle](MAnimatorStyle) \]<br />
 
 * **[Tropic](Tropic)**<br />
 	Tropic types<br />
@@ -1122,14 +1198,6 @@
 		* **le** : double<br />
 		* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
 		* **size** : [Tropic](Tropic)<br />
-
-	* **[TScrollable](TScrollable)**<br />
-		If content is smaller than maxbox, the content size wins. The content gets the fill size from maxbox<br />
-		[--Explain--] Could we remove this, as we already have tscroll.flow? Or probably just mark this as DEPRECATED or something like that<br />
-		* **content** : [Tropic](Tropic)<br />
-		* **maxbox** : [Tropic](Tropic)<br />
-		* **style** : ScrollableStyle<br />
-		* **state** : \[ [TScrollableState](TScrollableState) \]<br />
 
 	* **[TAttach](TAttach)**<br />
 		Given a ghost, that defines resizing behaviour, construct a tropic with access to the metrics of the ghost.<br />
@@ -1368,12 +1436,22 @@
 	* **lines** : \[ () -> [Material](Material) \]<br />
 	* **scrollInspect** : TScrollInspectVisible<br />
 
+* **MLazyListExtended** -> [Material](Material)<br />
+	MLazyList with forceLoad - backdoor for loading specific item and items above it without scrolling<br />
+	* **lines** : \[ Pair\<() -> [Material](Material), [Transform](Transform)\<bool\>\> \]<br />
+	* **scrollInspect** : TScrollInspectVisible<br />
+
 * **MPopupMenu** -> [Material](Material)<br />
 	Helper for standard popup menu<br />
 	topLeft is catched only when isVisible becomes true<br />
 	* **topleft** : DynamicBehaviour\<Point\><br />
 	* **isVisible** : DynamicBehaviour\<bool\><br />
 	* **items** : \[ [MMenuLine](MMenuLine) \]<br />
+
+* **MTopMost** -> [Material](Material)<br />
+	Helper for lifting element up, above popups and dialogs<br />
+	* **content** : [Material](Material)<br />
+	* **style** : \[ [MTopMostStyle](MTopMostStyle) \]<br />
 
 * **MDashedCircle** -> [Material](Material)<br />
 	Helper for creating dashed or dotted circle<br />
@@ -1432,6 +1510,10 @@
 	* **values** : [Transform](Transform)\<\[ ? \]\><br />
 	* **makeMaterialFn** : (**index** : [Transform](Transform)\<int\>, **id** : int, ?) -> [Material](Material)<br />
 
+* **SelectMLinesA** -> [Material](Material)<br />
+	* **values** : [Transform](Transform)\<\[ ? \]\><br />
+	* **makeMaterialFn** : (**index** : [Transform](Transform)\<int\>, **id** : int, ?) -> [Material](Material)<br />
+
 * **SelectMCols** -> [Material](Material)<br />
 	* **values** : [Transform](Transform)\<\[ ? \]\><br />
 	* **makeMaterialFn** : (**index** : [Transform](Transform)\<int\>, **id** : int, ?) -> [Material](Material)<br />
@@ -1472,7 +1554,7 @@
 	* **style** : \[ [MDropDownOrAutoCompleteStyle](MDropDownOrAutoCompleteStyle) \]<br />
 
 * **MCollapsingBox** -> [Material](Material)<br />
-	Changes selected only when click on autocomplete item.<br />
+	Intended for MAutoComplete case.<br />
 	* **content** : [Material](Material)<br />
 	* **yTrans** : [Transform](Transform)\<double\><br />
 	* **expand** : [Transform](Transform)\<bool\><br />
@@ -1480,6 +1562,7 @@
 	* **fade** : bool<br />
 
 * **MHTMLStage** -> [Material](Material)<br />
+	Construct an HTML stage with the given metrics<br />
 	* **wh** : [Transform](Transform)\<WidthHeight\><br />
 	* **constructor** : (**stage** : native) -> () -> void<br />
 
@@ -1488,6 +1571,24 @@
 
 * **MColsSeparated** -> [Material](Material)<br />
 	* **values** : \[ [Material](Material) \]<br />
+
+* **MPictureFill** -> [Material](Material)<br />
+	* **picURL** : string<br />
+	* **style** : \[ [MPictureStyle](MPictureStyle) \]<br />
+
+* **MPictureFit** -> [Material](Material)<br />
+	* **picURL** : string<br />
+	* **style** : \[ [MPictureStyle](MPictureStyle) \]<br />
+
+* **MTabs** -> [Material](Material)<br />
+	* **tabs** : \[ MTab \]<br />
+	* **selected** : DynamicBehaviour\<int\><br />
+	* **style** : \[ [MTabsStyle](MTabsStyle) \]<br />
+
+* **MDataTable** -> [Material](Material)<br />
+	* **columns** : \[ MColumnDynamic \]<br />
+	* **rows** : \[\[ [Material](Material) \]\]<br />
+	* **style** : \[ [MDataTableStyle](MDataTableStyle) \]<br />
 
 * **MAttachBox** -> [Material](Material)<br />
 	Bunch of helpers to inspect sizes. Consider using MInspect also.<br />
@@ -1655,6 +1756,18 @@
 * **MDebugPurple** -> [Material](Material)<br />
 	* **m** : [Material](Material)<br />
 
+* **MDebugMetricsRed** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
+* **MDebugMetricsGreen** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
+* **MDebugMetricsBlue** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
+* **MDebugMetricsPurple** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
 * **MGroupWithoutMetrics** -> [Material](Material)<br />
 	* **g** : \[ [Material](Material) \]<br />
 
@@ -1802,6 +1915,12 @@
 * **MLinesSameHeight** -> [Material](Material)<br />
 	* **lines** : \[ [Material](Material) \]<br />
 
+* **MLines2InvertZorder** -> [Material](Material)<br />
+	Same as MLines2, only m1 is above m2 in zorder<br />
+	Useful if you have for example a toolbar with shadow that has to overlap content below<br />
+	* **m1** : [Material](Material)<br />
+	* **m2** : [Material](Material)<br />
+
 * **MZoomToFit** -> [Material](Material)<br />
 	if the content fits in the box then it returns the content<br />
 	if the content does not fit then it returns a zoomed out content<br />
@@ -1863,6 +1982,16 @@
 	* **text** : [Transform](Transform)\<string\><br />
 	* **style** : \[ [MParagraphStyle](MParagraphStyle) \]<br />
 
+* **MHTMLText** -> [Material](Material)<br />
+	Allows to write html-string like "this is <i>italic</i> and <b>bold</b> text".<br />
+	It works only in JS<br />
+	* **text** : string<br />
+	* **style** : \[ [MTextStyle](MTextStyle) \]<br />
+
+* **MHTMLDynamicText** -> [Material](Material)<br />
+	* **text** : [Transform](Transform)\<string\><br />
+	* **style** : \[ [MParagraphStyle](MParagraphStyle) \]<br />
+
 * **MLoading** -> [Material](Material)<br />
 	Show text and progressbar below<br />
 	* **text** : string<br />
@@ -1870,10 +1999,6 @@
 * **MTransformTAcc2** -> [Material](Material)<br />
 	Simplified version of MTransformTAcc<br />
 	* **fn** : (([Material](Material)) -> TAcc) -> TAcc<br />
-
-* **MIfFits** -> [Material](Material)<br />
-	Hide tropic if available size is less than material metrics<br />
-	* **m** : [Material](Material)<br />
 
 * **MConstructRenderable** -> [Material](Material)<br />
 	* **constructors** : \[ () -> () -> void \]<br />
@@ -1901,20 +2026,73 @@
 * **disableMInteractivesBelow** -> [Material](Material)<br />
 	* **content** : [Material](Material)<br />
 
+* **blockMInteractives** -> [Material](Material)<br />
+	Helper to create event blocker layer above element<br />
+	* **content** : [Material](Material)<br />
+
 * **MMouseWheelInteractive** -> [Material](Material)<br />
 	* **m** : [Material](Material)<br />
 	* **deltaX** : (double) -> bool<br />
 	* **deltaY** : (double) -> bool<br />
 
 * **M3DStage** -> [Material](Material)<br />
-	* **scene** : F3DObject<br />
-	* **camera** : F3DObject<br />
+	* **scene** : [F3DObject](F3DObject)<br />
+	* **camera** : [F3DObject](F3DObject)<br />
 	* **size** : [Material](Material)<br />
-	* **style** : \[ F3DStageStyle \]<br />
+	* **style** : \[ [F3DStageStyle](F3DStageStyle) \]<br />
 
 * **MCanvas** -> [Material](Material)<br />
 	Draws content with 'canvas' renderer<br />
 	Works only in js with 'html' renderer, for other targets identical to regular clip<br />
 	WARNING: Doesn't support native widgets making it applicable only to groups of graphical objects<br />
+	* **content** : [Material](Material)<br />
+
+* **MDecorator** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+	* **decorators** : \[ Pair\<[Transform](Transform)\<bool\>, ([Transform](Transform)\<WidthHeight\>) -> [Material](Material)\> \]<br />
+	* **above** : bool<br />
+
+* **MSafeArea** -> [Material](Material)<br />
+	Area with borders equal to device notch or other screen inbounds<br />
+	* **m** : [Material](Material)<br />
+
+* **MSafeAreaLeft** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
+* **MSafeAreaTop** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
+* **MSafeAreaRight** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
+* **MSafeAreaBottom** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
+* **MMoveClip** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+	* **fn** : ([Tropic](Tropic)) -> void<br />
+
+* **MIfFits** -> [Material](Material)<br />
+	Shows fullSizeContent only if available space is greater than minimum size required to show it<br />
+	Otherwise shows reducedSizeContent<br />
+	* **fullSizeContent** : [Material](Material)<br />
+	* **reducedSizeContent** : [Material](Material)<br />
+
+* **MIfFitsWidth** -> [Material](Material)<br />
+	* **fullSizeContent** : [Material](Material)<br />
+	* **reducedSizeContent** : [Material](Material)<br />
+
+* **MIfFitsHeight** -> [Material](Material)<br />
+	* **fullSizeContent** : [Material](Material)<br />
+	* **reducedSizeContent** : [Material](Material)<br />
+
+* **MShowIfFits** -> [Material](Material)<br />
+	Shows content only if available space is greater than minimum size required to show it<br />
+	* **content** : [Material](Material)<br />
+
+* **MShowIfFitsWidth** -> [Material](Material)<br />
+	* **content** : [Material](Material)<br />
+
+* **MShowIfFitsHeight** -> [Material](Material)<br />
 	* **content** : [Material](Material)<br />
 

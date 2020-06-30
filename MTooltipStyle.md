@@ -13,13 +13,11 @@
 	Background style of the popup<br />
 	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
 
-* **MLeft**<br />
+* **MBlockHover**<br />
+	Blocks hover to underlying elements<br />
 
-* **MRight**<br />
-
-* **MTop**<br />
-
-* **MBottom**<br />
+* **MTooltipAlignment**<br />
+	* **type** : [MTooltipAlignmentType](MTooltipAlignmentType)<br />
 
 * **MLightBackground**<br />
 	Change material dark/light theme<br />

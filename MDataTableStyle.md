@@ -65,7 +65,7 @@
 	* **index** : DynamicBehaviour\<int\><br />
 
 * **MHeaderActions**<br />
-	Adds an additional header to table. Avoid using height fillers in actions when MPaginationAutoScaling is present.<br />
+	Adds an additional header to table or replaces current. Avoid using height fillers in actions when MPaginationAutoScaling is present.<br />
 	* **actions** : [Material](Material)<br />
 	* **style** : \[ [MDataTableHeaderActionsStyle](MDataTableHeaderActionsStyle) \]<br />
 
@@ -87,6 +87,9 @@
 	Disable any mouse interaction without making component disabled<br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
 
+* **MRowSpacing**<br />
+	* **spacing** : double<br />
+
 * **MNoSeparators**<br />
 
 * **MNoFooter**<br />
@@ -100,8 +103,10 @@
 	* **enabled** : [Transform](Transform)\<bool\><br />
 
 * **TScrollEnabled**<br />
+	* **enabled** : [Transform](Transform)\<bool\><br />
 
 * **TScrollPosition**<br />
+	* **position** : DynamicBehaviour\<Point\><br />
 
 * **MListReorder**<br />
 	* **order** : DynamicBehaviour\<\[ int \]\><br />
@@ -111,9 +116,9 @@
 	Hide "drag_handle" icon which added automatically by MListReorder style<br />
 
 * **MHeaderStyle**<br />
-	Style to define DataTable columns background and text style<br />
+	Style to define DataTable headers background and text style. textStyleSelected is useless, it is here for compability reasons.<br />
 	* **background** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
-	* **textStyle** : \[ [MTextStyle](MTextStyle) \]<br />
+	* **textStyle** : \[ [MEllipsisTextStyle](MEllipsisTextStyle) \]<br />
 	* **textStyleSelected** : \[ [MTextStyle](MTextStyle) \]<br />
 
 * **MFixedRow**<br />
@@ -152,4 +157,9 @@
 
 * **MDataTableInnerScroll**<br />
 	* **mode** : [MDataTableScrollMode](MDataTableScrollMode)<br />
+	* **style** : \[ [MScrollStyle](MScrollStyle) \]<br />
+
+* **MEnabled**<br />
+	Disables inner clickable materials in most of the components<br />
+	* **enabled** : [Transform](Transform)\<bool\><br />
 

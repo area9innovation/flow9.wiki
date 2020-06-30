@@ -3,7 +3,7 @@
 ### **MCarouselMaximizeStyle**<br />
 
 * **MNoProgress**<br />
-	defaults to 0.5<br />
+	Disable first and last chevrons. Doesn`t work for loop scroll.<br />
 
 * **MNoChevrons**<br />
 	useful in case buttons not visible on white images, defaults to MWhite<br />

@@ -9,6 +9,9 @@
 * **Blur**<br />
 
 * **TScrollInspectVisible**<br />
+	Provide insight into what is currently visible.<br />
+	* **topleft** : DynamicBehaviour\<Point\><br />
+	* **widthHeight** : DynamicBehaviour\<WidthHeight\><br />
 
 * **MShowAllLabels**<br />
 	Fill, FillOpacity, Blur - for background<br />

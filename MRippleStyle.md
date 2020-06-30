@@ -11,6 +11,7 @@
 	* **opacity** : [Transform](Transform)\<double\><br />
 
 * **MRippleType**<br />
+	Inspector<br />
 	Type of the ripple animation<br />
 	* **type** : [Transform](Transform)\<[RippleType](RippleType)\><br />
 
@@ -40,4 +41,8 @@
 * **MEnabled**<br />
 	Disables inner clickable materials in most of the components<br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
+
+* **MRipplePercents**<br />
+	* **growth** : DynamicBehaviour\<double\><br />
+	* **fade** : DynamicBehaviour\<double\><br />
 

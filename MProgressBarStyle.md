@@ -16,3 +16,11 @@
 	* **width** : double<br />
 	* **height** : double<br />
 
+* **MDuration**<br />
+	* **duration** : [Transform](Transform)\<double\><br />
+
+* **MBezier**<br />
+	* **bezier** : [Transform](Transform)\<CubicBezierEasing\><br />
+
+* **MNoAnimation**<br />
+

@@ -28,3 +28,6 @@
 	Override zoom factor (will be used if it is more than automatically calculated)<br />
 	* **scale** : [Transform](Transform)\<double\><br />
 
+* **TTweakNoLeftTopLimit**<br />
+	Do not pin content to left top box corner if content is bigger that box<br />
+

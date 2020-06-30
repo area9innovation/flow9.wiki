@@ -2,7 +2,16 @@
 
 ### **FParagraphStyle**<br />
 
+* **[FTextStyle](FTextStyle)**<br />
 * **CharacterStyle**<br />
+
+	* **FDynamicColor**<br />
+		* **color** : [Transform](Transform)\<int\><br />
+
+* **TagName**<br />
+
+* **LangAttribute**<br />
+
 
 * **ParagraphWidth**<br />
 	Max width of the paragraph<br />
@@ -18,7 +27,7 @@
 
 * **ParagraphMetrics**<br />
 	Get paragraph metrics<br />
-	* **fn** : (FormMetrics) -> void<br />
+	* **fn** : (FFormMetrics) -> void<br />
 
 * **ParagraphEllipsis**<br />
 	Paragraph ellipsis bound by width from ParagraphWidth and lines count<br />

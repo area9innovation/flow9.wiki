@@ -5,3 +5,5 @@
 [VolumeControl()] by default<br />
 * **BasicPlayerControl**<br />
 
+* **SubtitlesControl**<br />
+

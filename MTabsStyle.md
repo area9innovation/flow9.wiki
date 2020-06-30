@@ -56,6 +56,7 @@
 
 * **MTabsPanelButton**<br />
 	* **button** : [Material](Material)<br />
+	* **alignRight** : bool<br />
 
 * **MTabsAddAction**<br />
 	* **action** : (int) -> [Material](Material)<br />
@@ -74,6 +75,9 @@
 	Do not add a scroller for the content area<br />
 
 * **TScrollInspectVisible**<br />
+	Provide insight into what is currently visible.<br />
+	* **topleft** : DynamicBehaviour\<Point\><br />
+	* **widthHeight** : DynamicBehaviour\<WidthHeight\><br />
 
 * **MWidth**<br />
 	* **width** : double<br />
@@ -91,4 +95,7 @@
 	* **notSelectedColor** : [MColor](MColor)<br />
 
 * **MTabsIconLeftAlign**<br />
+
+* **MTabsAlign**<br />
+	* **direction** : CommonAlignment<br />
 

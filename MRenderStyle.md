@@ -63,6 +63,8 @@
 * **MFeedbackSnapshotEnabled**<br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
 
-* **MSetRTL**<br />
-	* **rtl** : bool<br />
+* **SetRTL**<br />
+
+* **MForceRenderOnLangChangedEnabled**<br />
+	* **enabled** : DynamicBehaviour\<bool\><br />
 

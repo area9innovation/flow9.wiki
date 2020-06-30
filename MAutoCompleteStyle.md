@@ -218,10 +218,24 @@
 * **MInputNoLeftBorder**<br />
 	Set 0. to left border.<br />
 
-* **MSuggestionsOnTop**<br />
-	Puts suggestions area on top of input<br />
+* **MSuggestionsPlacement**<br />
+	Defines suggestions area`s location.<br />
+	  MTop/MBottom are strict ones.<br />
+	  MTryTopFirst/MTryBottomFirst will relocate suggestions area in case of limited available space.<br />
+	* **type** : [MSuggestionsPlacementType](MSuggestionsPlacementType)<br />
 
 * **MSuggestionInLine**<br />
 	Shows the best suggestion into input area. It may be approved by "enter"<br />
 	* **showPopup** : bool<br />
+
+* **MAutoCompleteStartSearch**<br />
+	Shows suggestions only if content length >= minChars and wait milliseconds after last key event.<br />
+	(0, 0) by default<br />
+	* **minChars** : int<br />
+	* **wait** : int<br />
+
+* **MCustomPopup**<br />
+	* **offsetX** : Maybe\<[Transform](Transform)\<double\>\><br />
+	* **offsetY** : Maybe\<[Transform](Transform)\<double\>\><br />
+	* **width** : Maybe\<[Transform](Transform)\<double\>\><br />
 

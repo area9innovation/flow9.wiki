@@ -69,7 +69,7 @@
 	* **withPostfix** : bool<br />
 
 * **MLineLabels**<br />
-	Adds lines labels<br />
+	Adds lines labels. Use MPointLabelStyle to customize line label style.<br />
 
 * **WidthHeight**<br />
 	* **width** : double<br />
@@ -125,4 +125,8 @@
 * **MXAxisValuesTranslate**<br />
 	Move xAxis values<br />
 	* **point** : [Transform](Transform)\<Point\><br />
+
+* **MHidePoints**<br />
+
+* **EscapeHTML**<br />
 

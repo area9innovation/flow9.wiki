@@ -2,6 +2,8 @@
 
 ### **MIfFits**<br />
 
-Hide tropic if available size is less than material metrics<br />
-* **m** : [Material](Material)<br />
+Shows fullSizeContent only if available space is greater than minimum size required to show it<br />
+Otherwise shows reducedSizeContent<br />
+* **fullSizeContent** : [Material](Material)<br />
+* **reducedSizeContent** : [Material](Material)<br />
 

@@ -227,14 +227,6 @@ Tropic types<br />
 	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
 	* **size** : [Tropic](Tropic)<br />
 
-* **[TScrollable](TScrollable)**<br />
-	If content is smaller than maxbox, the content size wins. The content gets the fill size from maxbox<br />
-	[--Explain--] Could we remove this, as we already have tscroll.flow? Or probably just mark this as DEPRECATED or something like that<br />
-	* **content** : [Tropic](Tropic)<br />
-	* **maxbox** : [Tropic](Tropic)<br />
-	* **style** : ScrollableStyle<br />
-	* **state** : \[ [TScrollableState](TScrollableState) \]<br />
-
 * **[TAttach](TAttach)**<br />
 	Given a ghost, that defines resizing behaviour, construct a tropic with access to the metrics of the ghost.<br />
 	The size is given by the maximum of the ghost and the result.<br />
@@ -365,6 +357,12 @@ Tropic types<br />
 
 * **TSizedWidthHeight** -> [Tropic](Tropic)<br />
 	* **width** : [Transform](Transform)\<double\><br />
+	* **height** : [Transform](Transform)\<double\><br />
+
+* **TSizedX** -> [Tropic](Tropic)<br />
+	* **width** : [Transform](Transform)\<double\><br />
+
+* **TSizedY** -> [Tropic](Tropic)<br />
 	* **height** : [Transform](Transform)\<double\><br />
 
 * **TAttachBox** -> [Tropic](Tropic)<br />
@@ -622,7 +620,7 @@ Tropic types<br />
 * **TFrameT** -> [Tropic](Tropic)<br />
 	* **margin** : [Transform](Transform)\<double\><br />
 	* **radius** : [Transform](Transform)\<double\><br />
-	* **style** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
+	* **style** : [Transform](Transform)\<\[ [TGraphicsStyle](TGraphicsStyle) \]\><br />
 	* **box** : [Tropic](Tropic)<br />
 
 * **TFrameCustom** -> [Tropic](Tropic)<br />
@@ -857,6 +855,17 @@ Tropic types<br />
 	* **content** : [Tropic](Tropic)<br />
 	* **height** : [Tropic](Tropic)<br />
 
+* **TScrollable** -> [Tropic](Tropic)<br />
+	---<br />
+	TScrollable - DEPRECATED, use TScroll<br />
+	---<br />
+	If content is smaller than maxbox, the content size wins. The content gets the fill size from maxbox<br />
+	[--Explain--] Could we remove this, as we already have tscroll.flow? Or probably just mark this as DEPRECATED or something like that<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **maxbox** : [Tropic](Tropic)<br />
+	* **style** : ScrollableStyle<br />
+	* **state** : \[ [TScrollableState](TScrollableState) \]<br />
+
 * **TScrollableWithBars** -> [Tropic](Tropic)<br />
 	TScrollable with extra margins for scroll bars at the right and bottom<br />
 	* **content** : [Tropic](Tropic)<br />
@@ -1019,6 +1028,14 @@ Tropic types<br />
 	* **text** : [Transform](Transform)\<string\><br />
 	* **style** : \[ [TParagraphStyle](TParagraphStyle) \]<br />
 
+* **THTMLText** -> [Tropic](Tropic)<br />
+	* **text** : string<br />
+	* **style** : \[ [TCharacterStyle](TCharacterStyle) \]<br />
+
+* **THTMLDynamicText** -> [Tropic](Tropic)<br />
+	* **text** : [Transform](Transform)\<string\><br />
+	* **style** : \[ [TParagraphStyle](TParagraphStyle) \]<br />
+
 * **TDebugMetrics** -> [Tropic](Tropic)<br />
 	TDebug that shows metrics on top of the tropic<br />
 	* **c** : int<br />
@@ -1028,12 +1045,32 @@ Tropic types<br />
 	* **c** : int<br />
 	* **tr** : [Tropic](Tropic)<br />
 
+* **TDebugRed** -> [Tropic](Tropic)<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TDebugGreen** -> [Tropic](Tropic)<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TDebugBlue** -> [Tropic](Tropic)<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TDebugPurple** -> [Tropic](Tropic)<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TDebugMetricsRed** -> [Tropic](Tropic)<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TDebugMetricsGreen** -> [Tropic](Tropic)<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TDebugMetricsBlue** -> [Tropic](Tropic)<br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TDebugMetricsPurple** -> [Tropic](Tropic)<br />
+	* **t** : [Tropic](Tropic)<br />
+
 * **TDebugConstruct** -> [Tropic](Tropic)<br />
 	* **tag** : string<br />
-	* **tr** : [Tropic](Tropic)<br />
-
-* **TIfFits** -> [Tropic](Tropic)<br />
-	Hide tropic if available size is less than tropic metrics<br />
 	* **tr** : [Tropic](Tropic)<br />
 
 * **TEvenGrid** -> [Tropic](Tropic)<br />
@@ -1068,6 +1105,10 @@ Tropic types<br />
 * **disableInteractivesBelow** -> [Tropic](Tropic)<br />
 	* **content** : [Tropic](Tropic)<br />
 
+* **blockInteractives** -> [Tropic](Tropic)<br />
+	Helper to create event blocker layer above element<br />
+	* **content** : [Tropic](Tropic)<br />
+
 * **TCheckeredRectangle** -> [Tropic](Tropic)<br />
 	Helpers to make checkered graphics<br />
 	* **style1** : \[ [TGraphicsStyle](TGraphicsStyle) \]<br />
@@ -1090,10 +1131,10 @@ Tropic types<br />
 	* **deltaY** : (double) -> bool<br />
 
 * **T3DStage** -> [Tropic](Tropic)<br />
-	* **scene** : F3DObject<br />
-	* **camera** : F3DObject<br />
+	* **scene** : [F3DObject](F3DObject)<br />
+	* **camera** : [F3DObject](F3DObject)<br />
 	* **size** : [Tropic](Tropic)<br />
-	* **style** : \[ F3DStageStyle \]<br />
+	* **style** : \[ [F3DStageStyle](F3DStageStyle) \]<br />
 
 * **THTMLStage** -> [Tropic](Tropic)<br />
 	* **wh** : [Transform](Transform)\<WidthHeight\><br />
@@ -1110,4 +1151,45 @@ Tropic types<br />
 	Works only in js with 'html' renderer, for other targets identical to regular clip<br />
 	WARNING: Doesn't support native widgets making it applicable only to groups of graphical objects<br />
 	* **content** : [Tropic](Tropic)<br />
+
+* **TShowKeepMetrics** -> [Tropic](Tropic)<br />
+	TShow that doesn't shrink in size after content is hidden<br />
+	Has empty size initially if content is hidden<br />
+	* **show** : [Transform](Transform)\<bool\><br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **TIfFits** -> [Tropic](Tropic)<br />
+	Shows fullSizeContent only if available space is greater than minimum size required to show it,<br />
+	Otherwise shows reducedSizeContent<br />
+	* **fullSizeContent** : [Tropic](Tropic)<br />
+	* **reducedSizeContent** : [Tropic](Tropic)<br />
+
+* **TIfFitsWidth** -> [Tropic](Tropic)<br />
+	* **fullSizeContent** : [Tropic](Tropic)<br />
+	* **reducedSizeContent** : [Tropic](Tropic)<br />
+
+* **TIfFitsHeight** -> [Tropic](Tropic)<br />
+	* **fullSizeContent** : [Tropic](Tropic)<br />
+	* **reducedSizeContent** : [Tropic](Tropic)<br />
+
+* **TShowIfFits** -> [Tropic](Tropic)<br />
+	Shows content only if available space is greater than minimum size required to show it<br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **TShowIfFitsWidth** -> [Tropic](Tropic)<br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **TShowIfFitsHeight** -> [Tropic](Tropic)<br />
+	* **content** : [Tropic](Tropic)<br />
+
+* **TRenderable** -> [Tropic](Tropic)<br />
+	Detect is tropic inside viewbox<br />
+	* **renderable** : DynamicBehaviour\<bool\><br />
+	* **t** : [Tropic](Tropic)<br />
+
+* **TScroll** -> [Tropic](Tropic)<br />
+	* **manager** : TManager<br />
+	* **content** : [Tropic](Tropic)<br />
+	* **box** : [Tropic](Tropic)<br />
+	* **style** : \[ [TScrollStyle](TScrollStyle) \]<br />
 

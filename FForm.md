@@ -184,3 +184,9 @@
 	WARNING: Doesn't support native widgets making it applicable only to groups of graphical objects<br />
 	* **content** : [FForm](FForm)<br />
 
+* **F3DStage** -> [FForm](FForm)<br />
+	* **wh** : [Transform](Transform)\<WidthHeight\><br />
+	* **scene** : [F3DObject](F3DObject)<br />
+	* **camera** : [F3DObject](F3DObject)<br />
+	* **style** : \[ [F3DStageStyle](F3DStageStyle) \]<br />
+

@@ -58,6 +58,9 @@
 * **MGrabDelay**<br />
 	* **delay** : int<br />
 
-* **MDisablePassingClicks**<br />
+* **MDragLowestPriority**<br />
 	300 ms by default<br />
+	Handle click events in the content primarily.<br />
+
+* **MDisablePassingClicks**<br />
 

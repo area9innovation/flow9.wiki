@@ -5,6 +5,7 @@
 * **MStandardMode**<br />
 
 * **MGluedFirstColumnMode**<br />
+	* **style** : \[ [MGluedFirstColumnModeStyle](MGluedFirstColumnModeStyle) \]<br />
 
 * **MLiftedFirstColumnMode**<br />
 

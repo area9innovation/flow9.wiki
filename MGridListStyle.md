@@ -32,3 +32,6 @@
 	* **enabled** : [Transform](Transform)\<bool\><br />
 	* **onClick** : (int) -> void<br />
 
+* **MOrdered**<br />
+	* **ordered** : bool<br />
+

@@ -37,6 +37,10 @@
 * **FAccessVisible**<br />
 	* **visible** : [Transform](Transform)\<bool\><br />
 
+* **TagName**<br />
+
+* **LangAttribute**<br />
+
 * **FAccessStyle** -> [FAccessProperty](FAccessProperty)<br />
 	* **name** : string<br />
 	* **value** : [Transform](Transform)\<string\><br />

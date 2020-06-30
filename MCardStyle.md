@@ -22,6 +22,9 @@ FillOpacity - background opacity<br />
 
 * **FillOpacity**<br />
 
+* **MWidthByContent**<br />
+	Sets column width by content width. Overrides "width" parameter and MMaxWidth.<br />
+
 * **MCardWidth**<br />
 	Width of the card or block<br />
 	* **width** : double<br />

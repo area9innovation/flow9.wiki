@@ -18,6 +18,7 @@
 	* **fn** : (**swiping** : bool) -> void<br />
 
 * **TCurrentInteractive**<br />
+	* **current** : DynamicBehaviour\<Maybe\<bool\>\><br />
 
 * **TPressed**<br />
 

@@ -27,11 +27,11 @@ Do not construct FSelect and friends directly - use the functions above instead.
 		* **subscribers** : DList\<(?) -> void\><br />
 
 
-* **FDisposable**<br />
+* **FConstructable**<br />
 
 * **fselect** -> [Transform](Transform)<br />
 	Example: fselect(b, FLift(\bv -> whatever));<br />
-	fselect and friends are distinct.<br />
+	fselect and friends are distinct for output value.<br />
 	* **b** : [Transform](Transform)\<??\><br />
 	* **fn** : [FFn](FFn)\<??, ?\><br />
 
@@ -113,9 +113,13 @@ Do not construct FSelect and friends directly - use the functions above instead.
 	* **fn** : (??, ???) -> [Transform](Transform)\<?\><br />
 
 * **fdisposable** -> [Transform](Transform)<br />
-	disp is called after last unsubcription from b Transform<br />
+	disposer is called after last unsubcription from b Transform<br />
 	* **b** : [Transform](Transform)\<?\><br />
-	* **disp** : () -> void<br />
+	* **disposer** : () -> void<br />
+
+* **fconstructable** -> [Transform](Transform)<br />
+	* **b** : [Transform](Transform)\<?\><br />
+	* **constructor** : () -> () -> void<br />
 
 * **faddition** -> [Transform](Transform)<br />
 	Common functions. Use FLift for other functions<br />
@@ -311,6 +315,9 @@ Do not construct FSelect and friends directly - use the functions above instead.
 
 * **fsumi** -> [Transform](Transform)<br />
 	* **v** : \[ [Transform](Transform)\<int\> \]<br />
+
+* **faverage** -> [Transform](Transform)<br />
+	* **a** : \[ [Transform](Transform)\<double\> \]<br />
 
 * **ftransistor** -> [Transform](Transform)<br />
 	* **g** : [Transform](Transform)\<bool\><br />

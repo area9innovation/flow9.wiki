@@ -6,6 +6,11 @@
 	If true fits in wh with correct aspect ratio<br />
 	* **keep** : [Transform](Transform)\<bool\><br />
 
+* **FVideoCoverBox**<br />
+	If true, fills the box, keeping aspect ratio. In case of video and box aspect ratios are not equal, video will be cropped.<br />
+	* **cover** : [Transform](Transform)\<bool\><br />
+	* **style** : \[ [FVideoCoverBoxStyle](FVideoCoverBoxStyle) \]<br />
+
 * **FVideoPlay**<br />
 	FVideoPlay and FVideoPosition can be changed outside and also are updated from player<br />
 	play is changed to false at the end of a video if loop is false<br />
@@ -34,6 +39,16 @@
 * **FVideoSubtitles**<br />
 	* **subtitles** : [Transform](Transform)\<VideoSubtitle\><br />
 
+* **FVideoSubtitlesAlignBottom**<br />
+
+* **FVideoSubtitlesBottomBorder**<br />
+	* **border** : double<br />
+
+* **FVideoSubtitlesScaleMode**<br />
+	Subtitles are scaling with video. -1. is for no limit<br />
+	* **min** : double<br />
+	* **max** : double<br />
+
 * **FVideoTimeRange**<br />
 	start, end are in seconds<br />
 	* **start** : [Transform](Transform)\<double\><br />
@@ -44,6 +59,10 @@
 
 * **FVideoRealSize**<br />
 	* **size** : DynamicBehaviour\<WidthHeight\><br />
+
+* **FInspectVideoArea**<br />
+	Inspects metrics of video clip itself<br />
+	* **metrics** : DynamicBehaviour\<FVideoAreaMetrics\><br />
 
 * **FVideoGetCurrentFrame**<br />
 	get current frame as base64 string<br />

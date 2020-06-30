@@ -17,6 +17,47 @@
 	* **active** : [Transform](Transform)\<bool\><br />
 
 * **[MButtonState](MButtonState)**<br />
+	* **[FAccessProperty](FAccessProperty)**<br />
+* **AccessRole**<br />
+
+* **AccessDescription**<br />
+
+* **AccessKbdShortcutString**<br />
+
+* **AccessSelectable**<br />
+
+* **AccessCallback**<br />
+
+* **AccessChildSelected**<br />
+
+* **AccessFocused**<br />
+
+* **AccessState**<br />
+
+		* **FAccessTabindex**<br />
+			* **tabindex** : [Transform](Transform)\<int\><br />
+
+		* **FAccessEnabled**<br />
+			* **enabled** : [Transform](Transform)\<bool\><br />
+
+		* **FAccessAttribute**<br />
+			* **name** : string<br />
+			* **value** : [Transform](Transform)\<string\><br />
+
+		* **FAccessTabOrder**<br />
+			* **tabOrder** : [Transform](Transform)\<\[ int \]\><br />
+
+		* **FAccessZorder**<br />
+			* **zOrder** : [Transform](Transform)\<int\><br />
+
+		* **FAccessVisible**<br />
+			* **visible** : [Transform](Transform)\<bool\><br />
+
+* **TagName**<br />
+
+* **LangAttribute**<br />
+
+
 	* **[MouseOnDownAroundState](MouseOnDownAroundState)**<br />
 		* **MOnClick**<br />
 			Only one type of MOnClick* is called when several conflicting styles are used.<br />
@@ -122,12 +163,6 @@
 		True by default<br />
 		* **enabled** : [Transform](Transform)\<bool\><br />
 
-* **AccessRole**<br />
-
-	* **FAccessAttribute**<br />
-		* **name** : string<br />
-		* **value** : [Transform](Transform)\<string\><br />
-
 	* **[MRippleStyle](MRippleStyle)**<br />
 		* **MRippleColor**<br />
 			Color of the ripple<br />
@@ -138,6 +173,7 @@
 			* **opacity** : [Transform](Transform)\<double\><br />
 
 		* **MRippleType**<br />
+			Inspector<br />
 			Type of the ripple animation<br />
 			* **type** : [Transform](Transform)\<[RippleType](RippleType)\><br />
 
@@ -167,6 +203,10 @@
 		* **MEnabled**<br />
 			Disables inner clickable materials in most of the components<br />
 			* **enabled** : [Transform](Transform)\<bool\><br />
+
+		* **MRipplePercents**<br />
+			* **growth** : DynamicBehaviour\<double\><br />
+			* **fade** : DynamicBehaviour\<double\><br />
 
 
 	* **MFocusOnDown**<br />
@@ -237,9 +277,6 @@
 		Wrap constructed MFocus and constructed content with MFocusGroup<br />
 		* **add** : bool<br />
 
-	* **MAccessOneWayConnection**<br />
-		* **focusedPopup** : bool<br />
-
 	* **MGetFocus**<br />
 		Get contructed inside the component MFocus<br />
 		* **getFn** : (MFocus) -> void<br />
@@ -274,6 +311,7 @@
 		```
 		MLetterIcon("M", [], [])
 		```
+		shows "99+" for value > 99<br />
 		Best with single-letter text<br />
 		* **text** : string<br />
 		* **iconStyle** : \[ [MIconStyle](MIconStyle) \]<br />
@@ -287,6 +325,8 @@
 	* **shade** : int<br />
 	* **accent** : bool<br />
 
+* **FillOpacity**<br />
+
 * **MOnClose**<br />
 	Should MChip be hidden after press on close button<br />
 	* **close** : () -> bool<br />
@@ -297,4 +337,12 @@
 
 * **MWidth**<br />
 	* **width** : double<br />
+
+* **MNewChip**<br />
+
+* **MUnselectedColor**<br />
+	updated chip style. Use "new" url-parameter also.<br />
+	* **color** : [MColor](MColor)<br />
+
+* **MOutlined**<br />
 

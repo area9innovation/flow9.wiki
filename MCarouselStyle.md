@@ -26,7 +26,7 @@
 	* **color** : [MColor](MColor)<br />
 
 * **MNoProgress**<br />
-	defaults to 0.5<br />
+	Disable first and last chevrons. Doesn`t work for loop scroll.<br />
 
 * **MProgressAtBottom**<br />
 	hide progress circles<br />
@@ -43,9 +43,8 @@
 	Disables inner clickable materials in most of the components<br />
 	* **enabled** : [Transform](Transform)\<bool\><br />
 
-* **MAnimationDuration**<br />
-	Disable first and last chevrons. Doesn`t work for loop scroll.<br />
-	* **seconds** : [Transform](Transform)\<double\><br />
+* **MDuration**<br />
+	* **duration** : [Transform](Transform)\<double\><br />
 
 * **MCarouselNoContentScaling**<br />
 
@@ -75,6 +74,7 @@
 	* **style** : \[ [MCarouselMaximizeStyle](MCarouselMaximizeStyle) \]<br />
 
 * **TCurrentInteractive**<br />
+	* **current** : DynamicBehaviour\<Maybe\<bool\>\><br />
 
 * **MCarouselHeightByContent**<br />
 	Ignore golden ratio and available height, crop by maximum content height instead.<br />

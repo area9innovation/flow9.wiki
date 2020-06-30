@@ -12,6 +12,9 @@
 		* **shade** : int<br />
 		* **accent** : bool<br />
 
+	* **MDynamicColor**<br />
+		* **color** : [Transform](Transform)\<[MColor](MColor)\><br />
+
 	* **MTextDisabled**<br />
 
 * **Underlined**<br />
@@ -19,6 +22,10 @@
 * **EscapeHTML**<br />
 
 * **LetterSpacing**<br />
+
+* **TagName**<br />
+
+* **LangAttribute**<br />
 
 
 * **MFullWidth**<br />

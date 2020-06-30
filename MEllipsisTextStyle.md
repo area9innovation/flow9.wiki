@@ -13,6 +13,9 @@
 			* **shade** : int<br />
 			* **accent** : bool<br />
 
+		* **MDynamicColor**<br />
+			* **color** : [Transform](Transform)\<[MColor](MColor)\><br />
+
 		* **MTextDisabled**<br />
 
 * **Underlined**<br />
@@ -20,6 +23,10 @@
 * **EscapeHTML**<br />
 
 * **LetterSpacing**<br />
+
+* **TagName**<br />
+
+* **LangAttribute**<br />
 
 
 	* **MShowTooltip**<br />
@@ -48,10 +55,15 @@
 	400. by default<br />
 	* **isTruncated** : DynamicBehaviour\<bool\><br />
 
+* **CenterAlign**<br />
+
 * **RightAlign**<br />
 
 * **MFullWidth**<br />
 	Style for expand space between columns to full width<br />
 
 * **InterlineSpacing**<br />
+
+* **MTextVariants**<br />
+	* **variants** : \[ string \]<br />
 
