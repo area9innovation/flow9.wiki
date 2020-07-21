@@ -1073,6 +1073,9 @@ Tropic types<br />
 	* **tag** : string<br />
 	* **tr** : [Tropic](Tropic)<br />
 
+* **TDebugInteractive** -> [Tropic](Tropic)<br />
+	* **tr** : [Tropic](Tropic)<br />
+
 * **TEvenGrid** -> [Tropic](Tropic)<br />
 	* **content** : \[\[ [Tropic](Tropic) \]\]<br />
 

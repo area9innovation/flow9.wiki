@@ -5,15 +5,52 @@
 * **[MDropDownMenuStyle](MDropDownMenuStyle)**<br />
 	* **[MMenuStyle](MMenuStyle)**<br />
 		* **[MListStyle](MListStyle)**<br />
-			* **[MColor](MColor)**<br />
-				https://www.google.com/design/spec/style/color.html#color-color-palette<br />
-				To construct a color, use one of the functions below<br />
-				* **color** : [MColorName](MColorName)<br />
-				* **shade** : int<br />
-				* **accent** : bool<br />
+			* **[MThemeColor](MThemeColor)**<br />
+				* **[MColor](MColor)**<br />
+					https://www.google.com/design/spec/style/color.html#color-color-palette<br />
+					To construct a color, use one of the functions below<br />
+					* **color** : [MColorName](MColorName)<br />
+					* **shade** : int<br />
+					* **accent** : bool<br />
+
+				* **MPrimaryColor**<br />
+
+				* **MPrimaryVariantColor**<br />
+
+				* **MSecondaryColor**<br />
+
+				* **MSecondaryVariantColor**<br />
+
+				* **MBackgroundColor**<br />
+
+				* **MSurfaceColor**<br />
+
+				* **MToolbarColor**<br />
+
+				* **MErrorColor**<br />
+
+				* **MOnPrimaryColor**<br />
+
+				* **MOnSecondaryColor**<br />
+
+				* **MOnBackgroundColor**<br />
+
+				* **MOnSurfaceColor**<br />
+
+				* **MOnToolbarColor**<br />
+
+				* **MOnErrorColor**<br />
+
+				* **MContrastingTextColor**<br />
+					* **background** : [MThemeColor](MThemeColor)<br />
+
+				* **MThemedColor**<br />
+					* **light** : [MColor](MColor)<br />
+					* **dark** : [MColor](MColor)<br />
+
 
 			* **MSelectedColor**<br />
-				* **color** : [MColor](MColor)<br />
+				* **color** : [MThemeColor](MThemeColor)<br />
 
 			* **MBackgroundStyle**<br />
 				Background style of the popup<br />
@@ -93,6 +130,10 @@
 					* **enabled** : [Transform](Transform)\<bool\><br />
 
 				* **FAccessAttribute**<br />
+					* **name** : string<br />
+					* **value** : [Transform](Transform)\<string\><br />
+
+				* **FAccessStyle**<br />
 					* **name** : string<br />
 					* **value** : [Transform](Transform)\<string\><br />
 
@@ -218,7 +259,7 @@
 			* **[MRippleStyle](MRippleStyle)**<br />
 				* **MRippleColor**<br />
 					Color of the ripple<br />
-					* **color** : [Transform](Transform)\<[MColor](MColor)\><br />
+					* **color** : [Transform](Transform)\<[MThemeColor](MThemeColor)\><br />
 
 				* **MRippleOpacity**<br />
 					Opacity of the ripple<br />
@@ -263,6 +304,10 @@
 
 			* **MFocusOnDown**<br />
 				Set focus to true on mouse down inside<br />
+				* **enabled** : ref bool<br />
+
+			* **MKeepFocusOnDown**<br />
+				Doen't drop focus on mouse down inside<br />
 				* **enabled** : ref bool<br />
 
 			* **MHighlightOnFocus**<br />
@@ -457,6 +502,8 @@
 		* **opacity** : [Transform](Transform)\<double\><br />
 
 	* **MNonSpecifiedAlwaysOnTop**<br />
+
+	* **MOutlined**<br />
 
 
 * **MGroups**<br />

@@ -84,6 +84,10 @@
 		* **name** : string<br />
 		* **value** : [Transform](Transform)\<string\><br />
 
+	* **FAccessStyle**<br />
+		* **name** : string<br />
+		* **value** : [Transform](Transform)\<string\><br />
+
 	* **FAccessTabOrder**<br />
 		* **tabOrder** : [Transform](Transform)\<\[ int \]\><br />
 

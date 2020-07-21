@@ -1,6 +1,6 @@
 ## Flow Wiki<br />
 
-### **MBackgroundColor**<br />
+### **MErrorMColor**<br />
 
 * **lightBackground** : bool<br />
 

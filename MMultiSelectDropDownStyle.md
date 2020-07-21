@@ -20,8 +20,8 @@
 	* **style** : \[ [MTextStyle](MTextStyle) \]<br />
 
 * **MSelectedItemStyle**<br />
-	* **textColor** : [MColor](MColor)<br />
-	* **bgColor** : [MColor](MColor)<br />
+	* **textColor** : [MThemeColor](MThemeColor)<br />
+	* **bgColor** : [MThemeColor](MThemeColor)<br />
 
 * **MOnItemClick**<br />
 	"Pick" by default<br />
@@ -60,4 +60,6 @@
 * **MMenuLineBorders**<br />
 	Left/right borders<br />
 	* **borders** : double<br />
+
+* **MOutlined**<br />
 

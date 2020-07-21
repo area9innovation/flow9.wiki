@@ -11,7 +11,7 @@
 
 * **MInputErrorColor**<br />
 	error color (MErrorColor by default)<br />
-	* **color** : [Transform](Transform)\<[MColor](MColor)\><br />
+	* **color** : [Transform](Transform)\<[MThemeColor](MThemeColor)\><br />
 
 * **MRequiredField**<br />
 	Required Field<br />

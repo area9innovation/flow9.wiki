@@ -4,7 +4,7 @@
 
 * **MRippleColor**<br />
 	Color of the ripple<br />
-	* **color** : [Transform](Transform)\<[MColor](MColor)\><br />
+	* **color** : [Transform](Transform)\<[MThemeColor](MThemeColor)\><br />
 
 * **MRippleOpacity**<br />
 	Opacity of the ripple<br />

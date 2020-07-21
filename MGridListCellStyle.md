@@ -10,11 +10,11 @@
 
 * **MGridListTextColor**<br />
 	Header/footer text color<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MGridListHeaderFooterColor**<br />
 	Header/footer background color<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **FillOpacity**<br />
 

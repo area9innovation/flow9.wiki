@@ -115,6 +115,13 @@
 		* **near** : [Transform](Transform)\<double\><br />
 		* **far** : [Transform](Transform)\<double\><br />
 
+	* **F3DOrthographicCamera**<br />
+		* **width** : [Transform](Transform)\<double\><br />
+		* **height** : [Transform](Transform)\<double\><br />
+		* **near** : [Transform](Transform)\<double\><br />
+		* **far** : [Transform](Transform)\<double\><br />
+		* **zoom** : [Transform](Transform)\<double\><br />
+
 
 * **[F3DLight](F3DLight)**<br />
 	* **F3DPointLight**<br />
@@ -253,6 +260,11 @@
 	* **parameters** : \[ KeyValue \]<br />
 
 * **[F3DEmpty](F3DEmpty)**<br />
+
+* **F3DIf** -> [F3DObject](F3DObject)<br />
+	* **condition** : [Transform](Transform)\<bool\><br />
+	* **then** : [F3DObject](F3DObject)<br />
+	* **elset** : [F3DObject](F3DObject)<br />
 
 * **F3DSelect** -> [F3DObject](F3DObject)<br />
 	* **t** : [Transform](Transform)\<?\><br />

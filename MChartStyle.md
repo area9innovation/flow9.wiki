@@ -101,8 +101,8 @@
 	* **style** : \[\[ [MLineStyle](MLineStyle) \]\]<br />
 
 * **MLinesColors**<br />
-	Obsolete. Use MColor into MChartLinesStyle instead of it. Needs for backward compatibility into cog9platform.<br />
-	* **colors** : \[ [MColor](MColor) \]<br />
+	Obsolete. Use MThemeColor into MChartLinesStyle instead of it. Needs for backward compatibility into cog9platform.<br />
+	* **colors** : \[ [MThemeColor](MThemeColor) \]<br />
 
 * **MXAxisValuesMove**<br />
 	Moving of the crossing point of the axes<br />

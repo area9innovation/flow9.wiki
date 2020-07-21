@@ -87,15 +87,52 @@
 			* **sources** : \[ FVideoSource \]<br />
 
 
-	* **[MColor](MColor)**<br />
-		https://www.google.com/design/spec/style/color.html#color-color-palette<br />
-		To construct a color, use one of the functions below<br />
-		* **color** : [MColorName](MColorName)<br />
-		* **shade** : int<br />
-		* **accent** : bool<br />
+	* **[MThemeColor](MThemeColor)**<br />
+		* **[MColor](MColor)**<br />
+			https://www.google.com/design/spec/style/color.html#color-color-palette<br />
+			To construct a color, use one of the functions below<br />
+			* **color** : [MColorName](MColorName)<br />
+			* **shade** : int<br />
+			* **accent** : bool<br />
+
+		* **MPrimaryColor**<br />
+
+		* **MPrimaryVariantColor**<br />
+
+		* **MSecondaryColor**<br />
+
+		* **MSecondaryVariantColor**<br />
+
+		* **MBackgroundColor**<br />
+
+		* **MSurfaceColor**<br />
+
+		* **MToolbarColor**<br />
+
+		* **MErrorColor**<br />
+
+		* **MOnPrimaryColor**<br />
+
+		* **MOnSecondaryColor**<br />
+
+		* **MOnBackgroundColor**<br />
+
+		* **MOnSurfaceColor**<br />
+
+		* **MOnToolbarColor**<br />
+
+		* **MOnErrorColor**<br />
+
+		* **MContrastingTextColor**<br />
+			* **background** : [MThemeColor](MThemeColor)<br />
+
+		* **MThemedColor**<br />
+			* **light** : [MColor](MColor)<br />
+			* **dark** : [MColor](MColor)<br />
+
 
 	* **MPlayerBackground**<br />
-		* **color** : [MColor](MColor)<br />
+		* **color** : [MThemeColor](MThemeColor)<br />
 
 	* **MEnabled**<br />
 		Disables inner clickable materials in most of the components<br />
@@ -107,7 +144,6 @@
 	* **MPlayerPanelAutoHide**<br />
 
 	* **MPlayerControls**<br />
-		Hides panel 1 sec after playing was started, returns it on pause.<br />
 		* **controls** : \[ [MPlayerControl](MPlayerControl) \]<br />
 
 	* **MPlayerVisibleRange**<br />
@@ -118,6 +154,9 @@
 	* **MAnimatedSubtitles**<br />
 		* **subtitles** : [Transform](Transform)\<VideoSubtitle\><br />
 		* **style** : \[ [MAnimatedSubtitleStyle](MAnimatedSubtitleStyle) \]<br />
+
+	* **MPlayerDisableKeyboardShortcuts**<br />
+		Hides panel 1 sec after playing was started, returns it on pause.<br />
 
 
 * **MWidth**<br />

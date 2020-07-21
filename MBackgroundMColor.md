@@ -1,6 +1,6 @@
 ## Flow Wiki<br />
 
-### **MDialogColor**<br />
+### **MBackgroundMColor**<br />
 
 * **lightBackground** : bool<br />
 

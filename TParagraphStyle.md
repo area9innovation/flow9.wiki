@@ -60,6 +60,9 @@
 	* **top** : double<br />
 	* **bottom** : double<br />
 
+* **FullWidth**<br />
+	Paragraph takes all available width<br />
+
 * **[TCharacterStyle](TCharacterStyle)**<br />
 	* **[FTextStyle](FTextStyle)**<br />
 * **CharacterStyle**<br />

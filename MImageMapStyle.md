@@ -3,10 +3,10 @@
 ### **MImageMapStyle**<br />
 
 * **MIMHoverColor**<br />
-	* **c** : [MColor](MColor)<br />
+	* **c** : [MThemeColor](MThemeColor)<br />
 
 * **MIMSelectedColor**<br />
-	* **c** : [MColor](MColor)<br />
+	* **c** : [MThemeColor](MThemeColor)<br />
 
 * **MIMDisableHoverBorder**<br />
 

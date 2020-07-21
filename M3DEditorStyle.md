@@ -41,7 +41,7 @@
 	* **visible** : DynamicBehaviour\<bool\><br />
 
 * **M3DEditorInteractive**<br />
-	Inspect or update guide bounding boxes visibility<br />
+	Switch between perspective and orthographic camera<br />
 	* **interactive** : DynamicBehaviour\<bool\><br />
 
 * **M3DEditorLoadFn**<br />
@@ -56,12 +56,20 @@
 	Fn called in "Save Scene" menu item, default is saveFileClient<br />
 	* **fn** : ref Maybe\<(**includeCamera** : bool) -> string\><br />
 
-* **M3DEditorPropertiesFn**<br />
+* **M3DEditorObjectPropertiesFn**<br />
 	Fn to obtain current scene Json<br />
 	* **fn** : ref Maybe\<(**object3d** : native) -> \[ Pair\<string, [Material](Material)\> \]\><br />
 
-* **M3DEditorParseFn**<br />
+* **M3DEditorGeometryPropertiesFn**<br />
 	Fn to obtain properties for any 3d object<br />
+	* **fn** : ref Maybe\<(**object3d** : native) -> \[ Pair\<string, [Material](Material)\> \]\><br />
+
+* **M3DEditorMaterialPropertiesFn**<br />
+	Fn to obtain geometry properties for any 3d object<br />
+	* **fn** : ref Maybe\<(**object3d** : native) -> [Transform](Transform)\<\[ Pair\<string, [Material](Material)\> \]\>\><br />
+
+* **M3DEditorParseFn**<br />
+	Fn to obtain material properties for any 3d object<br />
 	* **fn** : (**scene** : [F3DNative](F3DNative)) -> void<br />
 
 * **[F3DStageStyle](F3DStageStyle)**<br />

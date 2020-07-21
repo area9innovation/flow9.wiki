@@ -11,11 +11,11 @@
 
 * **MCarouselTextColor**<br />
 	defaults to 1<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MCarouselFooterColor**<br />
 	defaults to MWhite<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MCarouselFooterOpacity**<br />
 	defaults to MGray(900)<br />
@@ -23,7 +23,7 @@
 
 * **MCarouselButtonsColor**<br />
 	defaults to 0.8<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MNoProgress**<br />
 	Disable first and last chevrons. Doesn`t work for loop scroll.<br />
@@ -33,8 +33,8 @@
 
 * **MProgressColors**<br />
 	progress circles at the bottom of carousel<br />
-	* **active** : [MColor](MColor)<br />
-	* **inactive** : [MColor](MColor)<br />
+	* **active** : [MThemeColor](MThemeColor)<br />
+	* **inactive** : [MThemeColor](MThemeColor)<br />
 
 * **MNoChevrons**<br />
 	useful in case buttons not visible on white images, defaults to MWhite<br />

@@ -29,3 +29,7 @@
 * **MReorderCustomDraggingOrder**<br />
 	Custom drop spot for items<br />
 
+* **MDragLowestPriority**<br />
+	300 ms by default<br />
+	Handle click events in the content primarily.<br />
+

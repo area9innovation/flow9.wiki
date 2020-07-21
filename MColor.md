@@ -126,10 +126,10 @@ To construct a color, use one of the functions below<br />
 * **MAppBarColor** -> [MColor](MColor)<br />
 	* **lightBackground** : bool<br />
 
-* **MBackgroundColor** -> [MColor](MColor)<br />
+* **MBackgroundMColor** -> [MColor](MColor)<br />
 	* **lightBackground** : bool<br />
 
-* **MDialogColor** -> [MColor](MColor)<br />
+* **MSurfaceMColor** -> [MColor](MColor)<br />
 	* **lightBackground** : bool<br />
 
 * **MDefaultTextColor** -> [MColor](MColor)<br />
@@ -138,9 +138,11 @@ To construct a color, use one of the functions below<br />
 * **MCustomColor** -> [MColor](MColor)<br />
 	* **color** : int<br />
 
-* **MErrorColor** -> [MColor](MColor)<br />
+* **MErrorMColor** -> [MColor](MColor)<br />
+	* **lightBackground** : bool<br />
 
 * **MTextMColor** -> [MColor](MColor)<br />
+	What color should text have with this background color?<br />
 	* **m** : [MColor](MColor)<br />
 
 * **mCustomColor2MColor** -> [MColor](MColor)<br />
@@ -154,4 +156,11 @@ To construct a color, use one of the functions below<br />
 	* **color** : [MColor](MColor)<br />
 
 * **randomMColor** -> [MColor](MColor)<br />
+
+* **findMColor** -> [MColor](MColor)<br />
+	* **color** : int<br />
+
+* **findMColorWithBackground** -> [MColor](MColor)<br />
+	* **color** : int<br />
+	* **background** : int<br />
 

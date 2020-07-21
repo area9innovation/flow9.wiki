@@ -28,8 +28,11 @@ MRequiredField, MLabel replace corresponding inner autocomplete styles<br />
 
 * **MShowAnyItem**<br />
 
-* **MChangeOnClick**<br />
+* **MCustomAnyItem**<br />
 	Adds "Any" option. Doesn`t work with multi-selection.<br />
+	* **text** : string<br />
+
+* **MChangeOnClick**<br />
 
 * **MInputInspector**<br />
 	Changes selected only when click on autocomplete item.<br />

@@ -18,5 +18,5 @@
 	* **label** : string<br />
 	* **onClick** : () -> void<br />
 	* **textStyle** : \[ [MTextStyle](MTextStyle) \]<br />
-	* **bgColor** : [MColor](MColor)<br />
+	* **bgColor** : [MThemeColor](MThemeColor)<br />
 

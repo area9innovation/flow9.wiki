@@ -189,7 +189,7 @@
 * **[MColorPicker](MColorPicker)**<br />
 	[[/images/MColorPicker.png|MColorPicker]]<br />
 	```
-	MColorPicker(make(MBlue(500)), [])
+	MColorPicker(make(MPurpleA(700)), [])
 	```
 	* **color** : DynamicBehaviour\<[MColor](MColor)\><br />
 	* **style** : \[ [MColorPickerStyle](MColorPickerStyle) \]<br />
@@ -197,7 +197,7 @@
 * **[MColorPickerMultiSelect](MColorPickerMultiSelect)**<br />
 	[[/images/MColorPickerMultiSelect.png|MColorPickerMultiSelect]]<br />
 	```
-	MColorPickerMultiSelect(make(buildSet([MBlue(500), MRed(500)])), [])
+	MColorPickerMultiSelect(make(buildSet([MPurpleA(700), MRed(500)])), [])
 	```
 	* **colors** : DynamicBehaviour\<Set\<[MColor](MColor)\>\><br />
 	* **style** : \[ [MColorPickerMultiSelectStyle](MColorPickerMultiSelectStyle) \]<br />
@@ -280,7 +280,7 @@
 * **[MBaselineLines](MBaselineLines)**<br />
 	[[/images/MBaselineLines.png|MBaselineLines]]<br />
 	```
-	MBaselineCols([MBaselineLines([contentMaterial, contentMaterial2]), MBaselineLines([contentMaterial2, contentMaterial])])
+	MGrid([[contentMaterial, contentMaterial2], [contentMaterial2, contentMaterial]])
 	```
 	* **m** : \[ [Material](Material) \]<br />
 
@@ -883,7 +883,8 @@
 
 * **[MDynamicParagraph](MDynamicParagraph)**<br />
 	Overrides MColor<br />
-	MParagraphDynamic has unlimited width and behaves like filler. You can restrict width by MWidth style.<br />
+	MDynamicParagraph with CenterAlign()/RightAlign() has unlimited width and behaves like filler.<br />
+	Use FullWidth() to fill all available width by default<br />
 	* **text** : [Transform](Transform)\<string\><br />
 	* **style** : \[ [MParagraphStyle](MParagraphStyle) \]<br />
 
@@ -1306,6 +1307,7 @@
 
 
 * **MParagraph** -> [Material](Material)<br />
+	Restricts available width for paragraph.<br />
 	* **text** : string<br />
 	* **style** : \[ [MParagraphStyle](MParagraphStyle) \]<br />
 
@@ -1768,7 +1770,12 @@
 * **MDebugMetricsPurple** -> [Material](Material)<br />
 	* **m** : [Material](Material)<br />
 
+* **MDebugInteractive** -> [Material](Material)<br />
+	* **m** : [Material](Material)<br />
+
 * **MGroupWithoutMetrics** -> [Material](Material)<br />
+	MGroup with zero metrics<br />
+	Useful inside complicated components with lots of layers, metrics of which aren't used<br />
 	* **g** : \[ [Material](Material) \]<br />
 
 * **MGroup2WithoutMetrics** -> [Material](Material)<br />
@@ -2095,4 +2102,7 @@
 
 * **MShowIfFitsHeight** -> [Material](Material)<br />
 	* **content** : [Material](Material)<br />
+
+* **M3DEditorProperties2MTabs** -> [Material](Material)<br />
+	* **editor** : [M3DEditor](M3DEditor)<br />
 

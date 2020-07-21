@@ -152,6 +152,10 @@
 			* **name** : string<br />
 			* **value** : [Transform](Transform)\<string\><br />
 
+		* **FAccessStyle**<br />
+			* **name** : string<br />
+			* **value** : [Transform](Transform)\<string\><br />
+
 		* **FAccessTabOrder**<br />
 			* **tabOrder** : [Transform](Transform)\<\[ int \]\><br />
 
@@ -224,10 +228,15 @@
 	* **MZorder**<br />
 		* **zorder** : [Transform](Transform)\<int\><br />
 
+	* **MHintMarkerEnabled**<br />
+		Shows pulsing circle around some clickable elements. The circle will disappear on hover or after click on the element.<br />
+		False by default.<br />
+		* **enabled** : [Transform](Transform)\<bool\><br />
+
 	* **MaterialTheme**<br />
 		* **palette** : MaterialPalette<br />
 		* **shape** : MaterialShapeManager<br />
-		* **type** : MaterialTypeManager<br />
+		* **type** : MaterialFontManager<br />
 		* **enableAnimations** : bool<br />
 		* **enableRipple** : bool<br />
 
@@ -252,6 +261,8 @@
 		* **contentWH** : [Transform](Transform)\<WidthHeight\><br />
 		* **enabled** : [Transform](Transform)\<bool\><br />
 		* **scrollToFocusEnabled** : [Transform](Transform)\<bool\><br />
+
+* **THovering**<br />
 
 
 * **MEnabled**<br />

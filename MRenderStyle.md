@@ -49,7 +49,7 @@
 * **MaterialTheme**<br />
 	* **palette** : MaterialPalette<br />
 	* **shape** : MaterialShapeManager<br />
-	* **type** : MaterialTypeManager<br />
+	* **type** : MaterialFontManager<br />
 	* **enableAnimations** : bool<br />
 	* **enableRipple** : bool<br />
 

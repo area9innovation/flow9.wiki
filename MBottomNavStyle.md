@@ -18,10 +18,10 @@
 	Can expand and hide with TScrollInspectVisible<br />
 
 * **MActiveIconColor**<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MInactiveIconColor**<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MBottomNavStaticLabelSize**<br />
 	true by default for actions <= 3<br />

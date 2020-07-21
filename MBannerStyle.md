@@ -11,3 +11,6 @@
 	* **icon** : string<br />
 	* **style** : \[ [MIconStyle](MIconStyle) \]<br />
 
+* **MBannerTitleStyle**<br />
+	* **style** : \[ [MParagraphStyle](MParagraphStyle) \]<br />
+

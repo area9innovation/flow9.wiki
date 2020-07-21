@@ -24,6 +24,7 @@
 	* **zorderEnabled** : [Transform](Transform)\<bool\><br />
 	* **keysEnabled** : [Transform](Transform)\<bool\><br />
 	* **focusEnabled** : [Transform](Transform)\<bool\><br />
+	* **hintMarkerEnabled** : [Transform](Transform)\<bool\><br />
 	* **recordingEnabled** : [Transform](Transform)\<bool\><br />
 	* **selectionEnabled** : [Transform](Transform)\<bool\><br />
 	* **focused** : DynamicBehaviour\<bool\><br />

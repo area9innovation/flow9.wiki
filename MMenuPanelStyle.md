@@ -4,7 +4,7 @@
 
 MMenuPanelItems ::= MDropDownMenu, MMenu, MDropDown, MTextButton, MIconButton, MSeparator;<br />
 * **MMenuPanelBackground**<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MElevation**<br />
 	Elevation on focus (8. by default)<br />
@@ -50,6 +50,10 @@ MMenuPanelItems ::= MDropDownMenu, MMenu, MDropDown, MTextButton, MIconButton, M
 			* **enabled** : [Transform](Transform)\<bool\><br />
 
 		* **FAccessAttribute**<br />
+			* **name** : string<br />
+			* **value** : [Transform](Transform)\<string\><br />
+
+		* **FAccessStyle**<br />
 			* **name** : string<br />
 			* **value** : [Transform](Transform)\<string\><br />
 
@@ -125,10 +129,15 @@ MMenuPanelItems ::= MDropDownMenu, MMenu, MDropDown, MTextButton, MIconButton, M
 	* **MZorder**<br />
 		* **zorder** : [Transform](Transform)\<int\><br />
 
+	* **MHintMarkerEnabled**<br />
+		Shows pulsing circle around some clickable elements. The circle will disappear on hover or after click on the element.<br />
+		False by default.<br />
+		* **enabled** : [Transform](Transform)\<bool\><br />
+
 	* **MaterialTheme**<br />
 		* **palette** : MaterialPalette<br />
 		* **shape** : MaterialShapeManager<br />
-		* **type** : MaterialTypeManager<br />
+		* **type** : MaterialFontManager<br />
 		* **enableAnimations** : bool<br />
 		* **enableRipple** : bool<br />
 
@@ -153,5 +162,7 @@ MMenuPanelItems ::= MDropDownMenu, MMenu, MDropDown, MTextButton, MIconButton, M
 		* **contentWH** : [Transform](Transform)\<WidthHeight\><br />
 		* **enabled** : [Transform](Transform)\<bool\><br />
 		* **scrollToFocusEnabled** : [Transform](Transform)\<bool\><br />
+
+* **THovering**<br />
 
 

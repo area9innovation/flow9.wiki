@@ -8,19 +8,19 @@
 	* **size** : double<br />
 
 * **MWarningIconColor**<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MActiveIconColor**<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MInactiveIconColor**<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MEditIconColor**<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MCheckCircleIconColor**<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MBackButton**<br />
 	* **text** : string<br />

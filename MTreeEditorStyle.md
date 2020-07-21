@@ -31,6 +31,10 @@
 				* **name** : string<br />
 				* **value** : [Transform](Transform)\<string\><br />
 
+			* **FAccessStyle**<br />
+				* **name** : string<br />
+				* **value** : [Transform](Transform)\<string\><br />
+
 			* **FAccessTabOrder**<br />
 				* **tabOrder** : [Transform](Transform)\<\[ int \]\><br />
 
@@ -103,10 +107,15 @@
 		* **MZorder**<br />
 			* **zorder** : [Transform](Transform)\<int\><br />
 
+		* **MHintMarkerEnabled**<br />
+			Shows pulsing circle around some clickable elements. The circle will disappear on hover or after click on the element.<br />
+			False by default.<br />
+			* **enabled** : [Transform](Transform)\<bool\><br />
+
 		* **MaterialTheme**<br />
 			* **palette** : MaterialPalette<br />
 			* **shape** : MaterialShapeManager<br />
-			* **type** : MaterialTypeManager<br />
+			* **type** : MaterialFontManager<br />
 			* **enableAnimations** : bool<br />
 			* **enableRipple** : bool<br />
 
@@ -132,6 +141,8 @@
 			* **enabled** : [Transform](Transform)\<bool\><br />
 			* **scrollToFocusEnabled** : [Transform](Transform)\<bool\><br />
 
+* **THovering**<br />
+
 
 	* **MTreeSelection**<br />
 		* **selected** : DynamicBehaviour\<Set\<\[ int \]\>\><br />
@@ -152,12 +163,49 @@
 	* **MMultiSelection**<br />
 		* **selected** : DynamicBehaviour\<Set\<int\>\><br />
 
-	* **[MColor](MColor)**<br />
-		https://www.google.com/design/spec/style/color.html#color-color-palette<br />
-		To construct a color, use one of the functions below<br />
-		* **color** : [MColorName](MColorName)<br />
-		* **shade** : int<br />
-		* **accent** : bool<br />
+	* **[MThemeColor](MThemeColor)**<br />
+		* **[MColor](MColor)**<br />
+			https://www.google.com/design/spec/style/color.html#color-color-palette<br />
+			To construct a color, use one of the functions below<br />
+			* **color** : [MColorName](MColorName)<br />
+			* **shade** : int<br />
+			* **accent** : bool<br />
+
+		* **MPrimaryColor**<br />
+
+		* **MPrimaryVariantColor**<br />
+
+		* **MSecondaryColor**<br />
+
+		* **MSecondaryVariantColor**<br />
+
+		* **MBackgroundColor**<br />
+
+		* **MSurfaceColor**<br />
+
+		* **MToolbarColor**<br />
+
+		* **MErrorColor**<br />
+
+		* **MOnPrimaryColor**<br />
+
+		* **MOnSecondaryColor**<br />
+
+		* **MOnBackgroundColor**<br />
+
+		* **MOnSurfaceColor**<br />
+
+		* **MOnToolbarColor**<br />
+
+		* **MOnErrorColor**<br />
+
+		* **MContrastingTextColor**<br />
+			* **background** : [MThemeColor](MThemeColor)<br />
+
+		* **MThemedColor**<br />
+			* **light** : [MColor](MColor)<br />
+			* **dark** : [MColor](MColor)<br />
+
 
 	* **MItemsLength**<br />
 		* **length** : DynamicBehaviour\<int\><br />

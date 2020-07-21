@@ -5,7 +5,7 @@
 * **MFontStyle**<br />
 
 * **MItemsColor**<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MBackgroundStyle**<br />
 	Background style of the popup<br />
@@ -21,7 +21,7 @@
 
 * **MTabsIndicatorColor**<br />
 	The color of the line under the selected tab<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MTabIndicatorOnTop**<br />
 	Sets tab indicator line above the tab label. By default it is situated below.<br />
@@ -29,12 +29,49 @@
 * **MLargeView**<br />
 	For 320dp max width (256dp by default)<br />
 
-* **[MColor](MColor)**<br />
-	https://www.google.com/design/spec/style/color.html#color-color-palette<br />
-	To construct a color, use one of the functions below<br />
-	* **color** : [MColorName](MColorName)<br />
-	* **shade** : int<br />
-	* **accent** : bool<br />
+* **[MThemeColor](MThemeColor)**<br />
+	* **[MColor](MColor)**<br />
+		https://www.google.com/design/spec/style/color.html#color-color-palette<br />
+		To construct a color, use one of the functions below<br />
+		* **color** : [MColorName](MColorName)<br />
+		* **shade** : int<br />
+		* **accent** : bool<br />
+
+	* **MPrimaryColor**<br />
+
+	* **MPrimaryVariantColor**<br />
+
+	* **MSecondaryColor**<br />
+
+	* **MSecondaryVariantColor**<br />
+
+	* **MBackgroundColor**<br />
+
+	* **MSurfaceColor**<br />
+
+	* **MToolbarColor**<br />
+
+	* **MErrorColor**<br />
+
+	* **MOnPrimaryColor**<br />
+
+	* **MOnSecondaryColor**<br />
+
+	* **MOnBackgroundColor**<br />
+
+	* **MOnSurfaceColor**<br />
+
+	* **MOnToolbarColor**<br />
+
+	* **MOnErrorColor**<br />
+
+	* **MContrastingTextColor**<br />
+		* **background** : [MThemeColor](MThemeColor)<br />
+
+	* **MThemedColor**<br />
+		* **light** : [MColor](MColor)<br />
+		* **dark** : [MColor](MColor)<br />
+
 
 * **FillOpacity**<br />
 
@@ -87,12 +124,12 @@
 
 * **MTabsVerticalSeparators**<br />
 	* **width** : double<br />
-	* **color** : [MColor](MColor)<br />
+	* **color** : [MThemeColor](MThemeColor)<br />
 
 * **MTabsHorizontalSeparator**<br />
 	* **height** : double<br />
-	* **selectedColor** : [MColor](MColor)<br />
-	* **notSelectedColor** : [MColor](MColor)<br />
+	* **selectedColor** : [MThemeColor](MThemeColor)<br />
+	* **notSelectedColor** : [MThemeColor](MThemeColor)<br />
 
 * **MTabsIconLeftAlign**<br />
 

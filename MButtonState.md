@@ -29,6 +29,10 @@
 		* **name** : string<br />
 		* **value** : [Transform](Transform)\<string\><br />
 
+	* **FAccessStyle**<br />
+		* **name** : string<br />
+		* **value** : [Transform](Transform)\<string\><br />
+
 	* **FAccessTabOrder**<br />
 		* **tabOrder** : [Transform](Transform)\<\[ int \]\><br />
 
@@ -151,7 +155,7 @@
 * **[MRippleStyle](MRippleStyle)**<br />
 	* **MRippleColor**<br />
 		Color of the ripple<br />
-		* **color** : [Transform](Transform)\<[MColor](MColor)\><br />
+		* **color** : [Transform](Transform)\<[MThemeColor](MThemeColor)\><br />
 
 	* **MRippleOpacity**<br />
 		Opacity of the ripple<br />
@@ -196,6 +200,10 @@
 
 * **MFocusOnDown**<br />
 	Set focus to true on mouse down inside<br />
+	* **enabled** : ref bool<br />
+
+* **MKeepFocusOnDown**<br />
+	Doen't drop focus on mouse down inside<br />
 	* **enabled** : ref bool<br />
 
 * **MHighlightOnFocus**<br />
